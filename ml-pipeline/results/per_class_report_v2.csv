@@ -1,0 +1,86 @@
+scenario,split,class,precision,recall,f1,support
+all_features,station_grouped_cv,agricultural_runoff,0.9651162790697675,0.9222222222222223,0.9431818181818182,90.0
+all_features,station_grouped_cv,industrial,0.9979919678714859,0.994,0.9959919839679359,500.0
+all_features,station_grouped_cv,natural_background,0.997737556561086,0.9966101694915255,0.9971735443753533,885.0
+all_features,station_grouped_cv,sewage_domestic,0.9962121212121212,0.9962121212121212,0.9962121212121212,264.0
+all_features,station_grouped_cv,unclassified,0.9929128277817151,0.9978632478632479,0.9953818827708704,1404.0
+no_rule_params,station_grouped_cv,agricultural_runoff,0.14285714285714285,0.022222222222222223,0.038461538461538464,90.0
+no_rule_params,station_grouped_cv,industrial,0.6427145708582834,0.644,0.6433566433566433,500.0
+no_rule_params,station_grouped_cv,natural_background,0.6766839378238342,0.7378531073446327,0.705945945945946,885.0
+no_rule_params,station_grouped_cv,sewage_domestic,0.5989583333333334,0.4356060606060606,0.5043859649122807,264.0
+no_rule_params,station_grouped_cv,unclassified,0.7165193745751189,0.7507122507122507,0.7332173913043478,1404.0
+sensor_only,station_grouped_cv,agricultural_runoff,0.6024096385542169,0.5555555555555556,0.5780346820809249,90.0
+sensor_only,station_grouped_cv,industrial,0.8210116731517509,0.844,0.8323471400394478,500.0
+sensor_only,station_grouped_cv,natural_background,0.7322222222222222,0.7446327683615819,0.7383753501400561,885.0
+sensor_only,station_grouped_cv,sewage_domestic,0.8808510638297873,0.7840909090909091,0.8296593186372746,264.0
+sensor_only,station_grouped_cv,unclassified,0.7852586817859674,0.7891737891737892,0.7872113676731793,1404.0
+ablation_base_only,station_grouped_cv,agricultural_runoff,0.967391304347826,0.9888888888888889,0.978021978021978,90.0
+ablation_base_only,station_grouped_cv,industrial,0.9979959919839679,0.996,0.996996996996997,500.0
+ablation_base_only,station_grouped_cv,natural_background,0.9988674971687429,0.9966101694915255,0.997737556561086,885.0
+ablation_base_only,station_grouped_cv,sewage_domestic,0.9962121212121212,0.9962121212121212,0.9962121212121212,264.0
+ablation_base_only,station_grouped_cv,unclassified,0.9971530249110321,0.9978632478632479,0.9975080099679601,1404.0
+ablation_base+ratios,station_grouped_cv,agricultural_runoff,0.9767441860465116,0.9333333333333333,0.9545454545454546,90.0
+ablation_base+ratios,station_grouped_cv,industrial,0.9979959919839679,0.996,0.996996996996997,500.0
+ablation_base+ratios,station_grouped_cv,natural_background,0.9988674971687429,0.9966101694915255,0.997737556561086,885.0
+ablation_base+ratios,station_grouped_cv,sewage_domestic,0.9962121212121212,0.9962121212121212,0.9962121212121212,264.0
+ablation_base+ratios,station_grouped_cv,unclassified,0.9936215450035436,0.9985754985754985,0.9960923623445825,1404.0
+ablation_base+rolling,station_grouped_cv,agricultural_runoff,0.9777777777777777,0.9777777777777777,0.9777777777777777,90.0
+ablation_base+rolling,station_grouped_cv,industrial,0.9979919678714859,0.994,0.9959919839679359,500.0
+ablation_base+rolling,station_grouped_cv,natural_background,0.997737556561086,0.9966101694915255,0.9971735443753533,885.0
+ablation_base+rolling,station_grouped_cv,sewage_domestic,0.9962121212121212,0.9962121212121212,0.9962121212121212,264.0
+ablation_base+rolling,station_grouped_cv,unclassified,0.9964463397299218,0.9985754985754985,0.9975097829953753,1404.0
+sensor_ablation_midpoints_only,station_grouped_cv,agricultural_runoff,0.5897435897435898,0.5111111111111111,0.5476190476190477,90.0
+sensor_ablation_midpoints_only,station_grouped_cv,industrial,0.7924151696606786,0.794,0.7932067932067932,500.0
+sensor_ablation_midpoints_only,station_grouped_cv,natural_background,0.6360691144708424,0.6655367231638418,0.650469353948095,885.0
+sensor_ablation_midpoints_only,station_grouped_cv,sewage_domestic,0.8072289156626506,0.7613636363636364,0.783625730994152,264.0
+sensor_ablation_midpoints_only,station_grouped_cv,unclassified,0.7271418286537077,0.7193732193732194,0.7232366630862872,1404.0
+sensor_ablation_base_(mid+min+max+range),station_grouped_cv,agricultural_runoff,0.6436781609195402,0.6222222222222222,0.632768361581921,90.0
+sensor_ablation_base_(mid+min+max+range),station_grouped_cv,industrial,0.8226120857699805,0.844,0.8331688055281342,500.0
+sensor_ablation_base_(mid+min+max+range),station_grouped_cv,natural_background,0.7226980728051392,0.7627118644067796,0.7421660252886201,885.0
+sensor_ablation_base_(mid+min+max+range),station_grouped_cv,sewage_domestic,0.8879668049792531,0.8106060606060606,0.8475247524752475,264.0
+sensor_ablation_base_(mid+min+max+range),station_grouped_cv,unclassified,0.7997076023391813,0.7792022792022792,0.7893217893217893,1404.0
+baseline_rules_on_sensor_params,all_rows_no_training,agricultural_runoff,0.528,0.7333333333333333,0.6139534883720931,90.0
+baseline_rules_on_sensor_params,all_rows_no_training,industrial,0.40714285714285714,0.342,0.3717391304347826,500.0
+baseline_rules_on_sensor_params,all_rows_no_training,natural_background,0.4680115273775216,0.9175141242937853,0.6198473282442748,885.0
+baseline_rules_on_sensor_params,all_rows_no_training,sewage_domestic,0.3641379310344828,1.0,0.5338725985844287,264.0
+baseline_rules_on_sensor_params,all_rows_no_training,unclassified,1.0,0.09829059829059829,0.17898832684824903,1404.0
+hist_lag1: full_model_fresh_lab(control),station_grouped_cv,agricultural_runoff,0.96,0.9411764705882353,0.9504950495049505,51.0
+hist_lag1: full_model_fresh_lab(control),station_grouped_cv,industrial,0.9956521739130435,0.9913419913419913,0.9934924078091106,231.0
+hist_lag1: full_model_fresh_lab(control),station_grouped_cv,natural_background,0.998211091234347,0.9964285714285714,0.9973190348525469,560.0
+hist_lag1: full_model_fresh_lab(control),station_grouped_cv,sewage_domestic,1.0,0.994535519125683,0.9972602739726028,183.0
+hist_lag1: full_model_fresh_lab(control),station_grouped_cv,unclassified,0.9945235487404163,0.9988998899889989,0.9967069154774972,909.0
+hist_lag1: full_model_stale_lab,station_grouped_cv,agricultural_runoff,0.6346153846153846,0.6470588235294118,0.6407766990291263,51.0
+hist_lag1: full_model_stale_lab,station_grouped_cv,industrial,0.9070796460176991,0.8874458874458875,0.8971553610503282,231.0
+hist_lag1: full_model_stale_lab,station_grouped_cv,natural_background,0.8324420677361853,0.8339285714285715,0.8331846565566459,560.0
+hist_lag1: full_model_stale_lab,station_grouped_cv,sewage_domestic,0.9830508474576272,0.9508196721311475,0.9666666666666667,183.0
+hist_lag1: full_model_stale_lab,station_grouped_cv,unclassified,0.8769063180827886,0.8855885588558856,0.8812260536398467,909.0
+hist_lag1: stale_aware_model,station_grouped_cv,agricultural_runoff,0.75,0.5882352941176471,0.6593406593406593,51.0
+hist_lag1: stale_aware_model,station_grouped_cv,industrial,0.8860759493670886,0.9090909090909091,0.8974358974358975,231.0
+hist_lag1: stale_aware_model,station_grouped_cv,natural_background,0.8648648648648649,0.8571428571428571,0.8609865470852018,560.0
+hist_lag1: stale_aware_model,station_grouped_cv,sewage_domestic,0.9358288770053476,0.9562841530054644,0.9459459459459459,183.0
+hist_lag1: stale_aware_model,station_grouped_cv,unclassified,0.8918032786885246,0.8976897689768977,0.8947368421052632,909.0
+hist_lag1: sensor_only_model,station_grouped_cv,agricultural_runoff,0.6739130434782609,0.6078431372549019,0.6391752577319587,51.0
+hist_lag1: sensor_only_model,station_grouped_cv,industrial,0.7711864406779662,0.7878787878787878,0.7794432548179872,231.0
+hist_lag1: sensor_only_model,station_grouped_cv,natural_background,0.7269565217391304,0.7464285714285714,0.7365638766519824,560.0
+hist_lag1: sensor_only_model,station_grouped_cv,sewage_domestic,0.8869047619047619,0.8142076502732241,0.8490028490028491,183.0
+hist_lag1: sensor_only_model,station_grouped_cv,unclassified,0.7909790979097909,0.7909790979097909,0.7909790979097909,909.0
+hist_lag2: full_model_fresh_lab(control),station_grouped_cv,agricultural_runoff,0.9459459459459459,0.9459459459459459,0.9459459459459459,37.0
+hist_lag2: full_model_fresh_lab(control),station_grouped_cv,industrial,0.9924812030075187,0.9850746268656716,0.9887640449438202,134.0
+hist_lag2: full_model_fresh_lab(control),station_grouped_cv,natural_background,0.9974226804123711,1.0,0.9987096774193548,387.0
+hist_lag2: full_model_fresh_lab(control),station_grouped_cv,sewage_domestic,1.0,0.9923664122137404,0.9961685823754789,131.0
+hist_lag2: full_model_fresh_lab(control),station_grouped_cv,unclassified,0.9965753424657534,0.9982847341337907,0.9974293059125964,583.0
+hist_lag2: full_model_stale_lab,station_grouped_cv,agricultural_runoff,0.6129032258064516,0.5135135135135135,0.5588235294117647,37.0
+hist_lag2: full_model_stale_lab,station_grouped_cv,industrial,0.8962962962962963,0.9029850746268657,0.8996282527881041,134.0
+hist_lag2: full_model_stale_lab,station_grouped_cv,natural_background,0.8324022346368715,0.7700258397932817,0.8,387.0
+hist_lag2: full_model_stale_lab,station_grouped_cv,sewage_domestic,0.968,0.9236641221374046,0.9453125,131.0
+hist_lag2: full_model_stale_lab,station_grouped_cv,unclassified,0.8250401284109149,0.8816466552315609,0.8524046434494196,583.0
+hist_lag2: stale_aware_model,station_grouped_cv,agricultural_runoff,0.6571428571428571,0.6216216216216216,0.6388888888888888,37.0
+hist_lag2: stale_aware_model,station_grouped_cv,industrial,0.8582089552238806,0.8582089552238806,0.8582089552238806,134.0
+hist_lag2: stale_aware_model,station_grouped_cv,natural_background,0.8153846153846154,0.8217054263565892,0.8185328185328186,387.0
+hist_lag2: stale_aware_model,station_grouped_cv,sewage_domestic,0.9083969465648855,0.9083969465648855,0.9083969465648855,131.0
+hist_lag2: stale_aware_model,station_grouped_cv,unclassified,0.8556701030927835,0.8542024013722127,0.8549356223175966,583.0
+hist_lag2: sensor_only_model,station_grouped_cv,agricultural_runoff,0.6774193548387096,0.5675675675675675,0.6176470588235294,37.0
+hist_lag2: sensor_only_model,station_grouped_cv,industrial,0.7518248175182481,0.7686567164179104,0.7601476014760148,134.0
+hist_lag2: sensor_only_model,station_grouped_cv,natural_background,0.7384615384615385,0.7441860465116279,0.7413127413127413,387.0
+hist_lag2: sensor_only_model,station_grouped_cv,sewage_domestic,0.8852459016393442,0.8244274809160306,0.8537549407114624,131.0
+hist_lag2: sensor_only_model,station_grouped_cv,unclassified,0.777027027027027,0.7890222984562607,0.7829787234042553,583.0

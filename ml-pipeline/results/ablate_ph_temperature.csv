@@ -1,0 +1,5 @@
+scenario,n_features,accuracy_mean,accuracy_std,macro_f1_mean,macro_f1_std
+sensor_only,60,0.783,0.017,0.761,0.022
+without_ph_temperature,36,0.749,0.023,0.743,0.026
+only_ph_temperature,24,0.553,0.013,0.407,0.015
+majority_class,0,0.447,0.015,0.123,0.003

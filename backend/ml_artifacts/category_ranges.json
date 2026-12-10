@@ -1,252 +1,252 @@
 {
-  "unclassified": {
+  "agricultural_runoff": {
     "ph": {
-      "typical_low": 7.25,
+      "typical_low": 7.15,
       "typical_high": 7.85,
-      "observed_min": 6.35,
-      "observed_max": 8.75
+      "observed_min": 6.74,
+      "observed_max": 8.54
     },
     "dissolved_oxygen": {
-      "typical_low": 5.0,
-      "typical_high": 7.05,
-      "observed_min": 0.3,
-      "observed_max": 10.88
+      "typical_low": 5.3,
+      "typical_high": 6.5,
+      "observed_min": 2.1,
+      "observed_max": 11.5
     },
     "bod": {
-      "typical_low": 3.1,
-      "typical_high": 8.5,
-      "observed_min": 0.1,
-      "observed_max": 21.62
+      "typical_low": 2.71,
+      "typical_high": 4.6,
+      "observed_min": 1.38,
+      "observed_max": 6.0
     },
     "conductivity": {
-      "typical_low": 230.88,
-      "typical_high": 812.88,
-      "observed_min": 23.0,
-      "observed_max": 2348.12
+      "typical_low": 487.12,
+      "typical_high": 863.88,
+      "observed_min": 136.02,
+      "observed_max": 21942.16
     },
     "nitrate": {
-      "typical_low": 0.7,
-      "typical_high": 2.6,
-      "observed_min": 0.0,
-      "observed_max": 8.68
-    },
-    "fecal_coliform": {
-      "typical_low": 245.0,
-      "typical_high": 6185.25,
-      "observed_min": 2.0,
-      "observed_max": 6185.25
-    },
-    "total_coliform": {
-      "typical_low": 877.5,
-      "typical_high": 19740.0,
-      "observed_min": 2.0,
-      "observed_max": 19740.0
-    },
-    "temperature": {
-      "typical_low": 23.5,
-      "typical_high": 27.5,
-      "observed_min": 18.75,
-      "observed_max": 32.75
-    }
-  },
-  "natural_background": {
-    "ph": {
-      "typical_low": 7.3,
-      "typical_high": 7.9,
-      "observed_min": 6.35,
-      "observed_max": 8.75
-    },
-    "dissolved_oxygen": {
-      "typical_low": 5.85,
-      "typical_high": 7.25,
-      "observed_min": 4.05,
-      "observed_max": 10.88
-    },
-    "bod": {
-      "typical_low": 1.4,
-      "typical_high": 2.35,
-      "observed_min": 0.2,
-      "observed_max": 3.0
-    },
-    "conductivity": {
-      "typical_low": 166.5,
-      "typical_high": 533.0,
-      "observed_min": 18.5,
-      "observed_max": 2348.12
-    },
-    "nitrate": {
-      "typical_low": 0.3,
-      "typical_high": 1.52,
-      "observed_min": 0.0,
-      "observed_max": 2.91
-    },
-    "fecal_coliform": {
-      "typical_low": 13.5,
-      "typical_high": 245.0,
-      "observed_min": 1.0,
-      "observed_max": 500.0
-    },
-    "total_coliform": {
-      "typical_low": 85.0,
-      "typical_high": 877.5,
-      "observed_min": 2.0,
-      "observed_max": 11020.0
-    },
-    "temperature": {
-      "typical_low": 22.0,
-      "typical_high": 26.5,
-      "observed_min": 18.75,
-      "observed_max": 32.75
-    }
-  },
-  "sewage_domestic": {
-    "ph": {
-      "typical_low": 7.05,
-      "typical_high": 7.55,
-      "observed_min": 6.35,
-      "observed_max": 8.75
-    },
-    "dissolved_oxygen": {
-      "typical_low": 2.75,
-      "typical_high": 3.6,
-      "observed_min": 0.45,
-      "observed_max": 4.0
-    },
-    "bod": {
-      "typical_low": 16.11,
-      "typical_high": 21.62,
-      "observed_min": 6.0,
-      "observed_max": 21.62
-    },
-    "conductivity": {
-      "typical_low": 933.75,
-      "typical_high": 1414.62,
+      "typical_low": 5.9,
+      "typical_high": 10.37,
       "observed_min": 5.0,
-      "observed_max": 2348.12
-    },
-    "nitrate": {
-      "typical_low": 2.61,
-      "typical_high": 7.52,
-      "observed_min": 0.0,
-      "observed_max": 8.68
+      "observed_max": 193.15
     },
     "fecal_coliform": {
-      "typical_low": 6185.25,
-      "typical_high": 6185.25,
-      "observed_min": 507.0,
-      "observed_max": 6185.25
+      "typical_low": 10.0,
+      "typical_high": 1135.0,
+      "observed_min": 2.0,
+      "observed_max": 44602.4
     },
     "total_coliform": {
-      "typical_low": 19740.0,
-      "typical_high": 19740.0,
-      "observed_min": 940.0,
-      "observed_max": 19740.0
+      "typical_low": 115.5,
+      "typical_high": 2358.75,
+      "observed_min": 0.0,
+      "observed_max": 3002742.11
     },
     "temperature": {
-      "typical_low": 25.0,
-      "typical_high": 27.5,
-      "observed_min": 18.75,
-      "observed_max": 32.75
+      "typical_low": 24.0,
+      "typical_high": 26.5,
+      "observed_min": 19.94,
+      "observed_max": 32.5
     }
   },
   "industrial": {
     "ph": {
       "typical_low": 7.35,
       "typical_high": 7.75,
-      "observed_min": 6.35,
-      "observed_max": 8.75
+      "observed_min": 6.55,
+      "observed_max": 8.9
     },
     "dissolved_oxygen": {
-      "typical_low": 1.25,
-      "typical_high": 5.26,
-      "observed_min": 0.27,
-      "observed_max": 10.88
+      "typical_low": 1.15,
+      "typical_high": 5.2,
+      "observed_min": 0.05,
+      "observed_max": 7.95
     },
     "bod": {
       "typical_low": 7.0,
       "typical_high": 20.0,
       "observed_min": 3.0,
-      "observed_max": 21.62
+      "observed_max": 164.94
     },
     "conductivity": {
       "typical_low": 1212.5,
-      "typical_high": 1877.12,
-      "observed_min": 1003.0,
-      "observed_max": 2348.12
+      "typical_high": 1885.0,
+      "observed_min": 1012.48,
+      "observed_max": 32110.6
     },
     "nitrate": {
-      "typical_low": 3.01,
-      "typical_high": 8.68,
-      "observed_min": 0.0,
-      "observed_max": 8.68
+      "typical_low": 3.2,
+      "typical_high": 12.88,
+      "observed_min": 0.03,
+      "observed_max": 52.04
     },
     "fecal_coliform": {
       "typical_low": 19.0,
-      "typical_high": 62.25,
+      "typical_high": 61.25,
       "observed_min": 2.0,
-      "observed_max": 500.0
+      "observed_max": 470.0
     },
     "total_coliform": {
-      "typical_low": 246.5,
-      "typical_high": 556.25,
-      "observed_min": 2.0,
-      "observed_max": 18002.5
+      "typical_low": 244.0,
+      "typical_high": 550.0,
+      "observed_min": 15.96,
+      "observed_max": 7691.2
     },
     "temperature": {
       "typical_low": 25.0,
       "typical_high": 28.0,
-      "observed_min": 18.75,
-      "observed_max": 32.75
+      "observed_min": 20.49,
+      "observed_max": 32.0
     }
   },
-  "agricultural_runoff": {
+  "natural_background": {
     "ph": {
-      "typical_low": 7.15,
+      "typical_low": 7.3,
+      "typical_high": 7.9,
+      "observed_min": 6.54,
+      "observed_max": 8.6
+    },
+    "dissolved_oxygen": {
+      "typical_low": 5.85,
+      "typical_high": 7.25,
+      "observed_min": 4.24,
+      "observed_max": 9.16
+    },
+    "bod": {
+      "typical_low": 1.4,
+      "typical_high": 2.35,
+      "observed_min": 0.39,
+      "observed_max": 3.0
+    },
+    "conductivity": {
+      "typical_low": 166.0,
+      "typical_high": 522.5,
+      "observed_min": 25.5,
+      "observed_max": 26088.09
+    },
+    "nitrate": {
+      "typical_low": 0.3,
+      "typical_high": 1.36,
+      "observed_min": 0.0,
+      "observed_max": 2.72
+    },
+    "fecal_coliform": {
+      "typical_low": 9.0,
+      "typical_high": 181.0,
+      "observed_min": 1.66,
+      "observed_max": 466.03
+    },
+    "total_coliform": {
+      "typical_low": 75.5,
+      "typical_high": 535.0,
+      "observed_min": 10.75,
+      "observed_max": 3150.0
+    },
+    "temperature": {
+      "typical_low": 22.0,
+      "typical_high": 26.5,
+      "observed_min": 11.66,
+      "observed_max": 31.0
+    }
+  },
+  "sewage_domestic": {
+    "ph": {
+      "typical_low": 7.05,
+      "typical_high": 7.55,
+      "observed_min": 6.5,
+      "observed_max": 8.62
+    },
+    "dissolved_oxygen": {
+      "typical_low": 2.8,
+      "typical_high": 3.6,
+      "observed_min": 0.94,
+      "observed_max": 4.0
+    },
+    "bod": {
+      "typical_low": 16.11,
+      "typical_high": 41.75,
+      "observed_min": 6.41,
+      "observed_max": 139.14
+    },
+    "conductivity": {
+      "typical_low": 933.25,
+      "typical_high": 1411.38,
+      "observed_min": 322.22,
+      "observed_max": 6235.99
+    },
+    "nitrate": {
+      "typical_low": 2.66,
+      "typical_high": 7.63,
+      "observed_min": 0.0,
+      "observed_max": 31.99
+    },
+    "fecal_coliform": {
+      "typical_low": 8428.88,
+      "typical_high": 479250.0,
+      "observed_min": 645.75,
+      "observed_max": 658502846.5
+    },
+    "total_coliform": {
+      "typical_low": 81750.0,
+      "typical_high": 4005875.0,
+      "observed_min": 1831.55,
+      "observed_max": 1425515245.0
+    },
+    "temperature": {
+      "typical_low": 25.0,
+      "typical_high": 27.5,
+      "observed_min": 22.3,
+      "observed_max": 31.21
+    }
+  },
+  "unclassified": {
+    "ph": {
+      "typical_low": 7.25,
       "typical_high": 7.85,
-      "observed_min": 6.35,
+      "observed_min": 6.49,
       "observed_max": 8.75
     },
     "dissolved_oxygen": {
-      "typical_low": 5.3,
-      "typical_high": 6.49,
-      "observed_min": 1.35,
-      "observed_max": 10.88
+      "typical_low": 4.95,
+      "typical_high": 7.1,
+      "observed_min": 1.65,
+      "observed_max": 11.82
     },
     "bod": {
-      "typical_low": 2.71,
-      "typical_high": 4.6,
-      "observed_min": 1.25,
-      "observed_max": 6.0
+      "typical_low": 3.05,
+      "typical_high": 8.5,
+      "observed_min": 1.15,
+      "observed_max": 53.81
     },
     "conductivity": {
-      "typical_low": 487.12,
-      "typical_high": 863.88,
-      "observed_min": 31.0,
-      "observed_max": 2348.12
+      "typical_low": 228.0,
+      "typical_high": 819.88,
+      "observed_min": 36.59,
+      "observed_max": 23594.02
     },
     "nitrate": {
-      "typical_low": 5.9,
-      "typical_high": 8.68,
-      "observed_min": 5.0,
-      "observed_max": 8.68
+      "typical_low": 0.75,
+      "typical_high": 3.0,
+      "observed_min": 0.01,
+      "observed_max": 20.98
     },
     "fecal_coliform": {
-      "typical_low": 10.12,
-      "typical_high": 1111.25,
+      "typical_low": 347.5,
+      "typical_high": 9650.0,
       "observed_min": 2.0,
-      "observed_max": 6185.25
+      "observed_max": 1784435.85
     },
     "total_coliform": {
-      "typical_low": 120.75,
-      "typical_high": 2358.75,
-      "observed_min": 2.0,
-      "observed_max": 19740.0
+      "typical_low": 839.5,
+      "typical_high": 59500.0,
+      "observed_min": 19.4,
+      "observed_max": 17509080.0
     },
     "temperature": {
-      "typical_low": 24.12,
-      "typical_high": 26.5,
-      "observed_min": 19.5,
-      "observed_max": 32.5
+      "typical_low": 23.58,
+      "typical_high": 27.5,
+      "observed_min": 12.5,
+      "observed_max": 31.5
     }
   },
   "_rule_thresholds": {

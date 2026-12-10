@@ -1,0 +1,1205 @@
+station_name,state,lat,lon,display_name,matched_query,status
+(MANSAR LAKE AT MID POINT(MANSAR LAKE),JAMMU & KASHMIR,32.6972343,75.1449155,"Mansar Lake, Samba, Samba district, Jammu and Kashmir, India","Mansar Lake, Jammu & Kashmir, India",ok
+"(MANSAR LAKE AT MID POINT(SURINSAR LAKE), J&K",JAMMU & KASHMIR,32.6972343,75.1449155,"Mansar Lake, Samba, Samba district, Jammu and Kashmir, India","Mansar Lake, Jammu & Kashmir, India",ok
+"*GOYSAGAR TANK, SIBSAGAR, ASSAM",ASSAM,,,,,no_match
+"AALUMKULAM POND AT KOORKKANCHERY,THRISS UR",KERALA,,,,,no_match
+ABBIGERE LAKE,KARNATAKA,13.079959,77.5291386,"Abbigere Lake, Abbigere, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India","Abbigere Lake, Karnataka, India",ok
+AGARAM LAKE,KARNATAKA,,,,,no_match
+AIANAKERE,KARNATAKA,,,,,no_match
+AIANAKERE TANK,KARNATAKA,,,,,no_match
+AINORAKATTE KERE,KARNATAKA,,,,,no_match
+"AJWAH LAKE AT SRI SAYAJI SABVAR, BARODA,",GUJARAT,,,,,no_match
+"AJWAH LAKE AT SRI SAYAJI SABVAR, BARODA, GUJARAT",GUJARAT,,,,,no_match
+"AKKULAM BRIDGE AT AKKULAM LAKE, THIRUVANANTHAPURAM",KERALA,8.5197114,76.894879,"Akkulam Bridge, Salem - Kochi - Kanyakumari Road, Kuzhivila, Karimanal, Thiruvananthapuram, Kerala, 695001, India","Akkulam Bridge, Kerala, India",ok
+"AKKULAM LAKE AT ORUVATHILKOTTA, THIRUVANANTHAPURAM",KERALA,8.5211162,76.901517,"Veli - Akkulam Lake Foot Path, Akkulam, Thiruvananthapuram, Kerala, 695001, India","Akkulam Lake, Kerala, India",ok
+"ALAPPUZHA, KERALA",KERALA,9.4928777,76.3214311,"Food Corporation Of India, Alappuzha, Zakariya Bazar, Alappuzha, Ambalappuzha, Alappuzha, Kerala, 688001, India","Alappuzha Kerala, Kerala, India",ok
+ALLALASANDRA LAKE,KARNATAKA,13.0910132,77.5863933,"Allalasandra Lake, Nyayanga Badavane, Bengaluru North City Corporation, Bengaluru, Yelahanka taluku, Bengaluru Urban, Karnataka, India","Allalasandra Lake, Karnataka, India",ok
+ALLASANDRA TANK,KARNATAKA,,,,,no_match
+ALUR KERE,KARNATAKA,,,,,no_match
+ALUR LAKE,KARNATAKA,13.096667,77.4586309,"Alur Lake, Vaderahalli, Mattahalli, Bangalore North, Bengaluru Urban, Karnataka, India","Alur Lake, Karnataka, India",ok
+"AMBER CHERUVU, KUKATPALLY (V & M), MEDCHAL- MALKAJIGIRI",TELANGANA,,,,,no_match
+"AMBER CHERUVU, KUKATPALLY, RANGA REDDY",TELANGANA,,,,,no_match
+"AMBULOR LAKE, VERNA, SALCETE - GOA",GOA,15.3403005,73.9423318,"Ambulor Lake, Verna, Poriebhat, Salcete, South Goa, Goa, 403722, India","Ambulor Lake Verna Salcete - Goa, Goa, India",ok
+"AMEENPUR CHERUVU, AMEENPUR (V & M) SANGAREDDY DIST",TELANGANA,,,,,no_match
+"AMEENPUR CHERUVU, AMEENPUR (V & M) SANGAREDDY DISTRICT",TELANGANA,,,,,no_match
+"AMEENPUR CHERUVU, AMEENPUR (V & M), SANGAREDDY DISTRICT",TELANGANA,,,,,no_match
+AMRUTHAHALLI LAKE,KARNATAKA,,,,,no_match
+ANCHAR AT CENTRAL SITE,JAMMU & KASHMIR,34.1419097,74.7979083,"Anchar, Soura, Srinagar, Jammu and Kashmir, 190020, India","Anchar, Jammu & Kashmir, India",ok
+ANCHAR AT JENAB SAHAB SOURA,JAMMU & KASHMIR,34.1419097,74.7979083,"Anchar, Soura, Srinagar, Jammu and Kashmir, 190020, India","Anchar, Jammu & Kashmir, India",ok
+ANCHAR AT SANGAM,JAMMU & KASHMIR,34.1419097,74.7979083,"Anchar, Soura, Srinagar, Jammu and Kashmir, 190020, India","Anchar, Jammu & Kashmir, India",ok
+ANCHAR AT SINDH INFLOW,JAMMU & KASHMIR,34.1419097,74.7979083,"Anchar, Soura, Srinagar, Jammu and Kashmir, 190020, India","Anchar, Jammu & Kashmir, India",ok
+ANCHAR LAKE AT CENTRAL SITE,JAMMU & KASHMIR,34.1682072,74.7153562,"Anchar Lake, Rabtar Gundi Roshan, Sonawari, Srinagar, Jammu and Kashmir, India","Anchar Lake, Jammu & Kashmir, India",ok
+ANCHAR LAKE AT JENAB SAHAB SOURA,JAMMU & KASHMIR,34.1682072,74.7153562,"Anchar Lake, Rabtar Gundi Roshan, Sonawari, Srinagar, Jammu and Kashmir, India","Anchar Lake, Jammu & Kashmir, India",ok
+ANCHAR LAKE AT SANGAM,JAMMU & KASHMIR,34.1682072,74.7153562,"Anchar Lake, Rabtar Gundi Roshan, Sonawari, Srinagar, Jammu and Kashmir, India","Anchar Lake, Jammu & Kashmir, India",ok
+ANCHAR LAKE AT SINDH INFLOW,JAMMU & KASHMIR,34.1682072,74.7153562,"Anchar Lake, Rabtar Gundi Roshan, Sonawari, Srinagar, Jammu and Kashmir, India","Anchar Lake, Jammu & Kashmir, India",ok
+ANCHAR LAKE NEAR LKIMS,JAMMU & KASHMIR,34.1682072,74.7153562,"Anchar Lake, Rabtar Gundi Roshan, Sonawari, Srinagar, Jammu and Kashmir, India","Anchar Lake, Jammu & Kashmir, India",ok
+ANCHAR NEAR LKIMS,JAMMU & KASHMIR,34.1419097,74.7979083,"Anchar, Soura, Srinagar, Jammu and Kashmir, 190020, India","Anchar, Jammu & Kashmir, India",ok
+ANCHEPALYA LAKE,KARNATAKA,12.8903305,77.4580847,"Anchepalya Lake, Kambipura, Kumbalagodu, Bangalore South, Bengaluru Urban, Karnataka, India","Anchepalya Lake, Karnataka, India",ok
+ANDHRAHALLI LAKE,KARNATAKA,,,,,no_match
+"ANDHRAHALLI LAKE, ANDHRAHALLI, BENGALURU",KARNATAKA,,,,,no_match
+ANEKAL DODDAKERE TANK,KARNATAKA,,,,,no_match
+ANGOL MI TANK,KARNATAKA,,,,,no_match
+ANGOL MI TANL,KARNATAKA,,,,,no_match
+ANJUNEM LAKE,GOA,,,,,no_match
+ANKLESHWAR RESERVOIR AT GIDC ANKLESHWAR AT VALIA R,GUJARAT,21.5711115,73.1608821,"Valia, Valia Taluka, Bharuch, Gujarat, 393135, India","Valia R, Gujarat, India",ok
+ANKLESHWAR RESERVOIR AT GIDC ANKLESHWAR AT VALIA ROAD.,GUJARAT,,,,,no_match
+ANNAMAYYA PROJECT ON CHEYYERU RESERVOIR,ANDHRA PRADESH,,,,,no_match
+"ANNAMAYYA PROJECT ON CHEYYERU RESERVOIR, RAJAMPET",ANDHRA PRADESH,,,,,no_match
+ANNAYAPPA TANK,KARNATAKA,,,,,no_match
+ANSHUPA,ODISHA,20.4574941,85.6048102,"Anshupa Lake, Banki, Cuttack, Odisha, India","Anshupa, Odisha, India",ok
+ANSHUPA AT BISHNUPUR,ODISHA,20.4574941,85.6048102,"Anshupa Lake, Banki, Cuttack, Odisha, India","Anshupa, Odisha, India",ok
+ANSHUPA AT SARAANDAGARH,ODISHA,20.4574941,85.6048102,"Anshupa Lake, Banki, Cuttack, Odisha, India","Anshupa, Odisha, India",ok
+ANSHUPA AT SARANDAGARH,ODISHA,20.4574941,85.6048102,"Anshupa Lake, Banki, Cuttack, Odisha, India","Anshupa, Odisha, India",ok
+ANSHUPA AT SUBARANAPUR,ODISHA,20.4574941,85.6048102,"Anshupa Lake, Banki, Cuttack, Odisha, India","Anshupa, Odisha, India",ok
+ANSHUPA LAKE AT BISHNUPUR,ODISHA,20.4574941,85.6048102,"Anshupa Lake, Banki, Cuttack, Odisha, India","Anshupa Lake, Odisha, India",ok
+ANSHUPA LAKE AT KADALIBARI,ODISHA,20.4574941,85.6048102,"Anshupa Lake, Banki, Cuttack, Odisha, India","Anshupa Lake, Odisha, India",ok
+ANSHUPA LAKE AT SARANDAGARH,ODISHA,20.4574941,85.6048102,"Anshupa Lake, Banki, Cuttack, Odisha, India","Anshupa Lake, Odisha, India",ok
+ANSHUPA LAKE AT SUBARANAPUR,ODISHA,20.4574941,85.6048102,"Anshupa Lake, Banki, Cuttack, Odisha, India","Anshupa Lake, Odisha, India",ok
+ANSHUPA LAKE KADALIBARI,ODISHA,,,,,no_match
+ANUMANAPALLE CHERUVU,ANDHRA PRADESH,,,,,no_match
+"ANUMULA PALLY CHERUVU, ANUMULA PALLY (V),RACHERLA (M)",ANDHRA PRADESH,,,,,no_match
+ARAKERE LAKE,KARNATAKA,,,,,no_match
+"ASANI KUNTA, KAJIPALLY, MEDAK",TELANGANA,,,,,no_match
+"ASANI KUNTA,BOLLARAM(V),JIN NARAM(M), SANGAREDDY(D)",TELANGANA,,,,,no_match
+ASHAIBAGH BRIDGE,JAMMU & KASHMIR,,,,,no_match
+"ASHTAMUDI LAKE AT PERUMON, KOLLAM",KERALA,8.9662758,76.6040059,"Perumon Lake (Ashtamudi), Ashtamudi, Kollam, Kerala, 691602, India","Ashtamudi Lake At Perumon Kollam, Kerala, India",ok
+"ASHTAMUDI LAKE AT THOPPILAKADAVU, KOLLAM",KERALA,8.9478175,76.5702751,"Ashtamudi Lake, Thekkumbhagam, Karunagappally, Kollam, Kerala, India","Ashtamudi Lake, Kerala, India",ok
+"ASHTAMUDI LAKE NEAR KSRTC BUS DEPOT, KOLLAM",KERALA,8.9478175,76.5702751,"Ashtamudi Lake, Thekkumbhagam, Karunagappally, Kollam, Kerala, India","Ashtamudi Lake, Kerala, India",ok
+"ASHTAMUDI LAKE NEAR M/S. KUNDARA CERAMICS, KOLLAM",KERALA,8.9478175,76.5702751,"Ashtamudi Lake, Thekkumbhagam, Karunagappally, Kollam, Kerala, India","Ashtamudi Lake, Kerala, India",ok
+"ASHTHAMUDI LAKE AT QUILON, KERALA",KERALA,8.8826675,76.5947595,"Food Corporation of India, Kochupilammood, Cantonment, Kollam, Kerala, 691001, India","Quilon Kerala, Kerala, India",ok
+AT SANGAM,JAMMU & KASHMIR,33.8287732,75.0726281,"Sangam, Bijbehara, Anantnag, Jammu and Kashmir, 192124, India","At Sangam, Jammu & Kashmir, India",ok
+AT SINDH INFLOW,JAMMU & KASHMIR,,,,,no_match
+AVALI KERE,KARNATAKA,,,,,no_match
+AYYANAKERE LAKE,KARNATAKA,,,,,no_match
+B KALEHALLIKERE,KARNATAKA,,,,,no_match
+B KALEHALLIKERE TANK,KARNATAKA,,,,,no_match
+B KATIHALLI KERE,KARNATAKA,,,,,no_match
+"BADI KA TALAB, UDAIPUR",RAJASTHAN,,,,,no_match
+BAGDOON TALAB PITHAMPUR,MADHYA PRADESH,,,,,no_match
+BAGDOON TALAB PITHAMPUR SANJAY JALASHAY PITHAMPUR,MADHYA PRADESH,,,,,no_match
+BAHOUR LAKE,PUDUCHERRY,11.8245095,79.7371578,"Bahour Lake, Bahour, Bahour Taluk, Puducherry, India","Bahour Lake, Puducherry, India",ok
+"BAHOUR LAKE, LAKE ROAD, BAHOUR, PUDUCHERRY.",PUDUCHERR Y,,,,,no_match
+"BAHOUR LAKE, PONDICHERRY",PUDUCHERRY,11.8245095,79.7371578,"Bahour Lake, Bahour, Bahour Taluk, Puducherry, India","Bahour Lake Pondicherry, Puducherry, India",ok
+"BAIRAMALGUDA CHERUVU, SAROORNAGAR, RANGAREDDY DISTRICT",TELANGANA,,,,,no_match
+"BAKSHI KUNTA (VEMANA COLONY PARK), CHANDANAGAR, SERILINGAMPALLY, RR",TELANGANA,,,,,no_match
+"BAKSHI KUNTA, CHANDANAGAR(V), SHERILINGAMPALLY(M), RANGA REDDY(D)",TELANGANA,,,,,no_match
+"BANDA CHERUVU, MALKAJIGIRI (V), MALKAJIGIRI (NEW MANDAL)",TELANGANA,,,,,no_match
+"BANDA CHERUVU, MALKAJIGIRI (V),MALKAJIGIRI (M), MEDCHAL- MALKAJGIRI (D)",TELANGANA,,,,,no_match
+"BANDAM CHERUVU, GAJULARAMARAM, QUTUBULLAPUR, MEDCHAL – MALKAGIRI",TELANGANA,,,,,no_match
+"BANDAM CHERUVU, HANAMKONDA",TELANGANA,,,,,no_match
+"BANDAM CHERUVU, NEAR NIT WARANGAL, HANAMKONDA",TELANGANA,17.9833537,79.5335163,"National Institute of Technology, Warangal, NH163;NH563, Kakaji Nagar Colony, Laxmipuram, Gandhi Nagar, Warangal, Hanamkonda mandal, Hanumakonda, Telangana, 506004, India","Nit Warangal Hanamkonda, Telangana, India",ok
+"BANDAM KUNTA, GAJULARAMARAM (V), QUTHBULLAPUR (M), MEDCHAL MALKAJGIRI (D)",TELANGANA,,,,,no_match
+BANDEMATTA TANK,KARNATAKA,,,,,no_match
+"BANDLAGUDA CHERUVU, BANDALGUDA UPPAL, MEDCHAL - MALKAGIRI",TELANGANA,,,,,no_match
+"BANDLAGUDA CHERUVU, NAGOLE (V), UPPAL (M), MEDCHAL (D)",TELANGANA,,,,,no_match
+"BANGLA FISHERY, DIMAPUR",NAGALAND,,,,,no_match
+"BANGLA FISHERY, DIMAPUR, NAGALAND",NAGALAND,,,,,no_match
+"BANJARA KUNTA (SINGADI KUNTA(, SHAIKPET",TELANGANA,,,,,no_match
+"BANJARA KUNTA (SINGADI KUNTA),",TELANGANA,,,,,no_match
+"BANJARA LAKE (ANANTAGANI KUNTA), BANJARA HILLS, HYDERABAD",TELANGANA,,,,,no_match
+"BANJARA LAKE, BANJARA HILLS, RANGA REDDY",TELANGANA,,,,,no_match
+"BANJARA LAKE, BANJARA HILLS, RANGA REDDY,",TELANGANA,,,,,no_match
+BASAVANAHALLIKERE,KARNATAKA,,,,,no_match
+BASAVANAHALLIKERE TANK,KARNATAKA,,,,,no_match
+BASAVANAPURA LAKE,KARNATAKA,13.0104928,77.7121299,"Basavanapura Lake Park, Basavanapura, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, India","Basavanapura Lake, Karnataka, India",ok
+"BASKANDI POND INSIDE THE BASKANDI MADRASA, BASKAND",ASSAM,,,,,no_match
+"BASKANDI POND INSIDE THE BASKANDI MADRASA, BASKANDI, ASSAM",ASSAM,,,,,no_match
+"BATHAR KUNTA, SHAIKPET, HYDERABAD",TELANGANA,,,,,no_match
+"BATHUKAMMA KUNTA, B.N. REDDY NAGAR,HAYATHNAGAR( M), RANGAREDDY(D)",TELANGANA,,,,,no_match
+"BATHULA KUNTA, ANMAGAL (V), HAYATHNAGAR (M), RANGAREDDY (D)",TELANGANA,,,,,no_match
+"BATHUR KUNTA, SHAIKPET(V&M), HYDERABAD (D)",TELANGANA,,,,,no_match
+"BATIM LAKE, GOA VELHA, TISWADI - GOA",GOA,,,,,no_match
+"BATODRAWA SATRA POND, NAGAON, ASSAM",ASSAM,,,,,no_match
+BATTARAHALLI LAKE,KARNATAKA,,,,,no_match
+BEENNIGANAHALLI TANK,KARNATAKA,,,,,no_match
+BEGUR TANK,KARNATAKA,,,,,no_match
+BELBONI LAKE NEAR BARJORA,WEST BENGAL,23.3798508,87.2693215,"Barjora, Bankura, West Bengal, India","Barjora, West Bengal, India",ok
+"BELBONI LAKE NEAR BARJORA, BANKURA",WEST BENGAL,23.4370465,87.2649757,"XPRO India Guest House, Barjora, Bankura, West Bengal, India","Barjora Bankura, West Bengal, India",ok
+BELLANDUR LAKE,KARNATAKA,12.9371445,77.6720227,"Bellandur Lake, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, India","Bellandur Lake, Karnataka, India",ok
+BENNIGANAHALLI LAKE,KARNATAKA,12.9970929,77.6656728,"Benniganahalli Lake, K.S. Nissar Ahmed Ward, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, India","Benniganahalli Lake, Karnataka, India",ok
+"BHADRAKALI CHERUVU, BHADRAKALI TEMPLE, WARANGAL",TELANGANA,,,,,no_match
+"BHADRAKALI CHERUVU, NEAR BHADRAKALI TEMPLE, HANUMAKONDA",TELANGANA,17.9948572,79.5828724,"Bhadrakali Temple, NH563, Gandhi Nagar, Hanamkonda, Hanamkonda mandal, Hanumakonda, Telangana, 506007, India","Bhadrakali Temple Hanumakonda, Telangana, India",ok
+"BHADRAKALI CHEVURU, BHADRAKALI TEMPLE, WARANGAL",TELANGANA,,,,,no_match
+"BHALSWA LAKE, DELHI",DELHI,28.7416745,77.1720445,"Bhalswa Lake Boating Point, Rajiv Nagar Extension, Bhalswa, Civil Lines, New Delhi, North Delhi, Delhi, India","Bhalswa Lake Delhi, Delhi, India",ok
+BHATHIKERE,KARNATAKA,,,,,no_match
+BHATHIKERE TANK,KARNATAKA,,,,,no_match
+BHATTARAHALLI LAKE,KARNATAKA,13.0243275,77.7091299,"Bhattarahalli Lake, TC Palya, Bhattarahalli, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, India","Bhattarahalli Lake, Karnataka, India",ok
+BHEEMSANDRA TANK,KARNATAKA,,,,,no_match
+BHEEMTAL LAKE,UTTARAKHAND,,,,,no_match
+"BHEEMTAL LAKE,DISTRICT-NAINITAL",UTTARAKHA ND,,,,,no_match
+BHUTANALA LAKE,KARNATAKA,,,,,no_match
+BIBINAGAR TANK,TELANGANA,,,,,no_match
+"BIBINAGAR TANK,",TELANGANA,,,,,no_match
+BILAWALI TALAB AT INDORE,MADHYA PRADESH,22.7203616,75.8681996,"Indore, Juni Indore Tahsil, Indore, Madhya Pradesh, 452001, India","Indore, Madhya Pradesh, India",ok
+BINDUSAGAR ( RELIGIOUS POND OF BHUBANESWAR,ODISHA,,,,,no_match
+BINDUSAGAR ( RELIGIOUS POND OF BHUBANESWAR CITY),ODISHA,,,,,no_match
+BINDUSAGAR ( RELIGIOUS POND OF BHUBANESWAR CITY) (NORTH) (LINGRAJ TEMPLE),ODISHA,,,,,no_match
+"BINDUSAROVAR, SIDDHPUR (DIST.PATAN)",GUJARAT,,,,,no_match
+"BINDUSAROVAR, SIDDHPUR (DIST.PATAN)BINDU SAROVAR, AHMEDABAD- PALANUR HIGHWAY, SIDDHPUR, DIST-PATAN",GUJARAT,,,,,no_match
+BISHNU PUSKAR PUKHURI OF HAYAGRIB MADHAB TEMPLE,ASSAM,,,,,no_match
+"BISHNU PUSKAR PUKHURI OF HAYAGRIB MADHAB TEMPLE, HAJO, ASSAM",ASSAM,,,,,no_match
+"BOMRUKUD-DOWLA LAKE(HUDA PARK LAKE ), BUMRUKNUDOWLA (V), RAJENDRANAGAR (M), RANGAREDDY (D)",TELANGANA,,,,,no_match
+"BOR BEEL AT JAKAI, ASSAM",ASSAM,26.6283074,94.1137361,"Jakāi Chuk, Titabor, Jorhat, Assam, 785616, India","Jakai Assam, Assam, India",ok
+"BOR BEEL AT JAKAI., ASSAM",ASSAM,26.6283074,94.1137361,"Jakāi Chuk, Titabor, Jorhat, Assam, 785616, India","Jakai Assam, Assam, India",ok
+"BORBEEL NO. 1 , RAM NAGAR, DIGBOI, PUBLIC WATER SUPPLY, TINSUKIA",ASSAM,,,,,no_match
+"BORDOIBAM BEELMUKH BIRD SANCTUARY, DHEMAJI",ASSAM,,,,,no_match
+BORPUKHURI AT SONARI,ASSAM,27.0268952,95.0191353,"SONARI BORPUKHURI, Sonari, Charaideo, Assam, 785690, India","Borpukhuri, Assam, India",ok
+"BORPUKHURI, NAZIRA, ASSAM",ASSAM,,,,,no_match
+"BORSOLA BEEL, SARABBHATTI, GUWAHATI",ASSAM,,,,,no_match
+"BOTODRIVA SATRA POND, NAGAON, ASSAM",ASSAM,,,,,no_match
+"BRAHMAIAHLINGAM CHERUVU AT NARASINGAPALEM (V), AGIRIPALLI?(M)",ANDHRA PRADESH,,,,,no_match
+"BRAHMAMSAGAR, KANDIMALLAYAPALLI (V)",ANDHRA PRADESH,,,,,no_match
+BRAHMSAROVAR LAKE AT KURUKSHETRA,HARYANA,29.9693747,76.8482787,"Kurukshetra, Thanesar, Kurukshetra, Haryana, 132118, India","Kurukshetra, Haryana, India",ok
+"BRAHMSAROVAR LAKE AT KURUKSHETRA, HARYANA",HARYANA,29.9693747,76.8482787,"Kurukshetra, Thanesar, Kurukshetra, Haryana, 132118, India","Kurukshetra Haryana, Haryana, India",ok
+"BRAMAKUNDA POND, WEST TRIPURA",TRIPURA,,,,,no_match
+BRAMHASAGAR,ANDHRA PRADESH,,,,,no_match
+BUGUDANAHALLI LAKE,KARNATAKA,,,,,no_match
+"BULBUL KUNTA, LAXMI NAGAR (V), RAJENDRANAGAR",TELANGANA,,,,,no_match
+"BULBUL KUNTA, LAXMIGUDA, RAJENDRANAGAR (M), RANGAREDDY DISTRICT",TELANGANA,,,,,no_match
+BYRAMANGALA LAKE,KARNATAKA,,,,,no_match
+BYRAMANGALA TANK,KARNATAKA,,,,,no_match
+BYRASANDRA TANK,KARNATAKA,,,,,no_match
+"CAMPUS LAKE, ICRISAT",TELANGANA,,,,,no_match
+"CAMPUS LAKE, ICRISAT, KACHIREDDI PALLY (V), RAMACHANDRAPURAM (M),SANGAREDDY DISTRICT",TELANGANA,,,,,no_match
+CARAMBOLIM LAKE,GOA,15.4905424,73.9275775,"Carambolim Lake Notified Wetland, Corlim, Gandaulim, Tiswadi, North Goa, Goa, India","Carambolim Lake, Goa, India",ok
+CENTRAL SITE,JAMMU & KASHMIR,,,,,no_match
+"CHAKALAVANI CHERUVU , LINGAMPALLY(V), SHERILINGAMPALLY(M), RANGA REDDY(D)",TELANGANA,,,,,no_match
+"CHAKALAVANI CHERUVU, LINGAMPALLY, SERILINGAMPALLY, RR",TELANGANA,,,,,no_match
+CHANAM PUKHURI,MANIPUR,,,,,no_match
+"CHANAM PUKHURI, IMPHAL WEST, MANIPUR",MANIPUR,,,,,no_match
+"CHAND DUBI BEEL, CHAND DUBI, ASSAM",ASSAM,,,,,no_match
+"CHANDANA CHERUVU, JILLELAGUDA (V), RANGAREDDY (D)",TELANGANA,,,,,no_match
+CHANDAPURA LAKE,KARNATAKA,,,,,no_match
+"CHANDOLA LAKE AT AHMEDABAD,",GUJARAT,22.986953,72.5869638,"Chandola Lake, Shah E Alam Roza, Maninagar Taluka, Ahmedabad, Gujarat, India","Chandola Lake, Gujarat, India",ok
+"CHANDOLA LAKE AT AHMEDABAD, GUJARAT",GUJARAT,22.986953,72.5869638,"Chandola Lake, Shah E Alam Roza, Maninagar Taluka, Ahmedabad, Gujarat, India","Chandola Lake, Gujarat, India",ok
+CHANGU LAKE,SIKKIM,,,,,no_match
+CHATURDASH DEBATA BARI POND,TRIPURA,,,,,no_match
+CHELEKERE LAKE,KARNATAKA,13.0267877,77.6454951,"Chelekere, Chellakere, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, India","Chelekere Lake, Karnataka, India",ok
+"CHENGAMBAKAM TANK IN SRI CITY SEZ, IRUGULAM (V)",ANDHRA PRADESH,,,,,no_match
+"CHENGAMBAKAM TANK IN SRI CITY SEZ, TIRUPATHI",ANDHRA PRADESH,,,,,no_match
+CHIKKABANAVARA LAKE,KARNATAKA,13.0827492,77.5080115,"Chikkabanavara Lake, Chikka Banavara, Bangalore North, Bengaluru Urban, Karnataka, India","Chikkabanavara Lake, Karnataka, India",ok
+"CHIKKABANVARA LAKE, CHIKKABANWARA, BENGALURU NORTH",KARNATAKA,,,,,no_match
+CHILKA AT RAMBHA,ODISHA,19.6865198,85.1792496,"Chilka, Chilika Bypass, Langaleswar, Balugaon, Khordha, Odisha, 761029, India","Chilka, Odisha, India",ok
+CHILKA LAKE (RAMSAR SITE),ODISHA,,,,,no_match
+CHILKA LAKE AT RAMBHA (RAMSAR SITE),ODISHA,19.7238472,85.3474734,"Chilka Lake, Krushna Prasad, Puri, Odisha, India","Chilka Lake, Odisha, India",ok
+CHILKA LAKE AT SATAPADA (RAMSAR SITE),ODISHA,19.7238472,85.3474734,"Chilka Lake, Krushna Prasad, Puri, Odisha, India","Chilka Lake, Odisha, India",ok
+"CHILUKALA KUNTA, HCU,GACHIBOWLI(V), SERILINGAMPALLY(M), RANGAREDDY(D)",TELANGANA,,,,,no_match
+"CHINNA BANDAM, SURARAM, QUTUBULLAPUR, MEDCHAL – MALKAGIRI",TELANGANA,,,,,no_match
+"CHINNA BANDHAM, SURARAM(V), QUTHBULLAPUR(M), MEDCHAL MALKAJGIRI(D)",TELANGANA,,,,,no_match
+"CHINNA CHERUVU, RAMANTHAPUR (V),",TELANGANA,17.3934368,78.5390871,"Ramanthapur chinna cheruvu, Ward 9 Ramanthapur, Greater Hyderabad Municipal Corporation East Zone, Hyderabad, Uppal mandal, Medchal–Malkajgiri, Telangana, India","Chinna Cheruvu Ramanthapur, Telangana, India",ok
+"CHINNA PEDDA CHERUVU, GOPANPALLY(V), SHERILINGAMPALLY(M), RANGA REDDY(D)",TELANGANA,,,,,no_match
+"CHINNA PEDDA CHERUVU, GOPANPALLY, SERILINGAMPALLY, RR",TELANGANA,,,,,no_match
+"CHINNA WADDEPALLY TANK, WARANGAL",TELANGANA,,,,,no_match
+"CHINNA WADEPALLI CHERUVU, ENUMAMULA(V), WARANGAL(M&D)",TELANGANA,,,,,no_match
+CHINNAKURCHI KERE,KARNATAKA,,,,,no_match
+CHINNAPANHALLI LAKE,KARNATAKA,,,,,no_match
+CHINNAPPANAHALLI LAKE,KARNATAKA,12.9658555,77.7069514,"Chinnappanahalli Lake, AECS Layout, Priyadarshini Ward, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, India","Chinnappanahalli Lake, Karnataka, India",ok
+"CHINNARAYAN CHERUVU, ALWAL (V)",TELANGANA,,,,,no_match
+"CHINNARAYANA CHERUVU, ALWAL (V&M), MEDCHAL- MALKAJGIRI (D)",TELANGANA,,,,,no_match
+"CHINTAL CHERUVU, GAJULARAMARAM(V), QUTHBULLAPUR(M), MEDCHAL MALKAJGIRI(D)",TELANGANA,,,,,no_match
+"CHINTAL CHERUVU, GAJULARAMARAM, QUTUBULLAPUR, MEDCHAL – MALKAGIRI",TELANGANA,,,,,no_match
+"CHIRAKKAL CHIRA ,KADALAYI,KANNUR",KERALA,,,,,no_match
+"CHITKUL TANK, CHITKUL (V) PATANCHERU (M) SANGAREDD",TELANGANA,,,,,no_match
+"CHITKUL TANK, CHITKUL (V) PATANCHERU (M) SANGAREDDY DISTRICT",TELANGANA,,,,,no_match
+"CHITKUL TANK,CHITKUL (V), PATANCHERU (M), SANGAREDDY DISTRICT",TELANGANA,,,,,no_match
+CHORAL DAM NEAR INDORE,MADHYA PRADESH,22.4037283,75.7516551,"Choral Dam, Rampuriya, Mhow Tahsil, Indore, Madhya Pradesh, India","Choral Dam, Madhya Pradesh, India",ok
+CITY LAKE OF NADIAD,GUJARAT,,,,,no_match
+"CITY LAKE OF NADIADKHETA TALAV (CITY LAKE) ,NADIAD, DIST:KHEDA",GUJARAT,,,,,no_match
+CURTORIM LAKE,GOA,15.2894364,74.0187747,"Curtorim Lake, Curtorim, Salcete, South Goa, Goa, India","Curtorim Lake, Goa, India",ok
+DAL AT ASHAIBAGH BRIDGE,JAMMU & KASHMIR,32.7320454,75.5184869,"Dal, Janona, Billawar, Kathua district, Jammu and Kashmir, India","Dal, Jammu & Kashmir, India",ok
+DAL AT JOGILANKER,JAMMU & KASHMIR,32.7320454,75.5184869,"Dal, Janona, Billawar, Kathua district, Jammu and Kashmir, India","Dal, Jammu & Kashmir, India",ok
+DAL AT NAYADYAR,JAMMU & KASHMIR,32.7320454,75.5184869,"Dal, Janona, Billawar, Kathua district, Jammu and Kashmir, India","Dal, Jammu & Kashmir, India",ok
+DAL LAKE AT ABIKARPORA,JAMMU & KASHMIR,34.1137233,74.8700063,"Dal Lake, Srinagar, Jammu and Kashmir, India","Dal Lake, Jammu & Kashmir, India",ok
+DAL LAKE AT ASHAIBAGH BRIDGE,JAMMU & KASHMIR,34.1137233,74.8700063,"Dal Lake, Srinagar, Jammu and Kashmir, India","Dal Lake, Jammu & Kashmir, India",ok
+DAL LAKE AT CHAIRCHINARI,JAMMU & KASHMIR,34.1137233,74.8700063,"Dal Lake, Srinagar, Jammu and Kashmir, India","Dal Lake, Jammu & Kashmir, India",ok
+DAL LAKE AT DALGATE,JAMMU & KASHMIR,34.1137233,74.8700063,"Dal Lake, Srinagar, Jammu and Kashmir, India","Dal Lake, Jammu & Kashmir, India",ok
+DAL LAKE AT DHOBIGHAT,JAMMU & KASHMIR,34.1137233,74.8700063,"Dal Lake, Srinagar, Jammu and Kashmir, India","Dal Lake, Jammu & Kashmir, India",ok
+DAL LAKE AT ENTRY POINT OF TALIBAL NALLAH,JAMMU & KASHMIR,34.1137233,74.8700063,"Dal Lake, Srinagar, Jammu and Kashmir, India","Dal Lake, Jammu & Kashmir, India",ok
+DAL LAKE AT HABAK,JAMMU & KASHMIR,34.1137233,74.8700063,"Dal Lake, Srinagar, Jammu and Kashmir, India","Dal Lake, Jammu & Kashmir, India",ok
+DAL LAKE AT HAZRATBAL,JAMMU & KASHMIR,34.1273065,74.8413598,"Lake Dal Road, Hazratbal, Srinagar, Jammu and Kashmir, 190023, India","Dal Lake At Hazratbal, Jammu & Kashmir, India",ok
+DAL LAKE AT JOGILANKER,JAMMU & KASHMIR,34.1137233,74.8700063,"Dal Lake, Srinagar, Jammu and Kashmir, India","Dal Lake, Jammu & Kashmir, India",ok
+DAL LAKE AT NAYADYAR,JAMMU & KASHMIR,34.1137233,74.8700063,"Dal Lake, Srinagar, Jammu and Kashmir, India","Dal Lake, Jammu & Kashmir, India",ok
+"DAL LAKE AT NIGEEN, WATER INTAKE PT OF POKHRIBAL W",JAMMU & KASHMIR,34.1137233,74.8700063,"Dal Lake, Srinagar, Jammu and Kashmir, India","Dal Lake, Jammu & Kashmir, India",ok
+"DAL LAKE AT NIGEEN, WATER INTAKE PT OF POKHRIBAL WATER TREATMENT PLANT",JAMMU & KASHMIR,34.1137233,74.8700063,"Dal Lake, Srinagar, Jammu and Kashmir, India","Dal Lake, Jammu & Kashmir, India",ok
+"DAL LAKE AT NISHAT, WATER INTAKE POINT OF NISHAT W",JAMMU & KASHMIR,34.1137233,74.8700063,"Dal Lake, Srinagar, Jammu and Kashmir, India","Dal Lake, Jammu & Kashmir, India",ok
+"DAL LAKE AT NISHAT, WATER INTAKE POINT OF NISHAT WATER TREATMENT PLANT",JAMMU & KASHMIR,34.1137233,74.8700063,"Dal Lake, Srinagar, Jammu and Kashmir, India","Dal Lake, Jammu & Kashmir, India",ok
+DAL LAKE AT SADAPORA,JAMMU & KASHMIR,34.1137233,74.8700063,"Dal Lake, Srinagar, Jammu and Kashmir, India","Dal Lake, Jammu & Kashmir, India",ok
+DAL LAKE AT SONALANK,JAMMU & KASHMIR,34.1137233,74.8700063,"Dal Lake, Srinagar, Jammu and Kashmir, India","Dal Lake, Jammu & Kashmir, India",ok
+DAL LAKE AT SRINAGAR,JAMMU & KASHMIR,34.1273065,74.8413598,"Lake Dal Road, Hazratbal, Srinagar, Jammu and Kashmir, 190023, India","Dal Lake At Srinagar, Jammu & Kashmir, India",ok
+"DAL LAKE AT SRINAGAR, J&K",JAMMU & KASHMIR,34.1137233,74.8700063,"Dal Lake, Srinagar, Jammu and Kashmir, India","Dal Lake, Jammu & Kashmir, India",ok
+DAL LAKE NEAR NISHAT LAM,JAMMU & KASHMIR,34.1137233,74.8700063,"Dal Lake, Srinagar, Jammu and Kashmir, India","Dal Lake, Jammu & Kashmir, India",ok
+"DAL SAGAR TALAB, DIST SEONI",MADHYA PRADESH,,,,,no_match
+DALAVAI LAKE,KARNATAKA,,,,,no_match
+DALI TANK,ANDHRA PRADESH,,,,,no_match
+"DALI TANK,VEMULADA (V), TEKKALI (M)",ANDHRA PRADESH,,,,,no_match
+"DALONI BEEL NEAR JOGIGHOPA, ASSAM",ASSAM,26.2222913,90.5731185,"Jogighopa, Boitamari, Bongaigaon, Assam, 783382, India","Jogighopa Assam, Assam, India",ok
+DASARAHALLI TANK,KARNATAKA,13.0411364,77.5124586,"Dasarahalli Tank, Chokkasandra, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India","Dasarahalli Tank, Karnataka, India",ok
+"DEEPAR BEEL AT BORAGAON NEAR IASST, GUWAHATI, ASSA",ASSAM,,,,,no_match
+"DEEPAR BEEL AT BORAGAON NEAR IASST, GUWAHATI, ASSAM",ASSAM,26.11114,91.6853199,"Insitute of Advanced Study in Science and Technology, IASST, Paschim Boragaon, Garchuk, Vigyan Path, Guwahati, Kamrup Metropolitan, Assam, 781035, India","Iasst Guwahati Assam, Assam, India",ok
+"DEEPAR BEEL, ASSAM",ASSAM,,,,,no_match
+"DEEPOR BEEL AT BORAGAON NEAR IASST, GUWAHATI, ASSAM",ASSAM,26.1214488,91.6488261,"Deepor Beel, Azara, Kamrup Metropolitan, Assam, India","Deepor Beel, Assam, India",ok
+"DEEPOR BEEL NEAR DHARAPUR CHARIALI, GUWAHATI, ASSAM",ASSAM,26.1214488,91.6488261,"Deepor Beel, Azara, Kamrup Metropolitan, Assam, India","Deepor Beel, Assam, India",ok
+DEVARABEESANAHALLI LAKE,KARNATAKA,,,,,no_match
+DEVARAKERE TANK,KARNATAKA,,,,,no_match
+DEVARAYASAMUDRA LAKE,KARNATAKA,,,,,no_match
+DEVASANDRA LAKE,KARNATAKA,13.0018869,77.7032409,"Devasandra lake, Chikka Devasandra, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, India","Devasandra Lake, Karnataka, India",ok
+"DHAMBUR LAKE, DHALAI",TRIPURA,,,,,no_match
+DHARMASAGAR TANK NEAR WARANGAL,TELANGANA,17.9820644,79.5970954,"Warangal, Warangal mandal, Warangal, Telangana, 506002, India","Warangal, Telangana, India",ok
+"DHARMASAGAR TANK, DHARMASAGAR(V&M), HANUMAKONDA DISTRICT",TELANGANA,,,,,no_match
+"DHAROI DAM, DIST. MEHSANA.",GUJARAT,,,,,no_match
+DHOREKERE,KARNATAKA,,,,,no_match
+DHOREKERE TANK,KARNATAKA,,,,,no_match
+"DHUDHIA TALAV AT NAVSARI, DIST. NAVSARI.",GUJARAT,20.8115045,72.9966509,"Bank of India, NH360, Gandevi Taluka, Navsari, Gujarat, 396360, India","Navsari Dist Navsari, Gujarat, India",ok
+"DHUDHIA TALAV AT NAVSARI, DIST. NAVSARI.AT- KAGADIWAD, NAVSARI CITY, TA & DI. NAVSARI, GUJARAT.",GUJARAT,,,,,no_match
+"DIGHALI PUKHURI, GUWAHATI, ASSAM",ASSAM,,,,,no_match
+"DIGHI TALAB NEAR KACHHARI ROAD, GAYA",BIHAR,,,,,no_match
+DIMASAGAR LAKE,TRIPURA,,,,,no_match
+"DIMASAGAR LAKE, NORTH GATE",TRIPURA,,,,,no_match
+"DIMNA LAKE, DIMNA",JHARKHAND,,,,,no_match
+"DIPLAI BEEL AT SILGARA, KOKRAJHAR",ASSAM,26.3689574,90.2735165,"Silgara Kokrajhar Road, Kokrajhar, Assam, 783370, India","Silgara Kokrajhar, Assam, India",ok
+"DMRL LAKE, KANCHANBAGH, BANDLAGUDA, HYDERABAD",TELANGANA,,,,,no_match
+"DMRL LAKE, KANCHANBAGH, CHANDRAYANGUDA (M), HYDERABAD (D)",TELANGANA,,,,,no_match
+DODDABIDARAKALLU LAKE,KARNATAKA,,,,,no_match
+DODDAKANNEHALLI LAKE,KARNATAKA,,,,,no_match
+DODDAKERE TANK,KARNATAKA,,,,,no_match
+DODDAKERE TANK(KUNIGAL),KARNATAKA,,,,,no_match
+DODDANAKUNDI TANK,KARNATAKA,,,,,no_match
+DODDANEKKUNDI LAKE,KARNATAKA,,,,,no_match
+DURGABARI POND,TRIPURA,,,,,no_match
+DURGAM CHERUVU,TELANGANA,17.4310553,78.3897305,"Durgam Cheruvu, Ward 104 Kondapur, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Serilingampalle mandal, Ranga Reddy, Telangana, India","Durgam Cheruvu, Telangana, India",ok
+"DURGAM CHERUVU , RAIDURG (V), SERILINGAMPALLY (M), RANGAREDDY (D)",TELANGANA,,,,,no_match
+DURGAM CHEVURU,TELANGANA,,,,,no_match
+DYAVASANDRA TANK,KARNATAKA,,,,,no_match
+"ELANGABEEL SYSTEM (CONNECTED TO R. KOLONG), ASSAM",ASSAM,,,,,no_match
+ELANGABEEL SYSTEM POND (CONNECTED TO R. KOLANG),ASSAM,,,,,no_match
+"ELANGABEEL SYSTEM POND (CONNECTED TO R. KOLANG), ASSAM",ASSAM,,,,,no_match
+"ERDHANOOR TANK, ERDHANOOR (V), PATANCHERU (M), SANGAREDDY DISTRICT",TELANGANA,,,,,no_match
+"ERRA KUNTA, LAXMIGUDA (V), RAJENDRANAGAR (M), RANGAREDDY (D)",TELANGANA,,,,,no_match
+"FATEH SAGAR LAKE AT UDAIPUR INTAKE POINT OF PHED,",RAJASTHAN,,,,,no_match
+"FATEH SAGAR LAKE AT UDAIPUR INTAKE POINT OF PHED, RAJASTHAN",RAJASTHAN,,,,,no_match
+"FISHPOND, RAIL CROSSING, NEAR THERMAL POWER PLANT, BAIRABI,KOLASIB DIST.",MIZORAM,,,,,no_match
+"FOX SAGAR, JEEDIMETLA (V), QUTUBULLAPUR (M), MEDCHAL MALKAJGIRI (D)",TELANGANA,,,,,no_match
+"FOX SAGAR, JEEDIMETLA, RANGA REDDY",TELANGANA,,,,,no_match
+GACCHAKAYALA PORA (LAGOON),ANDHRA PRADESH,,,,,no_match
+"GACHAKAYALA PORA (LAKE), GACHAKAYALA PORA (V), KATRENIKONA (M)",ANDHRA PRADESH,,,,,no_match
+"GADDAPOTHARAM CHERUVU, GADDAPOTHARAM (V), JINNARAM (M), SANGAREDDY DISTRICT",TELANGANA,,,,,no_match
+"GADDAPOTHARAM CHERUVU, GADDAPOTHARAM VILLAGE, JINN",TELANGANA,,,,,no_match
+"GADDAPOTHARAM CHERUVU, GADDAPOTHARAM VILLAGE, JINNARAM MANDAL, SANGAREDDY DIST",TELANGANA,,,,,no_match
+"GALA BEEL AT DERGAON, ASSAM",ASSAM,26.6912061,93.9494079,"Dergaon, Golaghat, Assam, India","Dergaon Assam, Assam, India",ok
+"GANDIGUDEM , MEDAK DISTRICT",TELANGANA,,,,,no_match
+"GANDIGUDEM TANK , MEDAK DISTRICT",TELANGANA,,,,,no_match
+"GANDIGUDEM TANK, GANDIGUDEM(V),AMEEN PUR(M), SANGAREDDY(D)",TELANGANA,,,,,no_match
+"GANGA PUKHURI, NALBARI (GORDON SCHOOL), ASSAM",ASSAM,,,,,no_match
+GANGA SAGAR JABALPUR,MADHYA PRADESH,,,,,no_match
+"GANGARAM PEDDA CHERUVU, GANGARAM(V), SERLINGAMPALLY (M), RANGAREDDY DISTRICT",TELANGANA,,,,,no_match
+GANGINENI CHERUVU,ANDHRA PRADESH,13.2047048,79.0995936,"gangineni cheruvu, Greamspet, Chittoor, Chittoor Mandal, Chittoor District, Andhra Pradesh, 517001, India","Gangineni Cheruvu, Andhra Pradesh, India",ok
+"GANGINENI CHERUVU, CHITTOOR TOWN",ANDHRA PRADESH,,,,,no_match
+"GANGONDANA HALLI LAKE, BENGALURU NORTH",KARNATAKA,,,,,no_match
+GANGONDANAHALLI LAKE,KARNATAKA,13.0184239,77.4741321,"Gangondanahalli Lake, Gangodanahalli, Bangalore North, Bengaluru Urban, Karnataka, India","Gangondanahalli Lake, Karnataka, India",ok
+GANIGARAHOSAHALLIKE RE TANK,KARNATAKA,,,,,no_match
+GANIGARAHOSAHALLIKERE,KARNATAKA,,,,,no_match
+GANIGARAHOSAHALLIKERE TANK,KARNATAKA,,,,,no_match
+"GAPE SAGAR LAKE, DUNGARPUR, RAJASTHAN",RAJASTHAN,,,,,no_match
+"GAPE- SAGAR LAKE, DUNGARPUR, RAJASTHAN",RAJASTHAN,,,,,no_match
+"GARGEYAPURAM LAKE GARGEYAPURAM (V), KURNOOL (M)",ANDHRA PRADESH,,,,,no_match
+GARUDACHARPALYA LAKE,KARNATAKA,12.9909427,77.6959734,"Garudacharpalya Lake, Garudachar Palya, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, India","Garudacharpalya Lake, Karnataka, India",ok
+GARUDACHARPALYA TANK,KARNATAKA,,,,,no_match
+"GAURISAGAR TANK, GAURISAGAR, ASSAM",ASSAM,,,,,no_match
+GAVENAHALLIKERE,KARNATAKA,,,,,no_match
+GOBINDSAGAR LAKE AT BILASPUR,HIMACHAL PRADESH,31.3380959,76.7611631,"Bilaspur, Himachal Pradesh, India","Bilaspur, Himachal Pradesh, India",ok
+"GOBINDSAGAR LAKE AT BILASPUR, H.P.",HIMACHAL PRADESH,,,,,no_match
+GOBINDSAGAR LAKE D/S OF BILASPUR TOWN,HIMACHAL PRADESH,,,,,no_match
+"GOKALPUR TALAB, DIST JABALPUR",MADHYA PRADESH,,,,,no_match
+"GOMTI LAKE, OPP, RANCHODAJI TEMPLE, DAKOR, KHEDA",GUJARAT,,,,,no_match
+"GOMTI LAKE, OPP, RANCHODAJI TEMPLE, DAKOR, KHEDAGOMTI LAKE, OPP: RANCHODAJI TEMPLE, DAKOR, KHEDA",GUJARAT,,,,,no_match
+"GOPHUR TANK, GOPHUR, ASSAM",ASSAM,,,,,no_match
+"GOPI CHERUVU, LINGAMPALLY(V), SHERILINGAMPALLY(M), RANGA REDDY(D)",TELANGANA,,,,,no_match
+"GOPI CHERUVU, LINGAMPALLY, SERILINGAMPALLY, RR",TELANGANA,,,,,no_match
+GOTTEGRE LAKE,KARNATAKA,,,,,no_match
+GOTTIGERE LAKE,KARNATAKA,,,,,no_match
+"GOVERDHAN SAGAR, UDAIPUR",RAJASTHAN,24.5439951,73.6858472,"Goverdhan Sagar Park, Udaipur, Girwa Tehsil, Udaipur, Rajasthan, 313001, India","Goverdhan Sagar Udaipur, Rajasthan, India",ok
+GOVINDGARH LAKE,MADHYA PRADESH,24.3745898,81.2757128,"Govindgarh Lake, Purainihatola, Govindgarh, Huzur Tahsil, Rewa, Madhya Pradesh, 486550, India","Govindgarh Lake, Madhya Pradesh, India",ok
+GOVINDGARH TANK,MADHYA PRADESH,,,,,no_match
+"GOYSAGAR TANK, SIBSAGAR, ASSAM",ASSAM,,,,,no_match
+GUBBALAL KERE,KARNATAKA,,,,,no_match
+GUBBALAL LAKE,KARNATAKA,,,,,no_match
+"GURUNATH CHERUVU, MIYAPUR (V), SHERILINGAMPALLY(M), RANGA REDDY (D)",TELANGANA,,,,,no_match
+"GURUNATH CHERUVU, MIYAPUR, SERILINGAMPALLY, RR",TELANGANA,,,,,no_match
+HAINARAKATTE,KARNATAKA,,,,,no_match
+HAINARAKATTE TANK,KARNATAKA,,,,,no_match
+"HAMISAR TALAV, BHUJ",GUJARAT,,,,,no_match
+"HAMISAR TALAV, BHUJPATVADI NAKU,NEAR ASHAPURA TEMPLE,TA:BHUJ,DIST:KU TCH(WEST)",GUJARAT,,,,,no_match
+HANDIKERE (KOPPAL) TANK,KARNATAKA,,,,,no_match
+HANUMAN GHAT ON DUDHPUKUR AT TARAKESHWAR,WEST BENGAL,22.6292361,88.3805647,"Tarakeshwar Bhander, KC Ghosh Road, Cossipore, Kolkata, Greater Kolkata, Barrackpur - II, North 24 Parganas, West Bengal, 700050, India","Tarakeshwar, West Bengal, India",ok
+"HANUMAN GHAT ON DUDHPUKUR AT TARAKESHWAR, HOOGHLY",WEST BENGAL,,,,,no_match
+HANUMANTAL JABALPUR,MADHYA PRADESH,,,,,no_match
+HANUMANTHAPURAKAT TE TANK,KARNATAKA,,,,,no_match
+HANUMANTHAPURAKATTE,KARNATAKA,,,,,no_match
+HANUMANTHAPURAKATTE TANK,KARNATAKA,,,,,no_match
+HARALAKUNTE LAKE,KARNATAKA,,,,,no_match
+HARALUR LAKE,KARNATAKA,12.8971628,77.6628189,"Haralur Lake, Haralur, Kasavanahalli, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India","Haralur Lake, Karnataka, India",ok
+"HARDOI PUKHURI, CHARAIDEW, ASSAM",ASSAM,,,,,no_match
+"HARIKE LAKE AT HARIKE VILLAGE, PUNJAB",PUNJAB,31.1613915,74.9959478,"Harike Lake WLS, Sultanpur Lodhi Tahsil, Kapurthala, Punjab, India","Harike Lake, Punjab, India",ok
+"HARIKE LAKE D-S FROM CANAL, PUNJAB",PUNJAB,,,,,no_match
+"HARIKE LAKE D/S FROM CANAL, PUNJAB",PUNJAB,,,,,no_match
+HARWALE WATER FALL,GOA,,,,,no_match
+"HASILA BEEL, GOALPARA (HASILA BEEL), DIST. GOPALPARA, ASSAM",ASSAM,,,,,no_match
+"HASMATHPET LAKE, HASMATHPET",TELANGANA,,,,,no_match
+"HASMATHPET LAKE, HASMATHPET, RANGA REDDY",TELANGANA,,,,,no_match
+"HASMATHPET LAKE, HASMATHPET, RANGA REDDY,",TELANGANA,,,,,no_match
+HATISHALA GHAT ON DUDHPUKUR AT TARAKESHWAR,WEST BENGAL,22.6292361,88.3805647,"Tarakeshwar Bhander, KC Ghosh Road, Cossipore, Kolkata, Greater Kolkata, Barrackpur - II, North 24 Parganas, West Bengal, 700050, India","Tarakeshwar, West Bengal, India",ok
+"HATISHALA GHAT ON DUDHPUKUR AT TARAKESHWAR, HOOGHLY",WEST BENGAL,,,,,no_match
+HAVALIKERE,KARNATAKA,,,,,no_match
+HAVALIKERE TANK,KARNATAKA,,,,,no_match
+HAZARIBAGH MEETHAJHIL,JHARKHAND,,,,,no_match
+"HEBALLA VALLEY LAKE AT D-S ROAD BRIDGE NR. MANDYA, KARNATAKA",KARNATAKA,,,,,no_match
+"HEBALLA VALLEY LAKE AT D/S ROAD BRIDGE NR. MANDYA,",KARNATAKA,,,,,no_match
+HEBBAL LAKE,KARNATAKA,12.3579894,76.6105084,"Hebbal Lake, Hebbalu, Mysuru, Mysuru taluk, Mysuru District, Karnataka, 570001, India","Hebbal Lake, Karnataka, India",ok
+HEREKERE,KARNATAKA,12.9512305,77.4587347,"Sulikere/ Herekere Lake, Ramasandra, Bangalore South, Bengaluru Urban, Karnataka, India","Herekere, Karnataka, India",ok
+HEREKERE TANK,KARNATAKA,,,,,no_match
+HEROHALLI TANK,KARNATAKA,,,,,no_match
+HESARAGHATTA LAKE,KARNATAKA,13.1671063,77.4921957,"Hesaraghatta Lake, Byatha, Aivarakandapura, Yelahanka taluku, Bengaluru Urban, Karnataka, India","Hesaraghatta Lake, Karnataka, India",ok
+HESARAGHATTA TANK,KARNATAKA,,,,,no_match
+"HIMAYAT SAGAR LAKE , R.R.DIST.",TELANGANA,,,,,no_match
+"HIMAYATHSAGAR LAKE, SHAMSHABAD (M), RANGA REDDY DIST.",TELANGANA,,,,,no_match
+HIRANMEI PUKHURI AT HIYANGLAM,MANIPUR,24.5254809,93.9288808,"Hiyanglam PHC, NH137A, Kakching, Kakching subdivision, Kakching district, Manipur, 795103, India","Hiyanglam, Manipur, India",ok
+HIRANMEI PUKHURI AT THOUBAL,MANIPUR,24.6386954,93.996871,"Thoubal, Thoubal Subdivision, Thoubal district, Manipur, 795138, India","Thoubal, Manipur, India",ok
+"HIRANMEI PUKHURI AT THOUBAL, MANIPUR",MANIPUR,24.6386954,93.996871,"Thoubal, Thoubal Subdivision, Thoubal district, Manipur, 795138, India","Thoubal Manipur, Manipur, India",ok
+"HITKASA TAILING DAM, RAJHARA, CHHATISGARH.",CHHATTISGARH,,,,,no_match
+"HITKASA TAILING DAM, RAJHARA, CHHATISGARH.(DALLI RAJHARA IRON ORE MINES, DALLI RAJHARA)",CHHATTISGARH,,,,,no_match
+"HOLUDUNGA BEEL NEAR GAI NADI/ RIVER AT SOMARAJAN, DHEMA JI",ASSAM,,,,,no_match
+"HOLY POND OF SHIV GANGA JARMUNDI, DUMKA",JHARKHAND,,,,,no_match
+"HORDAI PUKHURI, CHARAIDEW, ASSAM",ASSAM,,,,,no_match
+HOSAKEREHALLI LAKE,KARNATAKA,,,,,no_match
+HOSKERE LAKE,KARNATAKA,,,,,no_match
+HUDA PARK LAKE/ BUMRUKH KHAN DOWLA,TELANGANA,,,,,no_match
+HULEDANAHALLI LAKE,KARNATAKA,,,,,no_match
+HULIKERE LAKE,KARNATAKA,,,,,no_match
+HULIMAVU LAKE,KARNATAKA,12.8700812,77.6042048,"Hulimavu Lake, Vijaya Bank Layout, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India","Hulimavu Lake, Karnataka, India",ok
+HULLIGE TANK,KARNATAKA,,,,,no_match
+HUNASINA KERE,KARNATAKA,13.0151526,76.0827096,"Hunasina Kere, Dr. Rajkumar Nagara, Hassan, Hasana taluk, Hassan, Karnataka, 573201, India","Hunasina Kere, Karnataka, India",ok
+HUNASINA KERE LAKE,KARNATAKA,,,,,no_match
+HUNASINA KERE TANK,KARNATAKA,,,,,no_match
+HUNDIKERE (KOPPAL),KARNATAKA,,,,,no_match
+HUNDIKERE (KOPPAL) TANK,KARNATAKA,,,,,no_match
+"HUSSAIN SAGAR LAKE, BUDAMERU",TELANGANA,,,,,no_match
+"HUSSAIN SAGAR LAKE, DOMALGUDA (V), HYDERABAD",TELANGANA,,,,,no_match
+IBBALUR LAKE,KARNATAKA,,,,,no_match
+"IBRAHIM CHERUVU, RAJENDRA NAGAR",TELANGANA,,,,,no_match
+"ICRISAT LAKE, ICRISAT",TELANGANA,,,,,no_match
+"ICRISAT LAKE,ICRISAT, MANMOLE (V), RAMACHANDRAPURAM (M), SANGAREDDY DISTRICT",TELANGANA,,,,,no_match
+INDRADYUMNA TANK ( RELIGIOUS POND OF PURI CITY),ODISHA,,,,,no_match
+INDRADYUMNA TANK ( RILIGIOUS POND OF PURI CITY),ODISHA,,,,,no_match
+INORKATTE KERE,KARNATAKA,,,,,no_match
+INTERU SWAMPS,ANDHRA PRADESH,,,,,no_match
+"INTERU SWAMPS, INTERU (V), BANTUMILLI (M)",ANDHRA PRADESH,,,,,no_match
+"ISMAILKHANPET TANK, ISMAILKHANPET (V), SANGAREDDY (M & DISTRICT)",TELANGANA,,,,,no_match
+"ISNAPUR TANK, ISNAPUR (V) PATANCHERU 9M) SANGAREDD",TELANGANA,,,,,no_match
+"ISNAPUR TANK, ISNAPUR (V) PATANCHERU 9M) SANGAREDDY DISTRICT",TELANGANA,,,,,no_match
+"ISNAPUR TANK,PASHAMYLARAM(V ), PATANCHERU (M), SANGAREDDY DISTRICT",TELANGANA,,,,,no_match
+"JAGANNATH DIGHI, GOMATI TRIPURA",TRIPURA,,,,,no_match
+"JAGANNATH DIGHI, SOUTH TRIPURA",TRIPURA,,,,,no_match
+JAGANNATH SAGAR POND OF JEYPORE,ODISHA,,,,,no_match
+"JAIPAL PUKHURI, SIPAJHAR, ASSAM",ASSAM,,,,,no_match
+"JAISAMAND LAKE, ALWAR, RAJASTHAN",RAJASTHAN,,,,,no_match
+"JAISAMAND LAKE, SALUMBER, UDAIPUR, POINT NO. 1, RAJASTHAN",RAJASTHAN,,,,,no_match
+"JAISAMAND LAKE, SALUMBER, UDAIPUR, POINT NO. 2, RAJASTHAN",RAJASTHAN,,,,,no_match
+JAKKSANDRA LAKE,KARNATAKA,,,,,no_match
+JAKKSANDRA LAKE (KASAVANAHALLI LAKE ),KARNATAKA,,,,,no_match
+JAKKUR LAKE,KARNATAKA,13.0867157,77.6116686,"Jakkur Lake, Jakkur, Bengaluru North City Corporation, Bengaluru, Yelahanka taluku, Bengaluru Urban, Karnataka, India","Jakkur Lake, Karnataka, India",ok
+"JALMAHAL, JAIPUR, RAJASTHAN",RAJASTHAN,26.9464697,75.8481678,"JALMAHAL HOSPITAL, New Ramgarh Road, Deewan Colony , JAIPUR, Jaipur, Jaipur Municipal Corporation, Jaipur Tehsil, Jaipur, Rajasthan, 302001, India","Jalmahal Jaipur Rajasthan, Rajasthan, India",ok
+JANUNIA TALAB NEAR W-S,MADHYA PRADESH,25.3665703,77.0472035,"B H A I N S R A W A N Pf, Bhainsarawan, Pohri Tahsil, Shivpuri, Madhya Pradesh, India","W-S, Madhya Pradesh, India",ok
+JANUNIA TALAB NEAR W/S,MADHYA PRADESH,25.3665703,77.0472035,"B H A I N S R A W A N Pf, Bhainsarawan, Pohri Tahsil, Shivpuri, Madhya Pradesh, India","W S, Madhya Pradesh, India",ok
+JANUNIA TALAB NEAR WATER SUPPLY INTAKE WELL SEHORE( M.P.),MADHYA PRADESH,,,,,no_match
+"JAYSAGAR TANK, SIVASAGAR, ASSAM",ASSAM,,,,,no_match
+JENAB SAHAB SOURA,JAMMU & KASHMIR,,,,,no_match
+"JET SAGAR LAKE, BUNDI, RAJASTHAN",RAJASTHAN,,,,,no_match
+JIGANI TANK,KARNATAKA,,,,,no_match
+JIGANI TNAK,KARNATAKA,,,,,no_match
+JOGILANKER,JAMMU & KASHMIR,,,,,no_match
+"JOGULAMBA TEMPLE, GADWAL",TELANGANA,15.8769983,78.1345936,"allampur jogulamba temple, TGSRTC Alampuram Bus Station Inner Road, Alampur, Alampur mandal, Jogulamba Gadwal, Telangana, 509152, India","Jogulamba Temple Gadwal, Telangana, India",ok
+JOLADAKATTE,KARNATAKA,,,,,no_match
+JOLADAKATTE TANK,KARNATAKA,,,,,no_match
+JOREPOKHARI LAKE AT SUKHIAPOKHARI,WEST BENGAL,,,,,no_match
+JORPUKHURI AT UZANBAZAR (UGRATALA TEMPLE),ASSAM,,,,,no_match
+JUNGU KERE,KARNATAKA,,,,,no_match
+JUNGU KERE (DEVARABEESANAHALLI LAKE),KARNATAKA,,,,,no_match
+KAACHACHALLI KOPPALUKERE,KARNATAKA,,,,,no_match
+KAACHACHALLI KOPPALUKERE TANK,KARNATAKA,,,,,no_match
+KACHOHALLI LAKE,KARNATAKA,,,,,no_match
+"KACHOHALLI LAKE, KACHOHALLI, BENGALURU NORTH",KARNATAKA,,,,,no_match
+"KAIDAMMA KUNTA, HAFEEZPET (V), SERILINGAMPALLY (M), RANGAREDDY (D)",TELANGANA,,,,,no_match
+KAIKONDANAHALLI LAKE,KARNATAKA,,,,,no_match
+"KAJIPALLY TANK, KAJIPALLY, MEDAK",TELANGANA,,,,,no_match
+KAKATI POND,KARNATAKA,,,,,no_match
+KALENA AGRAHARA LAKE,KARNATAKA,12.8653973,77.5898754,"Kalena Agrahara lake, Gottigere, Yelenahalli, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India","Kalena Agrahara Lake, Karnataka, India",ok
+"KALISINDH RESERVOIR AT SARANGPUR, RAJGARH",MADHYA PRADESH,23.5695524,76.4837614,"Sarangpur, Sarangpur Tahsil, Rajgarh, Madhya Pradesh, India","Sarangpur Rajgarh, Madhya Pradesh, India",ok
+KALKERE TANK,KARNATAKA,,,,,no_match
+KALLAKATTE KERE TANK,KARNATAKA,,,,,no_match
+"KALYANSAGAR AT MATARBARI, GOMATI TRIPURA",TRIPURA,23.4876517,91.5309384,"Matarbari, Udaipur, Gomati, Tripura, India","Matarbari Gomati Tripura, Tripura, India",ok
+"KALYANSAGAR AT MATARBARI, SOUTH TRIPURA",TRIPURA,,,,,no_match
+"KAMALABARI LAKE INSIDE KAMALABARI CHILDREN,S PARK, GELEKY",ASSAM,,,,,no_match
+"KAMALPUR BEEL, KAMALPUR",ASSAM,,,,,no_match
+KAMMAGONDANAHALLI LAKE,KARNATAKA,13.0685129,77.5241545,"Kammagondanahalli Lake, Shettihalli, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India","Kammagondanahalli Lake, Karnataka, India",ok
+KAMMASANDRA LAKE,KARNATAKA,12.8255739,77.6950614,"Kammasandra Lake, Kommasandra, Andapura, Anekal, Bengaluru Urban, Karnataka, India","Kammasandra Lake, Karnataka, India",ok
+KAMMASANDRA TANK,KARNATAKA,,,,,no_match
+KAMMGONDANAHALLI LAKE,KARNATAKA,,,,,no_match
+"KAMUNI CHERUVU, MOOSAPET (V), KUKATPALLY (M),MEDCHAL- MALKAJGIRI (D)",TELANGANA,,,,,no_match
+"KAMUNI CHERUVU, SHAMSHABAD (V&M), RANGAREDDY DISTRICT",TELANGANA,,,,,no_match
+KANAGAN LAKE,PUDUCHERRY,,,,,no_match
+"KANAGAN LAKE, LAKE ROAD, KADHIRGAMAM, PUDUCHERRY.",PUDUCHERR Y,,,,,no_match
+KANCHANAHALLI KOPPALU KERE,KARNATAKA,,,,,no_match
+KANGLA POND NEAR WESTERN KANGLA GATE,MANIPUR,,,,,no_match
+KANHARGAON STOP DAM WATER SUPPLY INTAKE OF CHHINDWARA TOWN,MADHYA PRADESH,,,,,no_match
+"KANKORIA LAKE AT AHMEDABAD, NR. BALVATIKA,",GUJARAT,,,,,no_match
+"KANKORIA LAKE AT AHMEDABAD, NR. BALVATIKA, GUJARAT",GUJARAT,,,,,no_match
+"KAPRA CHERUVU, KAPRA (V), KEESARA (M)",TELANGANA,,,,,no_match
+"KAPRA CHERUVU, KAPRA, RANGA REDDY",TELANGANA,,,,,no_match
+"KAPRAI CHERUVU, SAHEBNAGAR (V), HAYATHNAGAR",TELANGANA,,,,,no_match
+"KAPRAI CHERUVU, SAHEBNAGAR, HAYATHNAGAR,RANGAR EDDY DISTRICT",TELANGANA,,,,,no_match
+"KARANG ISLAND(LOKTAK LAKE), MANIPUR",MANIPUR,,,,,no_match
+KARANJIKERE,KARNATAKA,,,,,no_match
+KARANJIKERE TANK,KARNATAKA,,,,,no_match
+KARIHOBANAHALLI LAKE,KARNATAKA,,,,,no_match
+KASAVANAHALLI LAKE,KARNATAKA,12.9049906,77.6680265,"Kasavanahalli Lake, Kasavanahalli, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India","Kasavanahalli Lake, Karnataka, India",ok
+KATAL DIGHI POND,TRIPURA,,,,,no_match
+KATTAMANCHI CHERUVU,ANDHRA PRADESH,,,,,no_match
+"KATTAMANCHI CHERUVU, NEAR NEW RTC BUS STAND, CHITTOOR TOWN",ANDHRA PRADESH,,,,,no_match
+"KAUSSHALAYA LAKE, PINJORE, PANCHKULA",HARYANA,,,,,no_match
+KAWAR LAKE BEGUSARAI,BIHAR,,,,,no_match
+KAWAR LAKE NEAR JAYMANGLA GARH TEMPLE AT BEGUSARAI,BIHAR,25.5125411,86.0883392,"Begusarai, Bihar, India","Begusarai, Bihar, India",ok
+"KAWAR LAKE, BEGUSARAI",BIHAR,,,,,no_match
+"KAWAR LAKE, BEGUSARAI, BIHAR",BIHAR,,,,,no_match
+KAWSHIKAKERE TANK,KARNATAKA,,,,,no_match
+"KAYALANA JHEEL JODHPUR, RAJASTHAN",RAJASTHAN,,,,,no_match
+"KAYAMKULAM, KERALA",KERALA,9.1722586,76.5014206,"State Bank of India, High School Junction - Police Station Road, Mukkavalla, Kayamkulam, Karthikappally, Alappuzha, Kerala, 690502, India","Kayamkulam Kerala, Kerala, India",ok
+KELEGERE,KARNATAKA,,,,,no_match
+KELEGERE LAKE,KARNATAKA,,,,,no_match
+KELEGERE TANK,KARNATAKA,,,,,no_match
+KEMPAMBUDHI LAKE,KARNATAKA,,,,,no_match
+KEMPAMBUDHI TANK,KARNATAKA,,,,,no_match
+KENGERI TANK,KARNATAKA,,,,,no_match
+"KERWA DAM NEAR REST HOUSE, BPL",MADHYA PRADESH,23.1674306,77.3727302,"kerwa dam, Mendori Road, Bhopal, Huzur Tahsil, Bhopal, Madhya Pradesh, 462001, India","Kerwa Dam, Madhya Pradesh, India",ok
+"KHAJA KUNTA, KUKATPALLY (V)",TELANGANA,,,,,no_match
+KHANDARI RESERVOIR WATER OFF TAKE POINT,MADHYA PRADESH,,,,,no_match
+KHAZIAR LAKE,HIMACHAL PRADESH,,,,,no_match
+"KHAZIPALLY TANK,KHAZIPALLY(V), JINNARAM(M), SANGAREDDY(D) SANGAREDDY",TELANGANA,,,,,no_match
+KILLA LAKE,KARNATAKA,,,,,no_match
+"KISTAIPALLY CHERUVU, KISTAIPALLY (V), JINNARAM(M), SANGAREDDY DISTRICT",TELANGANA,,,,,no_match
+"KISTAIPALLY CHERUVU, KISTAIPALLY VILLAGE, JINNARAM",TELANGANA,,,,,no_match
+"KISTAIPALLY TANK, KAZIPET, WARANGAL",TELANGANA,,,,,no_match
+"KISTAREDDYPET TANK , MEDAK DIST",TELANGANA,,,,,no_match
+"KISTAREDDYPET TANK , MEDAK DIST.",TELANGANA,,,,,no_match
+"KISTAREDDYPET TANK, KISTAREDDYPET(V),AMEE NPUR(M),SANGAREDDY( D)",TELANGANA,,,,,no_match
+KOCHBIHAR LAKE (SAGAR DIGHI),WEST BENGAL,,,,,no_match
+"KOCHBIHAR LAKE (SAGAR DIGHI), COOCHBEHAR",WEST BENGAL,,,,,no_match
+"KOCHI (OIL TANKER JETTY), KERALA",KERALA,,,,,no_match
+"KOCHI LAKE AT GOSHREE BRIDGE, KOCHI",KERALA,9.9835007,76.2445522,"Goshree Bridge, Goshree, Fort Kochi, Kochi, Ernakulam, Kerala, 682510, India","Goshree Bridge Kochi, Kerala, India",ok
+"KOCHI LAKE NEAR COCHIN PORT TRUST, KOCHI",KERALA,9.9696474,76.2585897,"Cochin Port Trust, Malabar Road, Mattancherry, Kochi, Ernakulam, Kerala, 682009, India","Cochin Port Trust Kochi, Kerala, India",ok
+"KOCHI LAKE NEAR THOPUMPADY, KOCHI",KERALA,,,,,no_match
+"KOCHI LAKE NEAR WELLINGTON ISLAND, KOCHI",KERALA,9.9683791,76.2605989,"Wellington Island, Indira Gandhi Road, Mattancherry, Kochi, Ernakulam, Kerala, 628002, India","Wellington Island Kochi, Kerala, India",ok
+"KODAI KANAL LAKE, TAMILNADU",TAMIL NADU,,,,,no_match
+KODI SINGASANDRA LAKE,KARNATAKA,,,,,no_match
+"KODUNGALLOOR, KERALA",KERALA,10.2269615,76.198405,"Kodungalloor Bagavathy Temple, Ponnani-Chavakkad-Kodungallur Highway, Padakulam, Thiruvanchikulam, Kodungallur, Thrissur, Kerala, 680664, India","Kodungalloor Kerala, Kerala, India",ok
+KOGILU KERE,KARNATAKA,,,,,no_match
+KOKKANAGHATTADODDA KERE TANK,KARNATAKA,,,,,no_match
+KOKKANAGHATTADODDAKERE,KARNATAKA,,,,,no_match
+KOKKANAGHATTADODDAKERE TANK,KARNATAKA,,,,,no_match
+"KOLLERU LAKE KOKKIRAYALANKA (V), KAILALUR (M)",ANDHRA PRADESH,,,,,no_match
+"KOLLERU LAKE, KOKKIRAYALANKA (V), KAILALUR (M)",ANDHRA PRADESH,,,,,no_match
+"KOMATI CHERUVU, SIDDIPET TOWN, SIDDIPET DISTRICT.",TELANGANA,,,,,no_match
+"KOMATI CHERUVU, SIDDIPET TOWN, SIDIPET DISTRICT",TELANGANA,,,,,no_match
+"KOMATI KUNTA, GOPANPALLY (V), SHERILINGAMPALLY (M), RANGA REDDY (D)",TELANGANA,,,,,no_match
+"KOMATI KUNTA, GOPANPALLY, SERILINGAMPALLY, RR",TELANGANA,,,,,no_match
+"KONDACHARLA-AAVA LAKE, PARAWADA PHARMA CITY, VISHAKHAPATNAM, A.P",ANDHRA PRADESH,,,,,no_match
+"KONDACHARLAAAVA LAKE, PARAWADA PHARMA CITY, VISHA",ANDHRA PRADESH,,,,,no_match
+"KONDAGATTU TEMPLE- KONERU, JAGITIYAL",TELANGANA,,,,,no_match
+KONDAGGIKERE,KARNATAKA,,,,,no_match
+KONDAGGIKERE TANK,KARNATAKA,,,,,no_match
+KONDAJJIKERE LAKE,KARNATAKA,,,,,no_match
+"KONDAKARLA-AAVA LAKE, KONDAKARLA, VISHAKHAPATNAM",ANDHRA PRADESH,,,,,no_match
+"KONDAKARLA-AAVA LAKE, PARAWADA PHARMA CITY, VISHAKHAPATNAM",ANDHRA PRADESH,,,,,no_match
+"KONERU, KONDAGATTU TEMPLE, JAGITIYAL",TELANGANA,,,,,no_match
+KOPTAL LAKE AT WATER SUPPLY INTAKE POINT CHHATARPUR,MADHYA PRADESH,,,,,no_match
+"KOTHA CHERUVU (ALWAL CHERUVU), ALWAL (V)",TELANGANA,,,,,no_match
+"KOTHA CHERUVU (NOVATEL LAKE), KHANAMET (V), SERILINGAMPALLY (M), RANGAREDDY(D)",TELANGANA,,,,,no_match
+"KOTHA CHERUVU, SHAIKPET(V&M), HYDERABAD (D)",TELANGANA,,,,,no_match
+"KOTHA CHERUVU, SHAIKPET, HYDERABAD",TELANGANA,,,,,no_match
+"KOTHA KUNTA, HAFEEZPET (V), SHAIKPET (M), RANGAREDDY (D)",TELANGANA,,,,,no_match
+KOTHANURU LAKE,KARNATAKA,12.876558,77.577147,"Kothnuru Last Bus stop, Kothanur Main Road, Brookes Haven Layout, Konanakunte, Harinagar, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560062, India","Kothanuru Lake, Karnataka, India",ok
+KOTHUNURU LAKE,KARNATAKA,,,,,no_match
+"KOTI CHERUVU, HANAMKONDA, WARANGAL",TELANGANA,,,,,no_match
+"KOTI CHERUVU, MULUGU ROAD, WARANGAL, WARANGAL DISTRICT",TELANGANA,,,,,no_match
+"KOTTA CHERUVU, ALWAL (V & M),MEDCHAL- MALKAJGIRI (D)",TELANGANA,,,,,no_match
+KOUSHIKA KERE,KARNATAKA,12.9661908,76.1482604,"Koushika Kere, Kaushika, Hasana taluk, Hassan, Karnataka, India","Koushika Kere, Karnataka, India",ok
+KOWDHENAHALLI LAKE,KARNATAKA,,,,,no_match
+KOWDHENAHALLI TANK,KARNATAKA,,,,,no_match
+KRISHNA MANGROVES,ANDHRA PRADESH,,,,,no_match
+"KRISHNA MANGROVES, KARA AGRAHARAM (V), MACHILIPATNAM (M)",ANDHRA PRADESH,,,,,no_match
+"KUDI KUNTA (GAUTAMI LAKE), KONDAPUR, SERILINGAMPALLY, RR",TELANGANA,,,,,no_match
+"KUDI KUNTA (GAUTHAMI LAKE), KONDAPUR(V), SHERILINGAMPALLY(M), RANGA REDDY(D)",TELANGANA,,,,,no_match
+KUKKARAHALLI LAKE,KARNATAKA,12.3102084,76.6274445,"Kukkarahalli Lake Park, Sarasvatipuram, Mysuru, Mysuru taluk, Mysuru District, Karnataka, 570001, India","Kukkarahalli Lake, Karnataka, India",ok
+"KUMMARI KUNTA, ANMAGAL (V), HAYATHNAGAR (M), RANGAREDDY (D)",TELANGANA,,,,,no_match
+KUNDALAHALLI LAKE,KARNATAKA,12.9693696,77.7207209,"Kundalahalli Lake, Kundalahalli, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, India","Kundalahalli Lake, Karnataka, India",ok
+KUNDUVADAKERE,KARNATAKA,,,,,no_match
+KUNDUVADAKERE LAKE,KARNATAKA,,,,,no_match
+KUNDUVADAKERE TANK,KARNATAKA,,,,,no_match
+"KUWADAVA LAKE, NR. KUVADVA GIDC, NH-8-B, VILL. KUWADAVA, DIST. RAJKOT.KUVADVA LAKE, VILLAGE KUVADVA, DIST. RAJKOT",GUJARAT,,,,,no_match
+"KUWADAVA LAKE, VILL. KUWADAVA, DIST. RAJKOT.",GUJARAT,,,,,no_match
+"LAGOON, NEAR UPPALANKA MUDFLATS,MAHALAKSH MI NAGAR, KAKINADA",ANDHRA PRADESH,,,,,no_match
+"LAKADARAM CHERUVU, LAKADARAM (V) PATANCHERU (M) SA",TELANGANA,,,,,no_match
+"LAKADARAM CHERUVU, LAKADARAM (V) PATANCHERU (M) SANGAREDDY DISTRICT",TELANGANA,,,,,no_match
+"LAKADARAM CHERUVU, LAKDARAM (V), PATANCHERU",TELANGANA,,,,,no_match
+"LAKE JAISAMAND, SALUMBER, UDAIPUR, POINT NO. 1, RAJASTHAN",RAJASTHAN,,,,,no_match
+"LAKE JAISAMAND, SALUMBER, UDAIPUR, POINT NO. 2, RAJASTHAN",RAJASTHAN,,,,,no_match
+"LAKE JET SAGAR, BUNDI, RAJASTHAN",RAJASTHAN,,,,,no_match
+LAKE KAMUNI ( SHAMSHABAD LAKE),TELANGANA,,,,,no_match
+LAKE KARLAD AT WAYANAD,KERALA,11.6476796,75.9825134,"karlad lake stream, Thariode, Vythiri, Wayanad, Kerala, 670575, India","Lake Karlad, Kerala, India",ok
+"LAKE NEAR IIT FLYOVER, DELHI",DELHI,28.5533889,77.1797281,"IIT Flyover, Hauz Khas, South, Delhi, South Delhi, Delhi, 110067, India","Iit Flyover Delhi, Delhi, India",ok
+"LAKE RAJSAMAND, RAJSAMAND POINT NO. 1, RAJSAMAND,",RAJASTHAN,,,,,no_match
+"LAKE RAJSAMAND, RAJSAMAND POINT NO. 2, RAJSAMAND,",RAJASTHAN,,,,,no_match
+"LAKE RAJSAMAND, RAJSAMAND- POINT NO. 1, RAJSAMAND, RAJASTHAN",RAJASTHAN,,,,,no_match
+"LAKE RAJSAMAND, RAJSAMAND- POINT NO. 2, RAJSAMAND, RAJASTHAN",RAJASTHAN,,,,,no_match
+LAKE RASIKBHEEL AT COOCHBEHAR,WEST BENGAL,26.340623,89.4812163,"Coochbehar Industrial Park Phase-I, Railway Colony, Cooch Behar - II, Cooch Behar, West Bengal, India","Coochbehar, West Bengal, India",ok
+"LAKE SILISERH, ALWAR, RAJASTHAN",RAJASTHAN,,,,,no_match
+LAKE VEMBANAD AT PATHIRAMANAL (ALAPPUZHA),KERALA,9.594922,76.3942113,"Vembanad Lake, Thaneermukkom, Cherthala, Alappuzha, Kerala, India","Lake Vembanad, Kerala, India",ok
+LAKE VEMBANADU AT PATHIRAMANAL (ALAPPUZHA),KERALA,9.618124,76.3845735,"Pathiramanal, Cherthala, Alappuzha, Kerala, India","Pathiramanal Alappuzha, Kerala, India",ok
+"LAKHOTA TALAV, JAMNAGAR",GUJARAT,,,,,no_match
+"LAKHOTA TALAV, JAMNAGARLAKHOTA LAKE, NEAR PANCHESHWAR TOWER, JAMNAGAR",GUJARAT,22.4669558,70.0727774,"Pancheshwar Tower, Pancheshwar Tower Road, Jamnagar, Jamnagar City Taluka, Jamnagar, Gujarat, 361001, India","Pancheshwar Tower Jamnagar, Gujarat, India",ok
+"LAKNAVARAM CHERUVU, LAKNAVARAM, (V), GOVINDARAO PETA (M), MULUGU DISTRICT.",TELANGANA,,,,,no_match
+"LAKNAVARAM CHERUVU, MULUGU (V)",TELANGANA,18.1480174,80.060325,"Laknavaram Lake, Ankannagudem, Mulug mandal, Mulugu, Telangana, India","Laknavaram Cheruvu Mulugu, Telangana, India",ok
+"LAKSHMINARAYANA CHERUVU AT EDULABAD, GHATKESAR, MEDCHAL DISTRICT",TELANGANA,17.4189871,78.711049,"Edulabad, Ghatkesar mandal, Medchal–Malkajgiri, Telangana, India","Edulabad Ghatkesar Medchal District, Telangana, India",ok
+LALBAGH TANK,KARNATAKA,12.9461146,77.5840465,"Lalbagh Tank, Ashoka Pillar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India","Lalbagh Tank, Karnataka, India",ok
+LALBAHADUR DIGHI POND,TRIPURA,,,,,no_match
+LAMJAO PUKHURI AT ACHOUBA,MANIPUR,24.5818855,93.9077956,"Uchiwa Leirak Achouba, Uchiwa, Wangoi, Imphal West, Manipur, 795132, India","Achouba, Manipur, India",ok
+"LAMJAO PUKHURI AT ACHOUBA, DISTT. THOUBAL, MANIPUR",MANIPUR,,,,,no_match
+"LANGARHOUSE LAKE, HYDERABAD",TELANGANA,,,,,no_match
+"LANGARHOUSE TANK, GOLCONDA (V&M) ,HYDERABAD (D)",TELANGANA,,,,,no_match
+LANGMEIDONG PUKHURI AT THOUBAL,MANIPUR,24.6386954,93.996871,"Thoubal, Thoubal Subdivision, Thoubal district, Manipur, 795138, India","Thoubal, Manipur, India",ok
+"LANGMEIDONG PUKHURI AT THOUBAL, MANIPUR",MANIPUR,24.6386954,93.996871,"Thoubal, Thoubal Subdivision, Thoubal district, Manipur, 795138, India","Thoubal Manipur, Manipur, India",ok
+LANKRISH PORA,JAMMU & KASHMIR,,,,,no_match
+"LARGE TANK, SAROORNAGAR (V & M), RANGAREDDY DISTRICT",TELANGANA,,,,,no_match
+"LARGE TANK, SAROORNAGAR (V)",TELANGANA,,,,,no_match
+LAWBUAI FISHPOND,MIZORAM,,,,,no_match
+"LAWIBUAL FISHPOND, I.T.I VENG, AIZAWL",MIZORAM,,,,,no_match
+"LAXMI NARAYAN BARI PALACE COMPOUND, TRIPURA",TRIPURA,,,,,no_match
+"LAXMI POND, JHANSI",UTTAR PRADESH,,,,,no_match
+"LAXMINARAYANA CHERUVU AT EDULABAD, RANGAREDDY",TELANGANA,,,,,no_match
+"LAXMINARAYANA CHEVURU AT EDULABAD, RANGAREDDY",TELANGANA,,,,,no_match
+"LAXMINARAYANA CHEVURU AT EDULABAD, RANGAREDDY,",TELANGANA,,,,,no_match
+LILONG CHAJING PUKHURI ACHOUBA,MANIPUR,,,,,no_match
+LILONG PUKHURI,MANIPUR,,,,,no_match
+"LILONG PUKHURI AT IMPHAL WEST, MANIPUR",MANIPUR,24.8066181,93.9346851,"State Bank of India, Maharani Flyover, Lamphelpat, Imphal, Porompat, Imphal East, Manipur, 795001, India","Imphal West Manipur, Manipur, India",ok
+LIMBHABUDI LAKE,KARNATAKA,,,,,no_match
+"LINGAM CHERUVU, SURARAM (V), QUTHUBULLAPUR",TELANGANA,,,,,no_match
+"LINGAM CHERUVU, SURARAM (V), QUTHUBULLAPUR(M), MEDCHAL-MALKAJGIRI DISTRICT",TELANGANA,,,,,no_match
+"LINGAM KUNTA, CHANDANAGAR (V) SERLINGAMPALLY",TELANGANA,,,,,no_match
+"LINGAM KUNTA, CHANDANAGAR (V), SERLINGAMPALLY(M), RANGA REDDY (D).",TELANGANA,,,,,no_match
+LINGAPPANAKATTE,KARNATAKA,,,,,no_match
+LINGAPPANAKATTE TANK,KARNATAKA,,,,,no_match
+"LOCO TALAB ) PUMPU TALAB), AT- BARMASIA, DHANBAD",JHARKHAND,,,,,no_match
+"LODHA TALAB, BANSWARA DUNGARPUR ROAD, BANSWARA, R",RAJASTHAN,,,,,no_match
+"LODHA TALAB, BANSWARA- DUNGARPUR ROAD, BANSWARA, RAJASTHAN",RAJASTHAN,,,,,no_match
+LOKTAK LAKE AT BISHNUPUR,MANIPUR,24.5584253,93.8132376,"Loktak Lake, Karang, Nambol block, Bishnupur block, Bishnupur district, Manipur, India","Loktak Lake, Manipur, India",ok
+"LOKTAK LAKE AT BISHNUPUR, MANIPUR",MANIPUR,24.5584253,93.8132376,"Loktak Lake, Karang, Nambol block, Bishnupur block, Bishnupur district, Manipur, India","Loktak Lake, Manipur, India",ok
+LOKTAK LAKE AT KARANG ISLAND,MANIPUR,24.5584253,93.8132376,"Loktak Lake, Karang, Nambol block, Bishnupur block, Bishnupur district, Manipur, India","Loktak Lake, Manipur, India",ok
+LOKTAK LAKE AT SENDRA,MANIPUR,24.5584253,93.8132376,"Loktak Lake, Karang, Nambol block, Bishnupur block, Bishnupur district, Manipur, India","Loktak Lake, Manipur, India",ok
+LOKTAK LAKE AT THANA,MANIPUR,24.5584253,93.8132376,"Loktak Lake, Karang, Nambol block, Bishnupur block, Bishnupur district, Manipur, India","Loktak Lake, Manipur, India",ok
+"LOKTAK LAKE AT THANA, MANIPUR",MANIPUR,24.5584253,93.8132376,"Loktak Lake, Karang, Nambol block, Bishnupur block, Bishnupur district, Manipur, India","Loktak Lake, Manipur, India",ok
+"LOTUS POND, HAKIMPET (V), SHAIK PET (M), HYDERABAD (D)",TELANGANA,,,,,no_match
+"LOTUS POND, HAKIMPET (V), SHAIK PET (NEW MANDAL)",TELANGANA,,,,,no_match
+LOWER LAKE AT BHOPAL OUTLET M.P.,MADHYA PRADESH,23.2485183,77.4044513,"Lower Lake, Ibrahimpura, Bhopal, Huzur Tahsil, Bhopal, Madhya Pradesh, 462001, India","Lower Lake, Madhya Pradesh, India",ok
+"LOWER LAKE SPILL- OUTLET NEAR KALIGHAT, BHOPAL (M.P.)",MADHYA PRADESH,,,,,no_match
+"MAAHIL POND, URAI TEHSIL, JALAUN",UTTAR PRADESH,,,,,no_match
+"MACHHU-II DAM, RAFLESHWAR, MORBI, RAJKOT",GUJARAT,,,,,no_match
+"MACHHUII DAM, RAFLESHWAR, MORBI, RAJKOT",GUJARAT,,,,,no_match
+MACHOHALLI LAKE,KARNATAKA,,,,,no_match
+MADAVARA TANK,KARNATAKA,,,,,no_match
+MADDELLA KUNTA/ BAIRAMALGUDA CHERUVU,TELANGANA,,,,,no_match
+"MADHAV LAKE, SHIVPURI",MADHYA PRADESH,,,,,no_match
+MADHURE TANK,KARNATAKA,,,,,no_match
+MADIWALA TANK,KARNATAKA,,,,,no_match
+"MAGURI BEEL, GUIJAN, TINSUKIA",ASSAM,,,,,no_match
+"MAHABOOB KUNTA , SURARAM(V), QUTHBULLAPUR(M), MEDCHAL MALKAJGIRI(D)",TELANGANA,,,,,no_match
+"MAHABOOB KUNTA, SURARAM, QUTUBULLAPUR, MEDCHAL – MALKAGIRI",TELANGANA,,,,,no_match
+MAHABOOBSAGAR TANK SANGAREDDY (V & M) SANGAREDDY D,TELANGANA,,,,,no_match
+MAHABOOBSAGAR TANK SANGAREDDY (V & M) SANGAREDDY DISTRICT,TELANGANA,,,,,no_match
+"MAHABOOBSAGAR TANK, SANGAREDDY(V&M), SANGAREDDY DISTRICT",TELANGANA,,,,,no_match
+"MAHADEB DIGHI, GOMATI TRIPURA",TRIPURA,,,,,no_match
+"MAHADEB DIGHI, SOUTH TRIPURA",TRIPURA,,,,,no_match
+"MAHAMAYA MANDIR PUKHURI, ASSAM",ASSAM,,,,,no_match
+MAINH GHAT ON DUDHPUKUR AT TARAKESHWAR,WEST BENGAL,22.6292361,88.3805647,"Tarakeshwar Bhander, KC Ghosh Road, Cossipore, Kolkata, Greater Kolkata, Barrackpur - II, North 24 Parganas, West Bengal, 700050, India","Tarakeshwar, West Bengal, India",ok
+"MAINH GHAT ON DUDHPUKUR AT TARAKESHWAR, HOOGHLY",WEST BENGAL,,,,,no_match
+MAKANA (KANDALI) KERE,KARNATAKA,,,,,no_match
+MAKANA KERE,KARNATAKA,,,,,no_match
+MALATHAHALLI LAKE,KARNATAKA,,,,,no_match
+MALATHAHALLI TANK,KARNATAKA,,,,,no_match
+"MALAV TALAV, DHOLKA",GUJARAT,22.7267029,72.4354271,"Malav talav, Dholka, Dholka Taluka, Ahmedabad, Gujarat, 387800, India","Malav Talav Dholka, Gujarat, India",ok
+"MALAV TALAV, DHOLKA DHOLKA",GUJARAT,22.7267029,72.4354271,"Malav talav, Dholka, Dholka Taluka, Ahmedabad, Gujarat, 387800, India","Malav Talav Dholka Dholka, Gujarat, India",ok
+MALINI BEEL NEAR INDUTRIAL AREA AT RAMNAGAR,ASSAM,24.8357972,92.7665698,"Rāmnagar, Silchar, Cachar, Assam, 788014, India","Ramnagar, Assam, India",ok
+"MALKA CHERUVU, RAIDURG (V), SERLINGAMPALLY (M), RANGAREDDY (D)",TELANGANA,,,,,no_match
+"MALLAI KUNTA , CHANDANAGAR , SERILINGAMPALLY , RR",TELANGANA,,,,,no_match
+MALLAPUR TANK,TELANGANA,,,,,no_match
+"MALLAPUR TANK , MEDCHAL MALKAJGIRI",TELANGANA,,,,,no_match
+MALLEPALLY TANK MALLEPALLY (V) KONDAPUR (M) SANGAR,TELANGANA,,,,,no_match
+MALLEPALLY TANK MALLEPALLY (V) KONDAPUR (M) SANGAREDDY DISTRICT,TELANGANA,,,,,no_match
+"MALLEPALLY TANK, MALLEPALLY (V), KONDAPUR (M), SANGAREDDY DISTRICT",TELANGANA,,,,,no_match
+MANANCHIRA POND AT KOZHEKODE,KERALA,,,,,no_match
+"MANCHALAPUR TANK, MANCHALAPUR, RAICHUR",KARNATAKA,,,,,no_match
+"MANCHALAPUR TANK, MANCHALAPUR, RAICHUR TQ & DIST",KARNATAKA,,,,,no_match
+MANCHANABALE DAM,KARNATAKA,,,,,no_match
+MANGAMANAPALYA LAKE(SWARANA KUNTE),KARNATAKA,,,,,no_match
+"MANNEVARI KUNTA, MACHABOLLARAM (V) ALWAL",TELANGANA,,,,,no_match
+"MANNEVARI KUNTA, MACHABOLLARAM (V), ALWAL (M), MEDCHAL- MALKAJGIRI (D)",TELANGANA,,,,,no_match
+MANSAR LAKE POINT OF DISCHARGE OF WASTE WATER FROM DIFFERENT ESTABLISHMENTS NEAR NAG TEMPLE,JAMMU & KASHMIR,34.0756193,74.8325713,"Durga Nag Temple, NH1, Sonwar Bagh, Srinagar, Srinagar (South), Srinagar, Jammu and Kashmir, 190008, India","Nag Temple, Jammu & Kashmir, India",ok
+"MANTHRALA CHERUVU, MEERPET (V), RANGAREDDY (D)",TELANGANA,,,,,no_match
+MARKANDA POKHARI ( RELIGIOUS POND OF PURI CITY),ODISHA,,,,,no_match
+MARKANDA POKHARI ( RILIGIOUS POND OF PURI CITY),ODISHA,,,,,no_match
+MATADAKERE TANK (ARASANAKERE),KARNATAKA,,,,,no_match
+MATHANA KERE,KARNATAKA,,,,,no_match
+MATHANA KERE TANK,KARNATAKA,,,,,no_match
+MATTADAKERE,KARNATAKA,,,,,no_match
+MATTADAKERE TANK,KARNATAKA,,,,,no_match
+MAVENAKERE,KARNATAKA,,,,,no_match
+MAVENAKERE TANK,KARNATAKA,,,,,no_match
+MAVINAKERE TANK,KARNATAKA,,,,,no_match
+"MAYEM LAKE, BICHOLIM",GOA,15.5746055,73.9415466,"Mayem lake, Bicholim, North Goa, Goa, India","Mayem Lake Bicholim, Goa, India",ok
+MBB COLLAGE LAKE,TRIPURA,,,,,no_match
+MBB COLLEGE LAKE,TRIPURA,,,,,no_match
+"MEDDELA KUNTA, GAJULARAMARAM(V), QUTHBULLAPUR(M), MEDCHAL MALKAJGIRI(D)",TELANGANA,,,,,no_match
+"MEDDELA KUNTA, GAJULARAMARAM, QUTUBULLAPUR, MEDCHAL – MALKAGIRI",TELANGANA,,,,,no_match
+"MEDI KUNTA (WIPRO LAKE), NANAKRAMGUDA",TELANGANA,,,,,no_match
+"MEEDI KUNTA (BK ENCLAVE LAKE), MADEENAGUDA (V), SERLINGAMPALLY (M), RANGAREDDY DISTRICT",TELANGANA,,,,,no_match
+"MEEDI KUNTA (BK ENCLAVE LAKE), MAQTA MAHBOOBPET, (MADEENAGUDA)",TELANGANA,,,,,no_match
+"MEEDI KUNTA , NANAKRAMGUDA (V), SERILINGAMPALLY (M), RANGAREDDY DISTRICT",TELANGANA,,,,,no_match
+"MEEDI KUNTA, GUTTALA BEGUMPET (V), SERLINGAMPALLY (M), RANGAREDDY DISTRICT",TELANGANA,,,,,no_match
+"MEEDI KUNTA, HAFEEZPET (V)",TELANGANA,,,,,no_match
+"MEEDI KUNTA, HAFEEZPET (V), SERLINGAMPALLY (M), RANGAREDDY DISTRICT",TELANGANA,,,,,no_match
+MELEKOTE,KARNATAKA,12.5570664,77.4151933,"Melekote, Kanakapura taluk, Bengaluru South, Karnataka, 562117, India","Melekote, Karnataka, India",ok
+MELEKOTE TANK,KARNATAKA,,,,,no_match
+MENMOITSO LAKE,SIKKIM,,,,,no_match
+"MER BEEL AT MADHABPUR, ASSAM",ASSAM,,,,,no_match
+MID PENNAR RESERVOIR,ANDHRA PRADESH,,,,,no_match
+"MID PENNAR RESERVOIR, PENAKACHERLA (V), GARLADINNE (M)",ANDHRA PRADESH,,,,,no_match
+"MID POINT(MANSAR LAKE), J&K",JAMMU & KASHMIR,32.6923148,75.1487036,"Mansar Lake, Majalta, Udhampur district, Jammu and Kashmir, 182117, India","Mansar Lake J&K, Jammu & Kashmir, India",ok
+"MID POINT(SURINSAR LAKE), J&K",JAMMU & KASHMIR,,,,,no_match
+"MIRALAM LAKE NEAR ZOO PARK, RANGAREDDY",TELANGANA,,,,,no_match
+"MIRALAM TANK, BAHADURPURA (M), HYDERABAD",TELANGANA,,,,,no_match
+MIRIKH LAKE,WEST BENGAL,,,,,no_match
+"MIRIKH LAKE, DARJEELING",WEST BENGAL,,,,,no_match
+"MITHA TALAB, DEWAS",MADHYA PRADESH,,,,,no_match
+"MOHINI CHERUVU, AMBERPET, HYDERABAD",TELANGANA,,,,,no_match
+"MOHINI CHERUVU, RAMANTHAPUR (V), UPPAL(M), MEDCHAL- MALKAJGIRI (D)",TELANGANA,,,,,no_match
+"MONDIKUNTA, KHANAMET (V), SERILINGAMPALLY (M), RANGAREDDY (D)",TELANGANA,,,,,no_match
+MOONSAR LAKE OF VIRAMGAM,GUJARAT,,,,,no_match
+MOONSAR LAKE OF VIRAMGAMVIRAMGAM,GUJARAT,,,,,no_match
+"MOTHKULA KUNTA, MACHABOLLARAM(V),AL WAL (M), MEDCHAL MALKAJGIRI(D)",TELANGANA,,,,,no_match
+"MOTHKULA KUNTA, MACHABOLLARAM, ALWAL, MEDCHAL - MALKAGIRI",TELANGANA,,,,,no_match
+MOTI JHEEL AT MOTIHARII,BIHAR,,,,,no_match
+"MOTI JHEEL AT MOTIHARII NEAR GAYATRI MANDIR, MOTIHARI, EAST CHAMPARAN",BIHAR,,,,,no_match
+"MOTI JHEEL AT MOTIHARII, BIHAR",BIHAR,,,,,no_match
+MOTI TALAB AT BALAGHAT,MADHYA PRADESH,21.8079882,80.1829956,"Moti Talab, Balaghat, Balagat Tahsil, Balaghat, Madhya Pradesh, 481001, India","Moti Talab, Madhya Pradesh, India",ok
+"MOTICHER LAKE NEAR KAKARPAR ATOMIC POWER STATION,",GUJARAT,,,,,no_match
+"MOTICHER LAKE NEAR KAKARPAR ATOMIC POWER STATION, DIST. SURAT.",GUJARAT,,,,,no_match
+"MOTICHER LAKE NEAR KAKARPAR ATOMIC POWER STATION, DIST. SURAT.NEAR BRIDGE, MOTICHER,SURAT",GUJARAT,,,,,no_match
+"MUCHARLA NAGARAM CHERUVU, NAGARAM (V), HASANPARTHY (M), HANUMAKONDA , WARANGAL",TELANGANA,,,,,no_match
+"MUCHARLA NAGARAM CHERUVU, WARANGAL",TELANGANA,,,,,no_match
+"MUKKIDI CHERUVU (RAMAKRISHNAPURAM LAKE), MALKAJIGRI",TELANGANA,,,,,no_match
+MULBAGALU LAKE,KARNATAKA,,,,,no_match
+MULBHAGAL LAKE,KARNATAKA,,,,,no_match
+"MULLAKATWA CHERUVU, JI TECH CITY, MADHAPUR,",TELANGANA,,,,,no_match
+"MULTAI TANK LAKE AT VILLA. KHARI ON BETUL-AMRAVATI ROAD M.P(.RIVER TAPTI NEAR AMARAWATI, ROAD BRIDGE AT VILLAGE KHEDA)",MADHYA PRADESH,23.4171397,76.3494014,"Kheda, Shajapur Tahsil, Shajapur, Madhya Pradesh, India","Village Kheda, Madhya Pradesh, India",ok
+"MULTAI TANK LAKE AT VILLA. KHARI ON BETUL-AMRAVATI ROAD M.P(.TAPTI NEAR AMARAWATI, ROAD BRIDGE AT VILLAGE KHEDA)",MADHYA PRADESH,23.4171397,76.3494014,"Kheda, Shajapur Tahsil, Shajapur, Madhya Pradesh, India","Village Kheda, Madhya Pradesh, India",ok
+MULTAI TANK LAKE AT VILLA. KHARI ON BETUL-AMRAVATI ROAD M.P.,MADHYA PRADESH,,,,,no_match
+MULTAI TANK LAKE AT VILLA. KHARI ON BETULAMRAVATI,MADHYA PRADESH,,,,,no_match
+"MUNDLA KATWA, MOOSAPET (V), KUKATPALLY",TELANGANA,,,,,no_match
+"MUNDLA KATWA,MOOSAPET(V), KUKATPALLY (M),MEDCHAL - MALKAJGIRI (D)",TELANGANA,,,,,no_match
+"MUTHANGI TANK (V), PATANCHERU (M),SANGAREDDY DISTRICT",TELANGANA,,,,,no_match
+"MUTHANGI TANK, MUTHANGI (V), PATANCHERU (M) SANGAR",TELANGANA,,,,,no_match
+"MUTHANGI TANK, MUTHANGI (V), PATANCHERU (M) SANGAREDDY DISTRICT",TELANGANA,,,,,no_match
+MYDALA,KARNATAKA,,,,,no_match
+MYDALA TANK,KARNATAKA,,,,,no_match
+"MYSAMMA CHERUVU, KUKATPALLY(V&M), MEDCHAL MALKAJGIRI(D)",TELANGANA,,,,,no_match
+"MYSAMMA CHERUVU, KUKATPALLY, BALANAGAR, MEDCHAL - MALKAGIRI",TELANGANA,,,,,no_match
+NAGAVARA LAKE,KARNATAKA,13.0448482,77.6069212,"Nagawara Lake, Kempapura, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India","Nagavara Lake, Karnataka, India",ok
+NAGAVARA TANK,KARNATAKA,,,,,no_match
+NAGCHUN TALAB AT KHANDWA,MADHYA PRADESH,21.9769779,76.5675344,"Khandwa, Madhya Pradesh, India","Khandwa, Madhya Pradesh, India",ok
+"NAGIRADDY KUNTA(YAPRAL CHERUVU), ALWAL (V&M), MEDCHAL- MALKAJGIRI(D)",TELANGANA,,,,,no_match
+"NAGOLE CHERUVU, UPPAL (V)",TELANGANA,,,,,no_match
+"NAGOLE CHERUVU, UPPAL, MEDCHAL - MALKAJGIRI DISTRICT",TELANGANA,,,,,no_match
+NAINI LAKE AT NAINITAL (WATER INTAKE POINT),UTTARAKHAND,29.3855849,79.4604798,"Naini Lake, Talllital, Nainital, Uttarakhand, India","Naini Lake, Uttarakhand, India",ok
+NAINI LAKE AT NAINITAL (WATER INTAKE POINT),UTTARAKHA ND,,,,,no_match
+"NAKKI LAKE, MT. ABU, RAJASTHAN",RAJASTHAN,24.5953049,72.7039026,"Nakki Lake, Mount Abu, Abu Road Tehsil, Sirohi, Rajasthan, 307500, India","Nakki Lake Mt Abu Rajasthan, Rajasthan, India",ok
+"NALLA CHERUVU, RANGAREDDY",TELANGANA,,,,,no_match
+"NALLA CHERUVU, UPPAL (V & M), MEDCHAL DISTRICT",TELANGANA,,,,,no_match
+"NALLA CHEVURU, RANGAREDDY",TELANGANA,,,,,no_match
+NALLIKATTE KERE TANK,KARNATAKA,,,,,no_match
+NALLURAHALLI LAKE,KARNATAKA,12.9743416,77.7358735,"Nallurahalli Lake, Pattanduru Agrahara, S.M Krishna Ward, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, India","Nallurahalli Lake, Karnataka, India",ok
+"NALSAROVAR LAKE (SANAND), DIST.AHMEDABAD",GUJARAT,,,,,no_match
+"NALSAROVAR LAKE (SANAND), DIST.AHMEDABADNALSA ROVAR LAKE (SANAND), DIST.AHMEDABAD",GUJARAT,,,,,no_match
+"NANAKRAM KUNTA, NANAKRAMGUDA(V), SHERILINGAMPALLY(M), RANGA REDDY (D)",TELANGANA,,,,,no_match
+"NANAKRAM KUNTA, NANAKRAMGUDA, SERILINGAMPALLY, RR",TELANGANA,,,,,no_match
+NARASAPURA LAKE,KARNATAKA,13.1332176,77.9995445,"Narasapura lake, Bellur, Kolar taluk, Kolar, Karnataka, India","Narasapura Lake, Karnataka, India",ok
+NARASIPURA LAKE,KARNATAKA,13.0722631,77.5576673,"Narasipura Lake Park, BEL Layout, Vidyaranyapura, Bengaluru North City Corporation, Bengaluru, Yelahanka taluku, Bengaluru Urban, Karnataka, India","Narasipura Lake, Karnataka, India",ok
+NARENDRA POKHARI ( RELIGIOUS POND OF PURI CITY),ODISHA,,,,,no_match
+NARENDRA POKHARI ( RILIGIOUS POND OF PURI CITY),ODISHA,,,,,no_match
+NARINJA LAKE,TELANGANA,,,,,no_match
+"NARINJA LAKE, KOTHUR- B (V), ZAHEERABAD (M), SANGAREDDY",TELANGANA,,,,,no_match
+NARSIMEHTA TALAV JUNAGADH,GUJARAT,,,,,no_match
+NARSIMEHTA TALAV- JUNAGADH,GUJARAT,,,,,no_match
+"NARSIMEHTA TALAV- JUNAGADHNARSINH MEHTA TALAV, AT: JUNAGADH, TAL:JUNAGADH, DIST: JUNAGADH.",GUJARAT,,,,,no_match
+NAUPADA SWAMPS,ANDHRA PRADESH,,,,,no_match
+"NAUPADA SWAMPS, MEGHAVARAM (V), SANTHABOMMALI (M)",ANDHRA PRADESH,,,,,no_match
+NAVALOORU LAKE,KARNATAKA,,,,,no_match
+"NAYA QILLA TALAB, GOLKONDA (V&M), HYDERABAD (D)",TELANGANA,,,,,no_match
+"NAYA QUILA TALAB, GOLKONDA, HYDERABAD",TELANGANA,,,,,no_match
+NAYADYAR,JAMMU & KASHMIR,,,,,no_match
+"NAYANAMMA KUNTA (BASPALLI CHERUVU), HAFEEZPET (V), SHERILINGAMPALLY (M), RANGA REDDY (D)",TELANGANA,,,,,no_match
+"NAYANAMMA KUNTA (BASPALLI CHERUVU), HAFEEZPET, SERILINGAMPALLY, RR",TELANGANA,,,,,no_match
+NAYANDANAHALLI TANK,KARNATAKA,,,,,no_match
+NEAR LKIMS,JAMMU & KASHMIR,,,,,no_match
+NEAR SKIMS,JAMMU & KASHMIR,34.1347986,74.8020593,"SKIMS Park, Awanta Bhawan, Soura, Srinagar, Jammu and Kashmir, 190011, India","Skims, Jammu & Kashmir, India",ok
+"NEHRU NAGAR TALAB, BHILAI, CHHATISGARH.",CHHATTISGARH,,,,,no_match
+"NEHRU NAGAR TALAB, BHILAI, CHHATISGARH.",CHHATTISGA RH,,,,,no_match
+NEKNAMPUR LAKE,TELANGANA,,,,,no_match
+"NEKNAMPUR LAKE, NEKNAMPUR, IBRAHIMBAGH, RAJENDRANAGAR",TELANGANA,,,,,no_match
+"NELA TALAB, SECTOR-14 HIRAN MARG, UDAIPUR",RAJASTHAN,,,,,no_match
+NELAMANGALA LAKE,KARNATAKA,,,,,no_match
+"NELLORE SWARNALA CHERUVU (NELLORE TANK),NEAR BARASHAHID DARGHA, NELLORE TOWN",ANDHRA PRADESH,,,,,no_match
+NETAI PUKHURI AT NETAI PUKHURI,ASSAM,,,,,no_match
+NINGTHEM PUKHURI,MANIPUR,,,,,no_match
+"NINGTHEM PUKHURI, IMPHAL EAST, MANIPUR",MANIPUR,,,,,no_match
+NIRASAGARAKERE,KARNATAKA,,,,,no_match
+NIRASAGARAKERE TANK,KARNATAKA,,,,,no_match
+"NOOR MD. KUNTA, KATTEDAN, RANGAREDDY",TELANGANA,,,,,no_match
+"NOOR MD. KUNTA, KATTEDAN, RANGAREDDY,",TELANGANA,,,,,no_match
+"NOOR MD. KUNTA, SHAMSHABAD",TELANGANA,,,,,no_match
+NUGGIKERE,KARNATAKA,15.4154169,75.0055215,"Nuggikere, Gandhinagar, Dharwad, Dharawada taluku, Dharwad, Karnataka, 580001, India","Nuggikere, Karnataka, India",ok
+NUGGIKERE LAKE,KARNATAKA,,,,,no_match
+NUGGIKERE TANK,KARNATAKA,,,,,no_match
+"OLPAD, VILLAGE POND:OLPAD, SURAT",GUJARAT,,,,,no_match
+"OLPAD, VILLAGE POND:OLPAD, SURATNEAR ROAD, NEAR TEMPLE, OLPAD,SURAT",GUJARAT,21.3389756,72.7517891,"Temple, CHC Road, Olpad, Olpad Taluka, Surat, Gujarat, 394540, India","Temple Olpad Surat, Gujarat, India",ok
+"ORUVATHILKOTTA LAKE, KERALA",KERALA,,,,,no_match
+"OSTERI LAKE, PONDICHERRY",PUDUCHERRY,,,,,no_match
+OUSTERI LAKE,PUDUCHERRY,,,,,no_match
+"OUSTERI LAKE, PATHUKANNU ROAD, OUSTERI, PUDUCHERRY.",PUDUCHERR Y,,,,,no_match
+"OUTLET OF KTPP ASH POND JOINING TO MORANCHA VAGU, CHELPUR, GHANPUR",TELANGANA,,,,,no_match
+"OVER HEAD TANK AT TIRUR VILLAGE, TIRUVALLUR TALUK, TIRUVALLUR PANCHAYAT UN",TAMIL NADU,12.8192555,79.6925684,"Over head Tank, H 24-48, Thiruparuthikundram, Kanchipuram, Chennai Metropolitan Area, Kancheepuram, Kanchipuram, Tamil Nadu, 631501, India","Over Head Tank, Tamil Nadu, India",ok
+P .S. CHINNAIAH PALEM,ANDHRA PRADESH,,,,,no_match
+"P.E CHINNAYAPALEM CHERUVU, P.E CHINNAYAPALEM (V),TONDANGI (M)",ANDHRA PRADESH,,,,,no_match
+"PADUM PUKHURI LAKE AT 2 I/2 MILE, NEAR NH 29",NAGALAND,25.811275,93.7875258,"Joyce Complex, NH 29, AH1;AH2, Chumukedima, Chümoukedima, Nagaland, 797115, India","Nh 29, Nagaland, India",ok
+"PADUMPUKHURI, TEZPUR, ASSAM",ASSAM,,,,,no_match
+"PALASAMUDRAM LAKE, PALASAMUDRAM (V), PENUKONDA (M)",ANDHRA PRADESH,,,,,no_match
+"PALLE CHERUVU, KATEDHAN (V), RAJENDRANAGAR (M), RANGAREDDY (D)",TELANGANA,,,,,no_match
+"PALLE CHERUVU, MAILARDEV PALLY (V), RAJENDRANAGAR (M), RANGAREDDY (D)",TELANGANA,,,,,no_match
+PARAPPANA AGRAHARA LAKE,KARNATAKA,12.8791972,77.6611797,"Parappana Agrahara Lake, Naganathapura, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India","Parappana Agrahara Lake, Karnataka, India",ok
+PARASHALI BEEL AT DEMORIA,ASSAM,,,,,no_match
+"PARAVUR, KERALA",KERALA,10.176323,76.2205816,"New India Church road, Kochangadi, Vadakkumpuram, Paravur, Ernakulam, Kerala, 683521, India","Paravur Kerala, Kerala, India",ok
+PARIYAT TANK NEAR WSS INTAKE POINT JABALPUR,MADHYA PRADESH,,,,,no_match
+"PARKI CHERUVU, KUKATPALLY (V&M), MEDCHAL-MALKAJGIRI (D)",TELANGANA,,,,,no_match
+"PARKI CHERUVU, KUKATPALLY (V), BALANAGAR",TELANGANA,,,,,no_match
+PARVATI SAGAR ( RELIGIOUS POND OF PURI CITY),ODISHA,,,,,no_match
+PARVATI SAGAR ( RILIGIOUS POND OF PURI CITY),ODISHA,,,,,no_match
+PASHAMYLARAM TANK,TELANGANA,,,,,no_match
+PATATEKALLI CHERUVU,ANDHRA PRADESH,,,,,no_match
+"PATEL CHERUVU, MADINAGUDA(V), SERLINGAMPALLY (M), RANGAREDDY (D)",TELANGANA,,,,,no_match
+"PATEL CHERUVU, NACHARAM (V), UPPAL (NEW MANDAL)",TELANGANA,,,,,no_match
+"PATEL CHERUVU, NACHARAM (V), UPPAL (NEW MANDAL), MEDCHAL- MALKAJIGIRI",TELANGANA,,,,,no_match
+"PATEL CHERUVU, UPPAL (V)",TELANGANA,,,,,no_match
+PATHAKOTHA CHERUVU,ANDHRA PRADESH,,,,,no_match
+"PATHAKOTHA CHERUVU, PATHAKOTHA (V), GUNTAKAL (M)",ANDHRA PRADESH,,,,,no_match
+"PATHATEKKALI CHERUVU (PEDDA CHERUVU), PATHATEKKALI (V), VAJRAPUKOTTURU (M)",ANDHRA PRADESH,,,,,no_match
+"PATHI KUNTA, BUDVEL (V), RAJENDRANAGAR (M), RANGAREDDY (D)",TELANGANA,,,,,no_match
+"PATHULGUDA CHERUVU, PATHULGUDA (V), SAROORNAGAR (M), RANGAREDDY (D)",TELANGANA,,,,,no_match
+"PATHULGUDA LAKE, PATHALGUDA, UPPAL, MEDCHAL - MALKAGIRI",TELANGANA,,,,,no_match
+PATTANDUR AGARAHARA,KARNATAKA,12.9876393,77.7377718,"Pattandur Agrahara, Whitefield Road, Belathur, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560048, India","Pattandur Agarahara, Karnataka, India",ok
+PATTANDUR AGRAHARA LAKE,KARNATAKA,12.9763221,77.7452351,"Pattandur Agrahara Lake, Pattanduru Agrahara, S.M Krishna Ward, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, India","Pattandur Agrahara Lake, Karnataka, India",ok
+PAZHASSI RESERVOIR (KANNUR),KERALA,,,,,no_match
+PEDDA CHERUVU,TELANGANA,17.4210177,78.5540979,"Pedda Cheruvu, Ward 6 Nacharam, Greater Hyderabad Municipal Corporation East Zone, Hyderabad, Uppal mandal, Medchal–Malkajgiri, Telangana, India","Pedda Cheruvu, Telangana, India",ok
+PEDDA CHERUVU (NACHARAM CHERUVU),TELANGANA,,,,,no_match
+"PEDDA CHERUVU - KHAJA GUDA, KHJAGUDA (V), SERLINGAMPALLY 9NEW MANDAL)",TELANGANA,,,,,no_match
+"PEDDA CHERUVU, BIBINAGAR (V&M),YADADRI BHUVANAGIRI (D)",TELANGANA,,,,,no_match
+"PEDDA CHERUVU, GANGARAM (V) SERLINGAMPALLY (NEW MANDAL)",TELANGANA,,,,,no_match
+"PEDDA CHERUVU, KHAJAGUDA (V), SERLINGAMPALLY(M), RANGA REDDY DISTRICT",TELANGANA,,,,,no_match
+"PEDDA CHERUVU, MADIKONDA",TELANGANA,,,,,no_match
+"PEDDA CHERUVU, MADIKONDA (V), KHAZIPET (M),",TELANGANA,,,,,no_match
+"PEDDA CHERUVU, MANSOORABAD (V), SAROORNAGAR",TELANGANA,,,,,no_match
+"PEDDA CHERUVU, NACHARAM (V), UPPAL (M), MEDCHAL DISTRICT",TELANGANA,17.4210177,78.5540979,"Pedda Cheruvu, Ward 6 Nacharam, Greater Hyderabad Municipal Corporation East Zone, Hyderabad, Uppal mandal, Medchal–Malkajgiri, Telangana, India","Pedda Cheruvu Nacharam Uppal Medchal District, Telangana, India",ok
+"PEDDA CHERUVU,VIZIANAGARA M TOWN",ANDHRA PRADESH,,,,,no_match
+"PEDDA CHERUVU/IBRAHIM CHERUVU, IBRAHIMBAGH, RAJENDRANAGAR(M), RANGAREDDY DISTRICT",TELANGANA,,,,,no_match
+PEDDA CHEVURU,TELANGANA,,,,,no_match
+"PEDDACHERUVU, MANSOORABAD (V), SAROORNAGAR(M), RANGAREDDY (D)",TELANGANA,,,,,no_match
+"PEDDAKANJARLA TANK, PEDDAKANJARLA (V), PATANCHERU (M), SANGAREDDY DISTRICT.",TELANGANA,,,,,no_match
+"PEDDAKUDI CHERUVU, MAQTA MAHBOOBPET(V), SHERILINGAMPALLY(M), RANGA REDDY(D)",TELANGANA,,,,,no_match
+"PEDDAKUDI CHERUVU, MAQTA MAHBOOBPET, SERILINGAMPALLY, RR",TELANGANA,,,,,no_match
+PEREMANAHALLI KERE,KARNATAKA,,,,,no_match
+PEREMINAHALLI KERE,KARNATAKA,,,,,no_match
+PERIAT TANK JABALPUR,MADHYA PRADESH,,,,,no_match
+PERIAT TANK NEAR WSS INTAKE POINT JABALPUR,MADHYA PRADESH,,,,,no_match
+"PERIYAR LAKE AT THEKKADY, KERALA",KERALA,9.5407351,77.1998501,"Periyar Lake, Thekkady, Peerumade, Idukki, Kerala, 685536, India","Periyar Lake, Kerala, India",ok
+"PHAKAL CHERUVU, NARSAMPET",TELANGANA,,,,,no_match
+"PHAKAL CHERUVU, NARSAMPET, WARANGAL DISTRICT",TELANGANA,,,,,no_match
+"PHE RESERVOIR, HELIPAD, NEW SAIHA",MIZORAM,,,,,no_match
+"PICHOLA LAKE AT UDAIPUR (WATER INTAKE POINT), RAJA",RAJASTHAN,24.5696218,73.6721833,"Lake Pichola, Udaipur, Girwa Tehsil, Udaipur, Rajasthan, 313001, India","Pichola Lake, Rajasthan, India",ok
+"PICHOLA LAKE AT UDAIPUR (WATER INTAKE POINT), RAJASTHAN",RAJASTHAN,24.5696218,73.6721833,"Lake Pichola, Udaipur, Girwa Tehsil, Udaipur, Rajasthan, 313001, India","Pichola Lake, Rajasthan, India",ok
+PILIKULA TANK,KARNATAKA,,,,,no_match
+"PIPLIYA PALA TALAB, INDORE",MADHYA PRADESH,,,,,no_match
+POINT OF DISCHARGE OF WASTE WATER FROM DIFFERENT E,JAMMU & KASHMIR,,,,,no_match
+"POINT OF DISCHARGE OF WASTE WATER FROM DIFFERENT ESTABLISHMENTS , J&K",JAMMU & KASHMIR,,,,,no_match
+"POINT OF DISCHARGE OF WASTE WATER FROM DIFFERENT ESTABLISHMENTS NEAR NAG TEMPLE, J&K",JAMMU & KASHMIR,,,,,no_match
+POND AT (PADMANABHA) SREE PADMANABHA SWAMY TEMPLE (TVPM),KERALA,10.8348788,76.6132445,"Pond, Palakkad, Kerala, 678001, India","Pond, Kerala, India",ok
+POND AT KAKWA BAZAR,MANIPUR,24.8473768,93.9337872,"Mantri Pukhri (Pond), Vaiphei Veng, Mantripukhri, Porompat, Imphal East, Manipur, India","Pond, Manipur, India",ok
+"POND AT KAKWA BAZAR, IMPHAL WEST, MANIPUR",MANIPUR,24.8473768,93.9337872,"Mantri Pukhri (Pond), Vaiphei Veng, Mantripukhri, Porompat, Imphal East, Manipur, India","Pond, Manipur, India",ok
+POND AT KONGBA BAZAR,MANIPUR,24.8473768,93.9337872,"Mantri Pukhri (Pond), Vaiphei Veng, Mantripukhri, Porompat, Imphal East, Manipur, India","Pond, Manipur, India",ok
+"POND AT KONGBA BAZAR, IMPHAL EAST, MANIPUR",MANIPUR,24.8473768,93.9337872,"Mantri Pukhri (Pond), Vaiphei Veng, Mantripukhri, Porompat, Imphal East, Manipur, India","Pond, Manipur, India",ok
+POND AT LALAMBUNG,MANIPUR,24.8473768,93.9337872,"Mantri Pukhri (Pond), Vaiphei Veng, Mantripukhri, Porompat, Imphal East, Manipur, India","Pond, Manipur, India",ok
+"POND AT LALAMBUNG, IMPHAL WEST, MANIPUR",MANIPUR,24.8473768,93.9337872,"Mantri Pukhri (Pond), Vaiphei Veng, Mantripukhri, Porompat, Imphal East, Manipur, India","Pond, Manipur, India",ok
+"POND AT LAXMI NARAYAN BARI PALACE COMPOUND, TRIPURA",TRIPURA,23.8369297,91.2621262,"Domestic Fishing Pond, Krishna Nagar, Agartala, Mohanpur, West Tripura, Tripura, 799001, India","Pond, Tripura, India",ok
+POND AT MAIBAM LOKPACHING,MANIPUR,24.8473768,93.9337872,"Mantri Pukhri (Pond), Vaiphei Veng, Mantripukhri, Porompat, Imphal East, Manipur, India","Pond, Manipur, India",ok
+"POND AT MAIBAM LOKPACHING, IMPHAL WEST, MANIPUR",MANIPUR,24.8473768,93.9337872,"Mantri Pukhri (Pond), Vaiphei Veng, Mantripukhri, Porompat, Imphal East, Manipur, India","Pond, Manipur, India",ok
+POND AT MOIDANGPOK,MANIPUR,24.8473768,93.9337872,"Mantri Pukhri (Pond), Vaiphei Veng, Mantripukhri, Porompat, Imphal East, Manipur, India","Pond, Manipur, India",ok
+"POND AT MOIDANGPOK, IMPHAL WEST, MANIPUR",MANIPUR,24.8473768,93.9337872,"Mantri Pukhri (Pond), Vaiphei Veng, Mantripukhri, Porompat, Imphal East, Manipur, India","Pond, Manipur, India",ok
+POND AT NGAIRANGBAM,MANIPUR,24.8473768,93.9337872,"Mantri Pukhri (Pond), Vaiphei Veng, Mantripukhri, Porompat, Imphal East, Manipur, India","Pond, Manipur, India",ok
+"POND AT NGAIRANGBAM, IMPHAL WEST, MANIPUR",MANIPUR,24.8473768,93.9337872,"Mantri Pukhri (Pond), Vaiphei Veng, Mantripukhri, Porompat, Imphal East, Manipur, India","Pond, Manipur, India",ok
+POND C/O JUMA MASJID,LAKSHADWE EP,,,,,no_match
+POND C/O MOHIDHEEN PALLI,LAKSHADWEEP,,,,,no_match
+POND C/O MOHIDHEEN PALLI,LAKSHADWE EP,,,,,no_match
+"POND NEAR HMT COLONY,NORTH",KERALA,10.8348788,76.6132445,"Pond, Palakkad, Kerala, 678001, India","Pond, Kerala, India",ok
+POND NEAR JUMA MASJID,LAKSHADWEEP,,,,,no_match
+"POND NEAR JUMA MASJID, LAKSHAWDEEP",LAKSHADWEEP,,,,,no_match
+POND NEAR KULAPPINAKKAL,LAKSHADWEEP,,,,,no_match
+POND NEAR KULKAPPINAKKAL,LAKSHADWE EP,,,,,no_match
+"POND NEAR THERMAL POWER PLANT, BAIRABI",MIZORAM,22.7240122,92.7855969,"pond, Lunglei, Mizoram, India","Pond, Mizoram, India",ok
+POND WATER AT LAKODA,MADHYA PRADESH,,,,,no_match
+POND WATER FROM RAMKRISHNA MISSION AT HAILAKANDI,ASSAM,24.6846916,92.5645836,"Hailakandi, Hailakandi district, Assam, 788151, India","Hailakandi, Assam, India",ok
+"PONGDAM LAKE AT PONG VILLAGE,",HIMACHAL PRADESH,,,,,no_match
+"PONGDAM LAKE AT PONG VILLAGE, H.P.",HIMACHAL PRADESH,,,,,no_match
+POOKODE LAKE AT POOKODE,KERALA,11.5414144,76.0278918,"Pookode Lake Road, Pokkode Diary Colony, Old Vythiri, Pookode, Vythiri, Wayanad, Kerala, 673576, India","Pookode Lake At Pookode, Kerala, India",ok
+"POOKOTE, KERALA",KERALA,,,,,no_match
+"POONDI LAKE AT THIRUVALLUR, TAMILNADU",TAMIL NADU,13.1825822,79.8565256,"Poondi Lake, Chennai Metropolitan Area, Thiruvallur, Tamil Nadu, India","Poondi Lake, Tamil Nadu, India",ok
+"PORUR LAKE AT THIRUVALLUR, TAMILNADU",TAMIL NADU,13.0308288,80.1502655,"Porur Lake, Zone 11 Valasaravakkam, Chennai, Chennai Metropolitan Area, Kundrathur, Maduravoyal, Chennai District, Tamil Nadu, India","Porur Lake, Tamil Nadu, India",ok
+"PRAGATHINAGAR CHERUVU, KUKATPALLY, RANGA REDDY",TELANGANA,,,,,no_match
+"PRAGATHINAGAR CHERUVU,PRAGATHINAG AR(V), KUKATPALLY, MEDCHAL- MALKAJIGIRI(D)",TELANGANA,,,,,no_match
+"PREMAJIPET TANK , SHAMSHABAD",TELANGANA,,,,,no_match
+"PREMAJIPET TANK, KATTEDAN, RANGAREDDY",TELANGANA,,,,,no_match
+"PUDUMPUKHURI, DIMAPUR",NAGALAND,,,,,no_match
+"PUDUMPUKHURI, DIMAPUR, NAGALAND",NAGALAND,,,,,no_match
+PUKHRI AT LANGMEIDONG,MANIPUR,25.211349,93.8393494,"Hss Pukhri, Kangpoki subdivision, Kangpokpi district, Manipur, India","Pukhri, Manipur, India",ok
+"PUKHRI AT LANGMEIDONG, DISTT. THOUBAL, MANIPUR",MANIPUR,25.211349,93.8393494,"Hss Pukhri, Kangpoki subdivision, Kangpokpi district, Manipur, India","Pukhri, Manipur, India",ok
+PUKHURI NEAR MAIBAM LOKPACHING,MANIPUR,,,,,no_match
+"PULICATE LAKE , NELLORE DIST",ANDHRA PRADESH,,,,,no_match
+"PULICATE LAKE , NELLORE DIST.",ANDHRA PRADESH,,,,,no_match
+"PULICATE LAKE , NELLORE DIST., A.P",ANDHRA PRADESH,,,,,no_match
+"PULICATE LAKE AT THIRUVALLUR, TAMILNADU",TAMIL NADU,13.1390087,80.1256362,"All India Radio Station, Thirumullaivoyal, Avadi, Chennai Metropolitan Area, Avadi, Thiruvallur, Tamil Nadu, 600054, India","Thiruvallur Tamilnadu, Tamil Nadu, India",ok
+"PULICATE LAKE, SRIHARI KOTA, SULLURUPETA (M)",ANDHRA PRADESH,,,,,no_match
+PUMLEN LAKE AT TOKPACHING,MANIPUR,24.2973022,93.901308,"Tokpa Ching, Chandel subdivision, Chandel district, Manipur, 795101, India","Tokpaching, Manipur, India",ok
+"PUMLEN LAKE AT TOKPACHING, DISTT. THOUBAL, MANIPUR",MANIPUR,,,,,no_match
+"PUSHKAR LAKE, RAJASTHAN",RAJASTHAN,26.487634,74.5540484,"Pushkar Lake, Pushkar, Pushkar Tehsil, Ajmer, Rajasthan, India","Pushkar Lake Rajasthan, Rajasthan, India",ok
+PUTTENAHALLI LAKE,KARNATAKA,13.1119851,77.5770582,"Puttenahalli Lake, Doddabettahalli, Bengaluru North City Corporation, Bengaluru, Yelahanka taluku, Bengaluru Urban, Karnataka, India","Puttenahalli Lake, Karnataka, India",ok
+PUTTENAHALLI LAKE (S),KARNATAKA,13.1119851,77.5770582,"Puttenahalli Lake, Doddabettahalli, Bengaluru North City Corporation, Bengaluru, Yelahanka taluku, Bengaluru Urban, Karnataka, India","Puttenahalli Lake, Karnataka, India",ok
+"RABINDRASAROVAR NATIONAL LAKE, CALCUTTA, WEST BENGAL",WEST BENGAL,,,,,no_match
+RACHENAHALLI LAKE,KARNATAKA,13.0624602,77.6124088,"Rachenahalli Lake, Jakkur, Bengaluru North City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, India","Rachenahalli Lake, Karnataka, India",ok
+RADHANAGAR POND,TRIPURA,,,,,no_match
+RAIA LAKE,GOA,,,,,no_match
+RAITOLLEM LAKE,GOA,15.2717295,74.0177287,"Raitollem Lake, Curtorim, Salcete, South Goa, Goa, India","Raitollem Lake, Goa, India",ok
+RAJ PUKHURI NEAR GOVT.HR.SECONDARY SCHOOL PURANA BAZAAR,NAGALAND,25.9063276,93.7542746,"Raj Pukhuri, Chumukedima, Chümoukedima, Nagaland, India","Raj Pukhuri, Nagaland, India",ok
+"RAJADINIA PUKHURI AT ABHAYAPURI, ASSAM",ASSAM,26.334307,90.6669044,"Abhayapuri, Srijangram, Bongaigaon, Assam, 783384, India","Abhayapuri Assam, Assam, India",ok
+"RAJAPUKHURI AT GAURIPUR, ASSAM",ASSAM,27.03222,95.058501,"Rajapukhuri Hospital, NH702, Sonari, Charaideo, Assam, 785691, India","Rajapukhuri, Assam, India",ok
+"RAJMAHAMAD KUNTA- MASKA KUNTA, IZZATHNAGAR (V), SERILINGAMPALLY (M), RANGAREDDY (D).",TELANGANA,,,,,no_match
+"RAJMAW PUKHURI, JORHAT, ASSAM",ASSAM,,,,,no_match
+"RAJSAMAND LAKE , RAJSAMAND- POINT NO.",RAJASTHAN,,,,,no_match
+"RAJSAMAND LAKE , RAJSAMAND- POINT NO. 1, RAJSAMAND, RAJASTHAN",RAJASTHAN,,,,,no_match
+"RAJSAMAND LAKE , RAJSAMAND- POINT NO. 2, RAJSAMAND, RAJASTHAN",RAJASTHAN,,,,,no_match
+"RAMAMMA KUNTA (DR. YSR TOURISM COLLEGE), GACHIBOWLI, SERILINGAMPALLY, RR",TELANGANA,,,,,no_match
+"RAMAMMA KUNTA , GACHIBOWLI (V), SHERILINGAMPALLY(M), RANGA REDDY (D)",TELANGANA,,,,,no_match
+RAMAMMANA KERE,KARNATAKA,,,,,no_match
+"RAMANNA CHERUVU, BOINPALLY(V), TIRUMALAGIRI(M), HYDERABAD (D)",TELANGANA,,,,,no_match
+"RAMANTHAPUR CHERUVU, UPPAL (V)",TELANGANA,17.401639,78.5403749,"Ramanthapur Cheruvu, Habsiguda, Ward 8 Habsiguda, Greater Hyderabad Municipal Corporation East Zone, Hyderabad, Uppal mandal, Medchal–Malkajgiri, Telangana, India","Ramanthapur Cheruvu Uppal, Telangana, India",ok
+"RAMANTHAPUR PEDDA CHERUVU, RAMANTHAPUR, MEDCHAL - MALKAJGIRI DISTRICT",TELANGANA,,,,,no_match
+"RAMAPPA LAKE, PALAMPET (V), VENKATAPURAM (M), MULUGU DISTRICT.",TELANGANA,,,,,no_match
+"RAMAPPA LAKE, WARANGAL",TELANGANA,,,,,no_match
+"RAMGARH LAKE, GORAKHPUR U.P.",UTTAR PRADESH,,,,,no_match
+"RAMGARH LAKE, U.P.",UTTAR PRADESH,,,,,no_match
+RAMPURA LAKE,KARNATAKA,,,,,no_match
+"RANGADHAMINI KUNTA, KUKATPALLY(V&M),",TELANGANA,,,,,no_match
+"RANGADHAMUNI CHERUVU, RANGA REDDY",TELANGANA,,,,,no_match
+"RANGASAMUDRAM, URSU (V), KHILA WARANGAL (M), WARANGAL DISTRICT",TELANGANA,,,,,no_match
+"RANGASAMUDRAM, WARANGAL",TELANGANA,,,,,no_match
+"RANI TALAB, REWA",MADHYA PRADESH,24.5234157,81.2986778,"Rani Talab, Rewa, Huzur Tahsil, Rewa, Madhya Pradesh, India","Rani Talab Rewa, Madhya Pradesh, India",ok
+"RANIBANDH TALAB NEAR ISM, DHANBAD",JHARKHAND,23.8148779,86.4425786,"Indian Institute of Technology, Dhanbad, ISM Main Gate Road, Kasturba Nagar, Dhanbad, Dhanbad-Cum-Kenduadih-Cum-Jagata, Dhanbad, Jharkhand, 826004, India","Ism Dhanbad, Jharkhand, India",ok
+RANIGUDA POND,ODISHA,,,,,no_match
+"RANITAL TALAB, JABALPUR",MADHYA PRADESH,,,,,no_match
+"RANJIT SAGAR RESERVOIR, PUNJAB",PUNJAB,,,,,no_match
+"RANJITNAGAR TALAV (HALOL), PANCHMAHALS",GUJARAT,,,,,no_match
+"RAYAM CHERUVU, BONTHAPALLY (V), GUMMADIDALA (M), SANGAREDDY DISTRICT",TELANGANA,,,,,no_match
+"RAYAM CHERUVU, BONTHAPALLY VILLAGE, JINNARAM MANDA",TELANGANA,,,,,no_match
+"RAYAM CHERUVU, BONTHAPALLY VILLAGE, JINNARAM MANDAL, SANGAREDDY DISTRICT",TELANGANA,,,,,no_match
+RAYASANDRA LAKE,KARNATAKA,12.8706046,77.6776566,"Rayasandra Lake, Sriramapura, Electronic City, Bangalore South, Bengaluru Urban, Karnataka, India","Rayasandra Lake, Karnataka, India",ok
+"RED LAKE, ICRISAT",TELANGANA,,,,,no_match
+"RED LAKE, ICRISAT, RAMACHANDRAPURAM (M), SANGAREDDY DISTRICT",TELANGANA,,,,,no_match
+"REDD HILLS AT THIRUVALLUR, TAMILNADU",TAMIL NADU,13.1390087,80.1256362,"All India Radio Station, Thirumullaivoyal, Avadi, Chennai Metropolitan Area, Avadi, Thiruvallur, Tamil Nadu, 600054, India","Thiruvallur Tamilnadu, Tamil Nadu, India",ok
+"REGULA KUNTA, MIYAPUR (V), SHERILINGAMPALLY (M), RANGA REDDY (D)",TELANGANA,,,,,no_match
+"REGULA KUNTA, MIYAPUR SERILINGAMPALLY, RR",TELANGANA,,,,,no_match
+"RENUKA LAKE , 35 KM FROM PATNA SAHIB NORTH",HIMACHAL PRADESH,,,,,no_match
+"RENUKA LAKE , 35 KM FROM PATNA SAHIB NORTH , H.P",HIMACHAL PRADESH,,,,,no_match
+RENUKA LAKE AT RENUKA SIRMAUR,HIMACHAL PRADESH,30.609078,77.4615544,"Renuka Lake, Renuka Ji, Renuka, Sirmaur, Himachal Pradesh, India","Renuka Lake, Himachal Pradesh, India",ok
+REWALSAR LAKE (TOWARDS MELA GROUND),HIMACHAL PRADESH,,,,,no_match
+"RIHAND RESRVOIR, SINGRAULI",MADHYA PRADESH,,,,,no_match
+RIWALSAR LAKE,HIMACHAL PRADESH,,,,,no_match
+RSVR AT BHOOTHATHANKETU,KERALA,,,,,no_match
+RSVR AT EDAMALAYAR,KERALA,10.2217964,76.7065422,"Edamalayar Dam, Kothamangalam, Ernakulam, Kerala, India","Edamalayar, Kerala, India",ok
+RSVR AT MALAMPUZHA,KERALA,10.8190998,76.6652482,"Malampuzha, Palakkad, Kerala, 678651, India","Malampuzha, Kerala, India",ok
+"RUDRARAM TANK, RUDRARAM (V), PATANCHERU (M), SANGAREDDY DISTRICT",TELANGANA,,,,,no_match
+"RUDRARAM TANK, RUDRARAM (V)PATANCHERU (M) SANGARED",TELANGANA,,,,,no_match
+"RUDRARAM TANK, RUDRARAM (V)PATANCHERU (M) SANGAREDDY DISTRICT",TELANGANA,,,,,no_match
+RUDRASAGAR EAST LAKE TRIPURA,TRIPURA,,,,,no_match
+"RUDRASAGAR LAKE, SONUMURA, TRIPURA",TRIPURA,,,,,no_match
+"RUDRASAGAR NORTH LAKE,TRIPURA",TRIPURA,,,,,no_match
+RUDRASAGAR WEST LAKE TRIPURA,TRIPURA,,,,,no_match
+"RUDRASAGAR, SONUMURA, TRIPURA",TRIPURA,,,,,no_match
+RUMDER LAKE,GOA,,,,,no_match
+SADARAMANGALA LAKE,KARNATAKA,,,,,no_match
+SADERKOTE,JAMMU & KASHMIR,,,,,no_match
+SADRAMANGALA LAKE,KARNATAKA,,,,,no_match
+"SAFILGUDA LAKE, MEDCHAL",TELANGANA,17.4633878,78.5362774,"Safilguda Lake Park, Neredmet, Ward 140 Malkajgiri, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Malkajgiri mandal, Medchal–Malkajgiri, Telangana, India","Safilguda Lake Medchal, Telangana, India",ok
+"SAFILGUDA LAKE, RANGA REDDY",TELANGANA,,,,,no_match
+SAHANA LAKE,KARNATAKA,,,,,no_match
+SAHEBBANDH AT PURULIA,WEST BENGAL,23.2020967,86.3228988,"Purulia, West Bengal, India","Purulia, West Bengal, India",ok
+"SAI CHERUVU, DESHAIPET(V), WARANGAL (M&D)",TELANGANA,,,,,no_match
+"SAI CHERUVU, NEAR TANNERY INDUSTRIES, DESAIPET, WARANGAL",TELANGANA,17.4416911,78.3883899,"Macho Tattoos Hyderabad, 1st floor, Metro Station HITEC City, Opposite Metro Pillar No. 1744, near Durgam Cheruvu, Sri Sai Nagar, Madhapur, Cyber Towers - Madhapur Main Road, Ayyappa Society Colony, HITEC City, Ward 107 Madhapur, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Serilingampalle mandal, Ranga Reddy, Telangana, 500081, India","Sai Cheruvu, Telangana, India",ok
+"SAI CHEVURU, NEAR TANNERY INDUSTRIES, DESAIPET, WA",TELANGANA,,,,,no_match
+"SAI CHEVURU, NEAR TANNERY INDUSTRIES, DESAIPET, WARANGAL",TELANGANA,,,,,no_match
+SAIPEM LAKE,GOA,,,,,no_match
+"SAKI TANK, PATANCHERU (V & M), SANGAREDDY DISTRICT",TELANGANA,,,,,no_match
+"SAKI TANK, PATANCHERU, RANGA REDDY",TELANGANA,,,,,no_match
+"SALAULIM LAKE AT SALAULIM - SANGUEM, GOA",GOA,15.2137227,74.1796466,"Salaulim Dam, Uguem, Sanguem, Kushavati, Goa, India","Salaulim - Sanguem Goa, Goa, India",ok
+"SALAULIM LAKE AT SALAULIM SANGUEM, GOA",GOA,15.2137227,74.1796466,"Salaulim Dam, Uguem, Sanguem, Kushavati, Goa, India","Salaulim Sanguem Goa, Goa, India",ok
+"SALKAM CHERUVU , BANDLAGUDA(KALSA) (V), BANDLAGUDA (M), HYDERABAD (D)",TELANGANA,,,,,no_match
+"SALKAM CHERUVU, BANDLAGUDA, HYDERABAD",TELANGANA,17.3103501,78.4729848,"Salkam Cheruvu, Ward 42 Barkas, Greater Hyderabad Municipal Corporation South Zone, Hyderabad, Bandlaguda mandal, Hyderabad, Telangana, India","Salkam Cheruvu Bandlaguda Hyderabad, Telangana, India",ok
+SAMAGURI BEEL IN NAGAON DISTRICT,ASSAM,26.4249364,92.852181,"Samaguri Beel, Samaguri, Nagaon, Assam, 782140, India","Samaguri Beel In Nagaon District, Assam, India",ok
+"SAMARPUR JHEEL, RAEBARELI",UTTAR PRADESH,,,,,no_match
+"SAMASPUR JHEEL, RAEBARELI",UTTAR PRADESH,,,,,no_match
+"SANAVALLI DAM, MUNGOD",KARNATAKA,,,,,no_match
+"SANGAMESWARA BACK WATERS, LIFT IRRIGATION SCHEME, MUCHUMARRI (V), PAGIDYALA(M)",ANDHRA PRADESH,,,,,no_match
+SANGAMESWARA BACKWATERS,ANDHRA PRADESH,,,,,no_match
+"SANHIT SAROVAR, KURUSHETRA",HARYANA,,,,,no_match
+"SANJAY LAKE, DELHI",DELHI,28.6155068,77.3063757,"Sanjay Lake, Mayur Vihar, Shahdara South, Delhi, East Delhi, Delhi, India","Sanjay Lake Delhi, Delhi, India",ok
+SANKALAPURAKERE,KARNATAKA,,,,,no_match
+SANKALAPURAKERE TANK,KARNATAKA,,,,,no_match
+SANKEY TANK,KARNATAKA,13.0099946,77.5737934,"Sankey Tank, Sadashiva Nagara, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India","Sankey Tank, Karnataka, India",ok
+SARAKKI LAKE,KARNATAKA,12.8982781,77.5791654,"Sarakki Lake Park, Jaraganahalli, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India","Sarakki Lake, Karnataka, India",ok
+"SARAN BEEL, ASSAM",ASSAM,,,,,no_match
+"SAROONAGAR , RANGA REDDY DIST.",TELANGANA,,,,,no_match
+"SAROORNAGAR , RANGA REDDY DIST.",TELANGANA,17.3630295,78.5768953,"Geological Survey of India Training Institute, Ward 11 Nagole, Greater Hyderabad Municipal Corporation East Zone, Hyderabad, Uppal mandal, Medchal–Malkajgiri, Telangana, India","Saroornagar Ranga Reddy Dist, Telangana, India",ok
+"SARZORA LAKE, CHINCHINM, SALCETE - GOA",GOA,,,,,no_match
+"SASTHAMCOTTA LAKE, KERALA",KERALA,,,,,no_match
+SATHAMANGALAKERE TANK,KARNATAKA,,,,,no_match
+SATHENAHALLIDODDAKE RE TANK,KARNATAKA,,,,,no_match
+SATHENAHALLIDODDAKERE,KARNATAKA,,,,,no_match
+SATHENAHALLIDODDAKERE TANK,KARNATAKA,,,,,no_match
+SATHYAMANGALA KERE,KARNATAKA,,,,,no_match
+SATHYAMANGALA KERE POND,KARNATAKA,,,,,no_match
+SEETHARAM PALYA LAKE,KARNATAKA,,,,,no_match
+SEETHARAMPALYA LAKE,KARNATAKA,12.9823687,77.7131608,"Seetharampalya Lake, EPIP Zone, Bharath Aikya Ward, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, India","Seetharampalya Lake, Karnataka, India",ok
+"SENDRA (LOKTAK LAKE), MANIPUR",MANIPUR,,,,,no_match
+"SHAHATAM CHERUVU, SHAIKPET(V&M), HYDERABAD (D)",TELANGANA,,,,,no_match
+"SHAHATAM CHERUVU, SHAIKPET, HYDERABAD",TELANGANA,,,,,no_match
+"SHAHPURA LAKE AT WEIR NEAR AYUSHMAN HOSPITAL, BHOP",MADHYA PRADESH,23.2066574,77.4212385,"Shahpura Lake, Bhopal, Huzur Tahsil, Bhopal, Madhya Pradesh, 462001, India","Shahpura Lake, Madhya Pradesh, India",ok
+"SHAHPURA LAKE AT WEIR NEAR AYUSHMAN HOSPITAL, BHOPAL",MADHYA PRADESH,23.2066574,77.4212385,"Shahpura Lake, Bhopal, Huzur Tahsil, Bhopal, Madhya Pradesh, 462001, India","Shahpura Lake, Madhya Pradesh, India",ok
+SHAHPURA LAKE NEAR SPILL-OUTLET AT BHOPAL( M.P.),MADHYA PRADESH,23.2066574,77.4212385,"Shahpura Lake, Bhopal, Huzur Tahsil, Bhopal, Madhya Pradesh, 462001, India","Shahpura Lake, Madhya Pradesh, India",ok
+"SHAMEERPET LAKE, SHAMEERPET, RANGA REDDY",TELANGANA,,,,,no_match
+"SHAMEERPET TANK, SHAMEERPET(V&M), MEDCHAL- MALKAJIGIRI(D)",TELANGANA,,,,,no_match
+SHANTHISAGARKERE,KARNATAKA,,,,,no_match
+SHANTHISAGARKERE TANK,KARNATAKA,,,,,no_match
+"SHANTHISARAVOR POND, GACHIBOWLI (V), SERLINGAMPALLY (M), RANGAREDDY (D)",TELANGANA,,,,,no_match
+SHARANABASAVESHWAR A KERE TANK,KARNATAKA,,,,,no_match
+SHARANABASAVESHWARA KERE,KARNATAKA,,,,,no_match
+SHARANABAWESHWARA KERE,KARNATAKA,,,,,no_match
+SHARANABAWESHWARA KERE TANK,KARNATAKA,,,,,no_match
+SHEELAVANTA- WHITEFIELD LAKE,KARNATAKA,,,,,no_match
+SHELERAMANAHALLIKERE,KARNATAKA,,,,,no_match
+SHELERAMANAHALLIKERE TANK,KARNATAKA,,,,,no_match
+SHETTYKERE LAKE,KARNATAKA,,,,,no_match
+"SHIKARI KUNTA, HAKEEMPET(V), SHAIKPET(M), HYDERABAD (D)",TELANGANA,,,,,no_match
+"SHIKARI KUNTA, SHAIKPET, HYDERABAD",TELANGANA,,,,,no_match
+"SHIPAHIJALA POND, WEST TRIPURA",TRIPURA,,,,,no_match
+"SHIV GANGA POND, DEOGHAR",JHARKHAND,,,,,no_match
+SHIVAPURA TANK,KARNATAKA,,,,,no_match
+"SIKANDARPUR, MUZAFFARPUR",BIHAR,26.1329627,85.3806588,"Sikandarpur Stadium, Juran Chhapra Lane No 1, Muzaffarpur, Musahri, Muzaffarpur, Bihar, 842001, India","Sikandarpur Muzaffarpur, Bihar, India",ok
+"SIKANDRAPUR LAKE AT SIKANDARPUR, MUZAFFARPUR",BIHAR,26.1329627,85.3806588,"Sikandarpur Stadium, Juran Chhapra Lane No 1, Muzaffarpur, Musahri, Muzaffarpur, Bihar, 842001, India","Sikandarpur Muzaffarpur, Bihar, India",ok
+"SIKANDRAPUR, MUZAFFARPUR",BIHAR,,,,,no_match
+"SILISERH LAKE, ALWAR, RAJASTHAN",RAJASTHAN,,,,,no_match
+"SILSAKO BEEL, CHACHAL, GUWAHATI",ASSAM,,,,,no_match
+SINCHAL LAKE FOR DARJEELING,WEST BENGAL,,,,,no_match
+SINGAPURA LAKE,KARNATAKA,13.0818088,77.5351268,"Singapura Kere, Singapura, Bengaluru North City Corporation, Bengaluru, Yelahanka taluku, Bengaluru Urban, Karnataka, India","Singapura Lake, Karnataka, India",ok
+SINGASANDRA LAKE,KARNATAKA,12.8824869,77.6454373,"Singasandra Lake, Singasandra, Bandepalya, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India","Singasandra Lake, Karnataka, India",ok
+SIRPUR TALAB AT INDORE,MADHYA PRADESH,22.7047978,75.8175169,"Garden Sirpur Talab, Bank, Indore, Malharganj Tahsil, Indore, Madhya Pradesh, India","Sirpur Talab, Madhya Pradesh, India",ok
+SITAPAT TALAB DHAR,MADHYA PRADESH,,,,,no_match
+"SIVASAGAR TANK (BORPUKHURI) NEAR SIVADOL, ASSAM",ASSAM,,,,,no_match
+SODHARAHALLIKERE,KARNATAKA,,,,,no_match
+SODHARAHALLIKERE TANK,KARNATAKA,,,,,no_match
+SOHNA LAKE,HARYANA,,,,,no_match
+SOMASILA BACK WATER,ANDHRA PRADESH,,,,,no_match
+"SOMASILA BACK WATER, OLD RAMAPURAM (V), VONTIMITTA (M)",ANDHRA PRADESH,,,,,no_match
+SOMASUNDRA PALYA LAKE,KARNATAKA,,,,,no_match
+SOMASUNDRAPALYA LAKE,KARNATAKA,,,,,no_match
+SOMESHWARAKERE,KARNATAKA,,,,,no_match
+SOMESHWARAKERE TANK,KARNATAKA,,,,,no_match
+SOMPURA LAKE,KARNATAKA,12.8698009,77.7692887,"Sompura Lake, Sompura, Somapura, Yamare, Anekal, Bengaluru Urban, Karnataka, 562125, India","Sompura Lake, Karnataka, India",ok
+SON BEEL WATER AT KARIMGANJ,ASSAM,24.5828196,92.3725487,"Karimganj, Assam, India","Karimganj, Assam, India",ok
+"SORU SOLA BEEL, PALTAN BAZAR, GUWAHATI",ASSAM,,,,,no_match
+SOUDRALLI KERE,KARNATAKA,,,,,no_match
+"SUBHAGYA KUNDA POND KAMAKHYA TEMPLE, GUWAHATI, ASS",ASSAM,,,,,no_match
+"SUBHAGYA KUNDA POND KAMAKHYA TEMPLE, GUWAHATI, ASSAM",ASSAM,,,,,no_match
+"SUBHAS SAROBAR, BELAGHATA, KOLKATA",WEST BENGAL,,,,,no_match
+SUBRAMANYAPURA TANK,KARNATAKA,,,,,no_match
+"SUDALAVANI KUNTA (SUNNAM CHERUVU), ALLAHPUR(V), BORABANDA(M),MEDCH AL MALKAJGIRI(D)",TELANGANA,,,,,no_match
+"SUDALAVANI KUNTA (SUNNAM CHERUVU), ALLAHPUR, BALANAGAR, MEDCHAL - MALKAGIRI",TELANGANA,,,,,no_match
+SUDANAKERE,KARNATAKA,,,,,no_match
+SUDANAKERE LAKE,KARNATAKA,,,,,no_match
+SUDANAKERE TANK,KARNATAKA,,,,,no_match
+"SUKHNA LAKE, CHANDIGARH",HARYANA,,,,,no_match
+"SUKHNA LAKE, CHANDIGARH",CHANDIGARH,30.7419776,76.8176747,"Sukhna Lake, Ward 1, Kishangarh, Chandigarh, India","Sukhna Lake Chandigarh, Chandigarh, India",ok
+"SUKHNA LAKE, CHANDIGARH",CHANDIGAR H,,,,,no_match
+"SULTANPUR LAKE, DELHI",DELHI,,,,,no_match
+"SULTANPUR LAKE, DELHI",HARYANA,,,,,no_match
+"SULTANPUR LAKE, GURUGRAM",HARYANA,28.4631526,76.8910939,"Sultanpur Lake, Farrukhnagar, Gurugram, Haryana, India","Sultanpur Lake Gurugram, Haryana, India",ok
+"SUNNAM KUNTA, JUBILLE HILLS",TELANGANA,,,,,no_match
+"SUNNAM KUNTA, JUBILLE HILLS, HYDERABAD",TELANGANA,,,,,no_match
+SUPTAL JABALPUR,MADHYA PRADESH,,,,,no_match
+SURAJ KUND AT GAYA,BIHAR,24.7964355,85.0079563,"Gaya, Gaya Town C.D.Block, Gaya, Bihar, 823001, India","Gaya, Bihar, India",ok
+"SURAJ KUND AT GAYA, BIHAR",BIHAR,24.7560107,85.0093584,"Bank of India, Gaya-Bodhgaya Rd, Kendui, Gaya, Gaya Town C.D.Block, Gaya, Bihar, 823001, India","Gaya Bihar, Bihar, India",ok
+"SURAJ KUND NEAR VISHNUPAD MANDIR ,GAYA",BIHAR,,,,,no_match
+SURINSAR LAKE POINT OF DISCHARGE OF WASTE WATER FROM DIFFERENT ESTABLISHMENTS,JAMMU & KASHMIR,,,,,no_match
+SURISIGAL LAKE ICRISAT,TELANGANA,,,,,no_match
+"SURISIGAL LAKE, ICRISAT, RAMACHANDRAPURAM (V&M), SANGAREDDY DISTRICT",TELANGANA,,,,,no_match
+"SURRAM CHERUVU (PALLE CHERUVU), BANDLAGUDA (V),",TELANGANA,,,,,no_match
+"SURRAM CHERUVU (PALLE CHERUVU), BANDLAGUDA (V), BANDLAGUDA (NEW MANDAL)",TELANGANA,,,,,no_match
+"SURSAGAR LAKE AT BARODA,",GUJARAT,22.2973142,73.1942567,"Vadodara, Vadodara Rural Taluka, Vadodara, Gujarat, 390001, India","Baroda, Gujarat, India",ok
+"SURSAGAR LAKE AT BARODA, GUJARAT",GUJARAT,22.3108115,73.1657755,"Compucare India Pvt Ltd, 203-210, RC Dutt Road, Alkapuri, Vadodara, Vadodara Rural Taluka, Vadodara, Gujarat, 390007, India","Baroda Gujarat, Gujarat, India",ok
+SWARANA KUNTE,KARNATAKA,,,,,no_match
+SWAROOP SAGAR LAKE,RAJASTHAN,,,,,no_match
+SWETAGANGA ( RELIGIOUS POND OF PURI CITY),ODISHA,,,,,no_match
+SWETAGANGA ( RILIGIOUS POND OF PURI CITY),ODISHA,,,,,no_match
+"TAMDIL LAKE, SAITUAL",MIZORAM,,,,,no_match
+TAMPADA LAKE AT CHHATRAPUR,ODISHA,19.3814199,84.9288871,"Chhatrapur, Ganjam, Odisha, India","Chhatrapur, Odisha, India",ok
+"TAMRANGA BEEL, GHILAGURI NEAR IKRABARI, DIST. BONGAIGAON",ASSAM,,,,,no_match
+"TASEK LAKE AT SONGSAK (NAPHAK),",MEGHALAYA,,,,,no_match
+"TASEK LAKE AT SONGSAK (NAPHAK), EAST GARO HILLS",MEGHALAYA,,,,,no_match
+TATIPUDI RESERVOIR,ANDHRA PRADESH,18.171726,83.1964764,"Tatipudi Reservoir, Bondapalle Mandal, Vizianagaram District, Andhra Pradesh, India","Tatipudi Reservoir, Andhra Pradesh, India",ok
+"TATIPUDI RESERVOIR, TATIPUDI (V), GANTYADA (M)",ANDHRA PRADESH,,,,,no_match
+"TCS ENERGY PARK LAKE,GACHIBOWLI(V), SERILINGAMPALLY (M), RANGAREDDY (D)",TELANGANA,,,,,no_match
+TENGA PUKHURI AT TENGAPUKHURI,ASSAM,26.9275,94.820175,"Mini PHC, Tengapukhuri, NH702C, Rajgarh Chariali, Sibsagar, Charaideo, Assam, 785686, India","Tengapukhuri, Assam, India",ok
+"THADLASKEIN LAKE, JOWAI",MEGHALAYA,,,,,no_match
+"THADLASKEIN LAKE, MEGHALAYA",MEGHALAYA,,,,,no_match
+"THAMMIDI KUNTA, KHANAPET (V), SERLINGAMPALLY (M), RANGAREDDY (D)",TELANGANA,,,,,no_match
+THAVENAHALLIKERE TANK,KARNATAKA,,,,,no_match
+"THEERTHAMKARA POND AT PADANNAKKAD,KANHAN GAD MUNCIPALITY",KERALA,,,,,no_match
+"THEKKADY, KERALA",KERALA,9.5772673,77.1798333,"State Animals of India, Kumily - Thekkady Road, 1st Mile, Thekkady, Peerumade, Idukki, Kerala, 685536, India","Thekkady Kerala, Kerala, India",ok
+"THOL LAKE (KALOL) (DIST. MEHASANA)THOL POND, VILL: THOL, TAL -KADI, DIST : MEHSANA",GUJARAT,,,,,no_match
+THOL TANK (KALOL) (DIST. MEHASANA),GUJARAT,,,,,no_match
+"THOWRADOLE PUKHURI, THOWRADOLE G.P. DEMOW BLOCK",ASSAM,,,,,no_match
+"THRIKAIKUNNU CHIRA,KOOTHUPARAMB A,KANNUR",KERALA,,,,,no_match
+"THUMMALA CHERUVU, NASAMPET (V&M), WARANGAL",TELANGANA,,,,,no_match
+TIGHI TALAB AT GAYA,BIHAR,24.7964355,85.0079563,"Gaya, Gaya Town C.D.Block, Gaya, Bihar, 823001, India","Gaya, Bihar, India",ok
+"TIGHI TALAB AT GAYA, BIHAR",BIHAR,24.7560107,85.0093584,"Bank of India, Gaya-Bodhgaya Rd, Kendui, Gaya, Gaya Town C.D.Block, Gaya, Bihar, 823001, India","Gaya Bihar, Bihar, India",ok
+"TIRUMALAGIRI TANK, TIRUMALAGIRI(V & M), HYDERABAD (D)",TELANGANA,,,,,no_match
+"TIRUMALAGIRI TANK, TIRUMALAGIRI, HYDERABAD",TELANGANA,,,,,no_match
+TOP CHACHI LAKE,JHARKHAND,,,,,no_match
+TOP CHANCHI LAKE,JHARKHAND,,,,,no_match
+TUBARAHALLI TANK,KARNATAKA,,,,,no_match
+TUBRAHALLI LAKE,KARNATAKA,,,,,no_match
+UDAISAGAR LAKE AT UDAIPUR (INTAKE PT.) RAJASTHAN,RAJASTHAN,,,,,no_match
+"UDHAGAMADALEM LAKE (OOTY), TAMILNADU",TAMIL NADU,,,,,no_match
+ULLALU LAKE,KARNATAKA,,,,,no_match
+ULSOOR LAKE TEMPLE,KARNATAKA,,,,,no_match
+ULSOOR LAKE TRAINING CENTRE OF FISH BREEDING,KARNATAKA,,,,,no_match
+"ULSOOR LAKE TRAINING CENTRE OF FISH BREEDING,",KARNATAKA,,,,,no_match
+"ULSOOR LAKE TRAINING CENTRE OF FISH BREEDING, KARN",KARNATAKA,,,,,no_match
+"ULSOOR LAKE TRAINING CENTRE OF FISH BREEDING, KARNATAKA",KARNATAKA,,,,,no_match
+"UMDA SAGAR LAKE, SHAMSHABAD",TELANGANA,,,,,no_match
+"UMDA SAGAR LAKE,JALPALLY(V), SAROORNAGAR(M), SHAMSHABAD?",TELANGANA,,,,,no_match
+UMIAM LAKE AT BARAPANI,MEGHALAYA,25.6519296,91.8888976,"Umiam Lake, Sumer Village, Umsning, Ri-Bhoi, Meghalaya, India","Umiam Lake, Meghalaya, India",ok
+"UMIAM LAKE AT BARAPANI, MEGHALAYA",MEGHALAYA,25.6519296,91.8888976,"Umiam Lake, Sumer Village, Umsning, Ri-Bhoi, Meghalaya, India","Umiam Lake, Meghalaya, India",ok
+UMIAM LAKE AT MIDDLE POINT,MEGHALAYA,25.6519296,91.8888976,"Umiam Lake, Sumer Village, Umsning, Ri-Bhoi, Meghalaya, India","Umiam Lake, Meghalaya, India",ok
+"UMIAM LAKE AT MIDDLE POINT, RI BHOI",MEGHALAYA,25.6519296,91.8888976,"Umiam Lake, Sumer Village, Umsning, Ri-Bhoi, Meghalaya, India","Umiam Lake, Meghalaya, India",ok
+"UMIAM LAKE AT MIDDLE POINT, RI- BHOI",MEGHALAYA,25.6519296,91.8888976,"Umiam Lake, Sumer Village, Umsning, Ri-Bhoi, Meghalaya, India","Umiam Lake, Meghalaya, India",ok
+UMIAM LAKE AT OUTFALL OF UMIAM INTO LAKE,MEGHALAYA,25.6519296,91.8888976,"Umiam Lake, Sumer Village, Umsning, Ri-Bhoi, Meghalaya, India","Umiam Lake, Meghalaya, India",ok
+UMIAM LAKE AT OUTFALL OF UMIAM RIVER INTO LAKE,MEGHALAYA,25.6519296,91.8888976,"Umiam Lake, Sumer Village, Umsning, Ri-Bhoi, Meghalaya, India","Umiam Lake, Meghalaya, India",ok
+"UMIAM LAKE AT OUTFALL OF UMIAM RIVER INTO LAKE, RI",MEGHALAYA,25.6519296,91.8888976,"Umiam Lake, Sumer Village, Umsning, Ri-Bhoi, Meghalaya, India","Umiam Lake, Meghalaya, India",ok
+"UMIAM LAKE AT OUTFALL OF UMIAM RIVER INTO LAKE, RI- BHOI",MEGHALAYA,25.6519296,91.8888976,"Umiam Lake, Sumer Village, Umsning, Ri-Bhoi, Meghalaya, India","Umiam Lake, Meghalaya, India",ok
+UMIAM LAKE ATNEAR UNITED CHRISTIAN COLLEGE,MEGHALAYA,,,,,no_match
+"UMIAM LAKE ATNEAR UNITED CHRISTIAN COLLEGE, RI BH",MEGHALAYA,,,,,no_match
+"UMIAM LAKE ATNEAR UNITED CHRISTIAN COLLEGE, RI- BHOI",MEGHALAYA,,,,,no_match
+UMIAM LAKE NEAR UNION CHRISTIAN COLLEGE,MEGHALAYA,25.6519296,91.8888976,"Umiam Lake, Sumer Village, Umsning, Ri-Bhoi, Meghalaya, India","Umiam Lake, Meghalaya, India",ok
+UNAKALKERE,KARNATAKA,,,,,no_match
+UNAKALKERE LAKE,KARNATAKA,,,,,no_match
+UNAKALKERE TANK,KARNATAKA,,,,,no_match
+UPPALANKA MUDFLATS,ANDHRA PRADESH,,,,,no_match
+UPPALAPADU TANK,ANDHRA PRADESH,,,,,no_match
+"UPPALAPADU TANK,UPPALAPADU (V), PEDAKAKANI (M)",ANDHRA PRADESH,,,,,no_match
+UPPER LAKE AT BAIRAGARH CLUB,MADHYA PRADESH,23.239989,77.3546616,"Upper Lake, Bhopal, Huzur Tahsil, Bhopal, Madhya Pradesh, 462001, India","Upper Lake, Madhya Pradesh, India",ok
+"UPPER LAKE AT BHOPAL (INTAKE POINT), M.P.",MADHYA PRADESH,23.239989,77.3546616,"Upper Lake, Bhopal, Huzur Tahsil, Bhopal, Madhya Pradesh, 462001, India","Upper Lake, Madhya Pradesh, India",ok
+UPPER LAKE AT KARBALA CLUB,MADHYA PRADESH,23.239989,77.3546616,"Upper Lake, Bhopal, Huzur Tahsil, Bhopal, Madhya Pradesh, 462001, India","Upper Lake, Madhya Pradesh, India",ok
+"UPPER LAKE AT WATER SUPPLY INTAKE WELL NEAR KAMLA PARK, BHOPAL (M.P.)",MADHYA PRADESH,23.239989,77.3546616,"Upper Lake, Bhopal, Huzur Tahsil, Bhopal, Madhya Pradesh, 462001, India","Upper Lake, Madhya Pradesh, India",ok
+UPPER LAKE AT YATCH CLUB,MADHYA PRADESH,23.239989,77.3546616,"Upper Lake, Bhopal, Huzur Tahsil, Bhopal, Madhya Pradesh, 462001, India","Upper Lake, Madhya Pradesh, India",ok
+"UPPER LAKE NEAR WATER SUPPLY INTAKE WELL BAIRAGARH , BHOPAL(M.P.)",MADHYA PRADESH,23.239989,77.3546616,"Upper Lake, Bhopal, Huzur Tahsil, Bhopal, Madhya Pradesh, 462001, India","Upper Lake, Madhya Pradesh, India",ok
+"UPPER LAKE NEAR WATER SUPPLY INTAKE WELL NEAR KARBALA ,BHOPAL(M.P.)",MADHYA PRADESH,23.239989,77.3546616,"Upper Lake, Bhopal, Huzur Tahsil, Bhopal, Madhya Pradesh, 462001, India","Upper Lake, Madhya Pradesh, India",ok
+UPPER LAKE NEAR WATER SUPPLY INTAKE WELL YATCH CLUB BHOPAL(M.P.),MADHYA PRADESH,23.239989,77.3546616,"Upper Lake, Bhopal, Huzur Tahsil, Bhopal, Madhya Pradesh, 462001, India","Upper Lake, Madhya Pradesh, India",ok
+UTTARAHALLI DORAIKERE,KARNATAKA,,,,,no_match
+VARTHUR LAKE,KARNATAKA,12.9483533,77.739263,"Varthur Lake, Varthur, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, India","Varthur Lake, Karnataka, India",ok
+"VEERANAM LAKE AT CUDDALORE, TAMILNADU",TAMIL NADU,11.3443688,79.533271,"Veeranam Lake, Kattumannarkoil, Cuddalore, Tamil Nadu, 608301, India","Veeranam Lake, Tamil Nadu, India",ok
+VEERAPURA TANK,KARNATAKA,,,,,no_match
+"VELI BOAT CLUB AT VELI LAKE,THIRUVANANTHAP URAM",KERALA,,,,,no_match
+"VELLAYANI LAKE AT VANDITHADOM, THIRUVANANTHAPURAM",KERALA,8.4253488,76.9939254,"Vellayani Lake, Vellayani, Thiruvananthapuram, Kerala, 695001, India","Vellayani Lake, Kerala, India",ok
+"VEMBANAD LAKE AT ANDAKARANAZHI NEW BRIDGE, ALAPPUZHA",KERALA,9.594922,76.3942113,"Vembanad Lake, Thaneermukkom, Cherthala, Alappuzha, Kerala, India","Vembanad Lake, Kerala, India",ok
+"VEMBANAD LAKE,KOCHI (OIL TANKER JETTY), KERALA",KERALA,,,,,no_match
+"VEMULAWADA TEMPLE - KONERU, VEMULAWADA (V & M) KARIMNAGAR",TELANGANA,,,,,no_match
+"VEMULAWADA TEMPLE KONERU, KARIMNAGAR",TELANGANA,,,,,no_match
+VENGAIHNAKERE,KARNATAKA,,,,,no_match
+VENGAIYYANAKERE( KR PURAM LAKE ),KARNATAKA,,,,,no_match
+"VENNA CHERUVU, JEEDIMETLA(V), QUTHBULLAPUR(M), MEDCHAL MALKAJGIRI(D)",TELANGANA,,,,,no_match
+"VENNA CHERUVU, JEEDIMETLA, QUTUBULLAPUR, MEDCHAL – MALKAGIRI",TELANGANA,,,,,no_match
+VHERAIMATA TALAV AT ANAND,GUJARAT,22.4739858,72.7361779,"Anand, Gujarat, India","Anand, Gujarat, India",ok
+"VHERAIMATA TALAV AT ANANDVHERAI MATA TALAV, OPP. VHERAI MATA MANDIR, ANAND TA. & DIST. ANAND",GUJARAT,,,,,no_match
+VIBHUTHIPURA LAKE,KARNATAKA,,,,,no_match
+VIMANABHUTHIKERE,KARNATAKA,,,,,no_match
+VIMANABHUTHIKERE TANK,KARNATAKA,,,,,no_match
+VISWANEEDAM LAKE,KARNATAKA,,,,,no_match
+"WADDEPALLY TANK, KAZIPET, WARANGAL",TELANGANA,,,,,no_match
+"WADEPALLI CHERUVU, WADEPALLY (V), HANAMKONDA (M&D)",TELANGANA,,,,,no_match
+"WARD LAKE AT SHILONG EAST, KHASI HILL DT., MEGHALA",MEGHALAYA,,,,,no_match
+"WARD LAKE AT SHILONG EAST, KHASI HILL DT., MEGHALAYA",MEGHALAYA,,,,,no_match
+WARD'S LAKE AT SHILLONG,MEGHALAYA,25.5759931,91.8827872,"Shillong, Mylliem, East Khasi Hills, Meghalaya, 793001, India","Shillong, Meghalaya, India",ok
+WATER RESERVIOR AT DELO,WEST BENGAL,27.0923969,88.5279314,"Hanumanji Temple, Delo, SH12, Kalimpong -I, Kalimpong, West Bengal, 734301, India","Delo, West Bengal, India",ok
+"WATER RESERVIOR AT DELO LAKE, DARJELLING",WEST BENGAL,,,,,no_match
+WATER RESERVIOR ST. HELENS SCHOOL,WEST BENGAL,,,,,no_match
+WHITEFIELD KERE,KARNATAKA,,,,,no_match
+WULAR AT LANKRISH PORA,JAMMU & KASHMIR,34.3502521,74.5419994,"Wular Lake, Garoora, Sonawari, Bandipore, Jammu and Kashmir, India","Wular, Jammu & Kashmir, India",ok
+WULAR AT SADERKOTE,JAMMU & KASHMIR,34.3502521,74.5419994,"Wular Lake, Garoora, Sonawari, Bandipore, Jammu and Kashmir, India","Wular, Jammu & Kashmir, India",ok
+WULAR AT ZALWAN,JAMMU & KASHMIR,34.3502521,74.5419994,"Wular Lake, Garoora, Sonawari, Bandipore, Jammu and Kashmir, India","Wular, Jammu & Kashmir, India",ok
+WULAR LAKE AT ENTRY PT OF ERIN NALLAH,JAMMU & KASHMIR,34.3502521,74.5419994,"Wular Lake, Garoora, Sonawari, Bandipore, Jammu and Kashmir, India","Wular Lake, Jammu & Kashmir, India",ok
+WULAR LAKE AT NINGLI NALLAH,JAMMU & KASHMIR,34.3502521,74.5419994,"Wular Lake, Garoora, Sonawari, Bandipore, Jammu and Kashmir, India","Wular Lake, Jammu & Kashmir, India",ok
+WULAR LAKE AT SADERKOTE,JAMMU & KASHMIR,34.3502521,74.5419994,"Wular Lake, Garoora, Sonawari, Bandipore, Jammu and Kashmir, India","Wular Lake, Jammu & Kashmir, India",ok
+WULAR LAKE AT WATLAB,JAMMU & KASHMIR,34.3502521,74.5419994,"Wular Lake, Garoora, Sonawari, Bandipore, Jammu and Kashmir, India","Wular Lake, Jammu & Kashmir, India",ok
+WULAR LAKE AT ZALWAN,JAMMU & KASHMIR,34.3502521,74.5419994,"Wular Lake, Garoora, Sonawari, Bandipore, Jammu and Kashmir, India","Wular Lake, Jammu & Kashmir, India",ok
+WULAR LAKE ATKANIBATH,JAMMU & KASHMIR,,,,,no_match
+"YADADRI TEMPLE, YADADRI, BORE WELL/ KONERU",TELANGANA,,,,,no_match
+YASHWANT SAGAR AT INDORE,MADHYA PRADESH,24.5169638,75.7384867,"Maharaj Yashwant Rao Holkar Chatri (1841)/Bhanpura Museum, SH7, Bhanpura, Gandhi Sagar Colony, Bhanpura Tahsil, Mandsaur, Madhya Pradesh, 458771, India","Yashwant Sagar, Madhya Pradesh, India",ok
+YEDIYUR LAKE,KARNATAKA,12.9338387,77.5766853,"Yediyur Lake, Jayanagar, Yediyuru, Bengaluru West City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India","Yediyur Lake, Karnataka, India",ok
+YEDIYUR TANK,KARNATAKA,,,,,no_match
+YELACHENAHALLI LAKE,KARNATAKA,,,,,no_match
+YELAHANKA TANK,KARNATAKA,,,,,no_match
+YELEMALLAPPA SHETTY LAKE,KARNATAKA,,,,,no_match
+YELLAMALLAPPA TANK,KARNATAKA,,,,,no_match
+"YELLAMMA CHERUVU, KUKATPALLY, MEDCHAL - MALKAGIRI",TELANGANA,,,,,no_match
+"YELLAMMA CHERUVU, MANIKONDA (V), RAJENDRA NAGAR (M), RANGAREDDY (D)",TELANGANA,,,,,no_match
+"YELLAMMA CHERUVU,KUKATPALLY(V &M), MEDCHAL MALKAJGIRI(D)",TELANGANA,,,,,no_match
+YENNEHOLE LAKE,KARNATAKA,,,,,no_match
+"YERCAUD LAKE, SALEM, TAMILNADU",TAMIL NADU,11.7832744,78.2104687,"Yercaud Lake, Yercaud, Salem, Tamil Nadu, 636600, India","Yercaud Lake Salem Tamilnadu, Tamil Nadu, India",ok
+"YERDANOOR TANK, YERDANOOR (V) SANGAREDDY DISTRICT",TELANGANA,,,,,no_match
+"YERRA KUNTA, SHAIKPET(V&M), HYDERABAD (D)",TELANGANA,,,,,no_match
+"YERRA KUNTA, SHAIKPET, HYDERABAD",TELANGANA,,,,,no_match
+YERRAKALUVA RESERVOIR,ANDHRA PRADESH,17.1080335,81.2280908,"Yerrakaluva Reservoir, Chinnamvarigudem, Jangareddygudem Mandal, Eluru District, Andhra Pradesh, India","Yerrakaluva Reservoir, Andhra Pradesh, India",ok
+"YERRAKALUVA RESERVOIR, KONGUVARIGUDEM (V), JANGAREDDYGUDEM (M)",ANDHRA PRADESH,17.1080335,81.2280908,"Yerrakaluva Reservoir, Chinnamvarigudem, Jangareddygudem Mandal, Eluru District, Andhra Pradesh, India","Yerrakaluva Reservoir Konguvarigudem Jangareddygudem, Andhra Pradesh, India",ok
+ZALWAN,JAMMU & KASHMIR,,,,,no_match

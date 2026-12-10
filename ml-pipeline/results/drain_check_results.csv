@@ -1,0 +1,29 @@
+stn_code,name,state,type,tag,rule_label,full_model,full_conf,sensor_model,sensor_conf,rule_label_agrees,full_model_agrees,sensor_model_agrees
+4369,"Cooling water blow downs, Andhra Sugars Ltd, Kovvur (before joining Godavari)",ANDHRA PRADESH,DRAIN,industrial,natural_background,natural_background,1.0,natural_background,0.88,False,False,False
+3881,"Bhatian Nallah D/S Sara Textile, Nalagarh",HIMACHAL PRADESH,DRAIN,industrial,unclassified,unclassified,1.0,industrial,0.79,False,False,True
+3879,"Bhatian Nallah U/S Bhatian village near TVS industry, Nalagarh",HIMACHAL PRADESH,DRAIN,industrial,sewage_domestic,sewage_domestic,0.99,industrial,0.99,False,False,True
+2783,"Colour Chem Nala, Majiwada, Thane",MAHARASHTRA,DRAIN,industrial,sewage_domestic,sewage_domestic,1.0,industrial,0.85,False,False,True
+2784,"Sandoz Nala, Sandozbaug, Thane",MAHARASHTRA,DRAIN,industrial,sewage_domestic,sewage_domestic,1.0,industrial,0.99,False,False,True
+2786,Tarapur MIDC Nala (near sump 1),MAHARASHTRA,DRAIN,industrial,industrial,industrial,1.0,industrial,0.56,True,True,True
+2787,Tarapur MIDC Nala (near sump 2),MAHARASHTRA,DRAIN,industrial,industrial,industrial,1.0,sewage_domestic,0.6,True,True,False
+2788,Tarapur MIDC Nala (near sump 3),MAHARASHTRA,DRAIN,industrial,industrial,industrial,1.0,industrial,0.98,True,True,True
+2790,"Pimpal-Paneri Nala near Finolex Industries, Ratnagiri",MAHARASHTRA,DRAIN,industrial,natural_background,natural_background,1.0,natural_background,0.7,False,False,False
+3054,"River Godavari outlet of ash pond effluents, NTPC Ramagundam",TELANGANA,DRAIN,industrial,unclassified,unclassified,1.0,unclassified,0.5,False,False,False
+4665,Outlet of KTPP ash pond joining Moracha Vagu (Maneru tributary),TELANGANA,DRAIN,industrial,agricultural_runoff,agricultural_runoff,1.0,unclassified,0.85,False,False,False
+3052,"Guntathippa drain, Vijayawada town drain",ANDHRA PRADESH,DRAIN,domestic,industrial,industrial,1.0,industrial,0.99,False,False,False
+2047,"N-Choe (Attawa Choe), Chandigarh exit point",CHANDIGARH,DRAIN,domestic,unclassified,unclassified,1.0,unclassified,0.89,False,False,False
+2048,"Patiala ki Rao, Chandigarh exit point",CHANDIGARH,DRAIN,domestic,sewage_domestic,sewage_domestic,1.0,unclassified,0.95,True,True,False
+2049,"Sukhna Choe, Chandigarh exit point",CHANDIGARH,DRAIN,domestic,sewage_domestic,sewage_domestic,1.0,industrial,0.94,True,True,False
+2910,"Bridge on Tung Dhab drain, Fatehgarh Churian road, Amritsar",PUNJAB,DRAIN,domestic,sewage_domestic,sewage_domestic,1.0,industrial,0.99,True,True,False
+10047,Chennai waterways at Otteri Nullah (origin),TAMIL NADU,DRAIN,domestic,industrial,industrial,1.0,industrial,0.78,False,False,False
+10048,Chennai waterways at Otteri Nullah (Kilpauk Garden),TAMIL NADU,DRAIN,domestic,industrial,industrial,1.0,industrial,0.83,False,False,False
+10056,Chennai waterways at Mambalam drain (Golf Course),TAMIL NADU,DRAIN,domestic,sewage_domestic,sewage_domestic,0.99,industrial,0.6,True,True,False
+2914,"Point source Budha Nallah, Punjab",PUNJAB,DRAIN,mixed_urban,sewage_domestic,sewage_domestic,1.0,industrial,1.0,True,True,True
+20038,Erode-2 STP,TAMIL NADU,STP,treated_domestic,sewage_domestic,sewage_domestic,1.0,industrial,0.97,True,True,False
+20041,Karur STP,TAMIL NADU,STP,treated_domestic,sewage_domestic,sewage_domestic,1.0,industrial,0.99,True,True,False
+20042,Mayiladuthurai STP,TAMIL NADU,STP,treated_domestic,sewage_domestic,sewage_domestic,1.0,industrial,0.99,True,True,False
+20043,Tiruchirappalli-Srirangam STP,TAMIL NADU,STP,treated_domestic,sewage_domestic,sewage_domestic,1.0,industrial,1.0,True,True,False
+20044,Thanjavur STP,TAMIL NADU,STP,treated_domestic,sewage_domestic,sewage_domestic,1.0,industrial,0.99,True,True,False
+20046,Madurai STP,TAMIL NADU,STP,treated_domestic,sewage_domestic,sewage_domestic,1.0,industrial,0.76,True,True,False
+20047,Kumbakonam STP,TAMIL NADU,STP,treated_domestic,sewage_domestic,sewage_domestic,1.0,industrial,0.99,True,True,False
+3055,"Amberpet STP (339 MLD) outlet, Hyderabad",TELANGANA,STP,treated_domestic,industrial,industrial,1.0,industrial,0.98,False,False,False

@@ -1,0 +1,16 @@
+{
+  "lab_params": [
+    "bod",
+    "fecal_coliform",
+    "total_coliform"
+  ],
+  "sensor_params": [
+    "conductivity",
+    "dissolved_oxygen",
+    "nitrate",
+    "ph",
+    "temperature"
+  ],
+  "abstain_threshold": 0.8,
+  "notes": "tier 1: all lab params present -> full model; tier 2: lab values copied from the station's most recent earlier record -> full model; tier 3: no lab history -> sensor-only model, flag needs_lab_sample when confidence < abstain_threshold"
+}

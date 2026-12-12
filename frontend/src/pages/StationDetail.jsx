@@ -21,6 +21,12 @@ export default function StationDetail() {
   // the latest real reading for this station -- no more dummy values.
   const latest = history && history.length > 0 ? history[0] : null;
 
+  // Older readings of this station that the model could not classify and that
+  // are still waiting for a lab sample (the latest one is shown by the card).
+  const pendingOlder = (history || []).filter(
+    (h) => h.lab_status === "pending" && h !== latest
+  );
+
   const handleExplainLatest = async () => {
     if (!latest) return;
     setExplaining(true);
@@ -60,6 +66,25 @@ export default function StationDetail() {
 
       {latest && <PredictionCard prediction={latest} />}
 
+      {pendingOlder.length > 0 && (
+        <div
+          style={{
+            background: "#fffbeb",
+            border: "1px solid #fcd34d",
+            borderRadius: 8,
+            padding: "10px 14px",
+            margin: "12px 0",
+            fontSize: 14,
+          }}
+        >
+          {pendingOlder.length === 1
+            ? `An earlier reading (${pendingOlder[0].year}) is`
+            : `${pendingOlder.length} earlier readings (${pendingOlder
+                .map((h) => h.year)
+                .join(", ")}) are`}{" "}
+          still waiting for a lab sample. <Link to="/lab-queue">Open Lab Queue &rarr;</Link>
+        </div>
+      )}
 
       <button onClick={handleExplainLatest} disabled={explaining || !latest}>
         {explaining ? "Explaining..." : "Explain Latest Prediction"}

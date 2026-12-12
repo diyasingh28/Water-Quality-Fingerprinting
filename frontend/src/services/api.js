@@ -20,6 +20,12 @@
 // export const explainSample = (sample) =>
 //   api.post("/explain", sample).then((res) => res.data);
 
+// export const deleteStation = (stationId) =>
+//   api.delete(`/stations/${encodeURIComponent(stationId)}`).then((res) => res.data);
+
+// export const deleteAllStations = () =>
+//   api.delete("/stations").then((res) => res.data);
+
 // export const uploadCsv = (file) => {
 //   const formData = new FormData();
 //   formData.append("file", file);
@@ -69,5 +75,14 @@ export const uploadCsv = (file) => {
     })
     .then((res) => res.data);
 };
+
+// Lab queue: readings the model abstained on, waiting for lab results
+export const getLabQueue = (status) =>
+  api
+    .get("/lab-queue", { params: status ? { status } : {} })
+    .then((res) => res.data);
+
+export const submitLabValues = (readingId, values) =>
+  api.post(`/lab-queue/${readingId}/lab-values`, values).then((res) => res.data);
 
 export default api;

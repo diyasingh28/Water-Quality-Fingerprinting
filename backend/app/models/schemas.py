@@ -154,6 +154,9 @@ class WaterSampleInput(BaseModel):
     """
     station_id: str
     year: int
+    station_name: Optional[str] = None
+    latitude: Optional[float] = None
+    longitude: Optional[float] = None
 
     # sensor parameters (required)
     ph_min: float
@@ -240,6 +243,10 @@ class HistoryRecord(BaseModel):
     predicted_source: str
     confidence: float
     is_anomaly: bool = False
+    tier: Optional[str] = None
+    lab_source_year: Optional[int] = None
+    needs_lab_sample: Optional[bool] = False
+    lab_status: Optional[str] = None
     anomaly_details: list[dict] = []
 
     ph_min: Optional[float] = None
@@ -258,6 +265,7 @@ class HistoryRecord(BaseModel):
     total_coliform_max: Optional[float] = None
     temperature_min: Optional[float] = None
     temperature_max: Optional[float] = None
+   
 
 
 class UploadResponse(BaseModel):

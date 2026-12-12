@@ -2,6 +2,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from app.api import routes_reports
 from app.api import routes_action_center
+from app.api import routes_lab_queue
 
 
 from app.core.config import settings
@@ -48,3 +49,4 @@ app.include_router(routes_upload.router)
 app.include_router(routes_stream.router)  # Phase 2 stub
 app.include_router(routes_reports.router)
 app.include_router(routes_action_center.router)
+app.include_router(routes_lab_queue.router)
